@@ -1,0 +1,1318 @@
+<!doctype html>
+<html lang="sv-SE" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Everything comes from this site's own files: no scripts, styles, fonts or pictures from anyone else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="ttlSitePage">Crypten — Kryptera allt. Förlora inget.</title>
+  <meta name="description" content="Crypten krypterar filer, mappar och hela arbetsytor med AES-256-GCM, kontrollerar varje resultat med SHA3-512 och skriver aldrig över något. Gratis för alla, för alltid, på Windows och Linux." data-i18n-attr="content=txtSiteDescription">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#050a17" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7faff" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Crypten — Kryptera allt. Förlora inget." data-i18n-attr="content=ttlSitePage">
+  <meta property="og:description" content="Gratis kryptering av filer, mappar och arbetsytor som kontrollerar varje resultat och aldrig skriver över något." data-i18n-attr="content=txtSiteShareDescription">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../img/favicon-16.png" sizes="16x16" type="image/png">
+  <!-- alternates:start (this page in every language: written by WebsitePages, docs/LANGUAGES.md) -->
+  <link rel="alternate" hreflang="ar" href="https://obi-tirips.github.io/crypten/ar/">
+  <link rel="alternate" hreflang="bn-BD" href="https://obi-tirips.github.io/crypten/bn-BD/">
+  <link rel="alternate" hreflang="zh-CN" href="https://obi-tirips.github.io/crypten/zh-CN/">
+  <link rel="alternate" hreflang="nl-NL" href="https://obi-tirips.github.io/crypten/nl-NL/">
+  <link rel="alternate" hreflang="en-US" href="https://obi-tirips.github.io/crypten/">
+  <link rel="alternate" hreflang="fi-FI" href="https://obi-tirips.github.io/crypten/fi-FI/">
+  <link rel="alternate" hreflang="fr-FR" href="https://obi-tirips.github.io/crypten/fr-FR/">
+  <link rel="alternate" hreflang="de-DE" href="https://obi-tirips.github.io/crypten/de-DE/">
+  <link rel="alternate" hreflang="el-GR" href="https://obi-tirips.github.io/crypten/el-GR/">
+  <link rel="alternate" hreflang="hi-IN" href="https://obi-tirips.github.io/crypten/hi-IN/">
+  <link rel="alternate" hreflang="hu-HU" href="https://obi-tirips.github.io/crypten/hu-HU/">
+  <link rel="alternate" hreflang="id-ID" href="https://obi-tirips.github.io/crypten/id-ID/">
+  <link rel="alternate" hreflang="it-IT" href="https://obi-tirips.github.io/crypten/it-IT/">
+  <link rel="alternate" hreflang="ja-JP" href="https://obi-tirips.github.io/crypten/ja-JP/">
+  <link rel="alternate" hreflang="ko-KR" href="https://obi-tirips.github.io/crypten/ko-KR/">
+  <link rel="alternate" hreflang="ar-LB" href="https://obi-tirips.github.io/crypten/ar-LB/">
+  <link rel="alternate" hreflang="nb-NO" href="https://obi-tirips.github.io/crypten/nb-NO/">
+  <link rel="alternate" hreflang="pl-PL" href="https://obi-tirips.github.io/crypten/pl-PL/">
+  <link rel="alternate" hreflang="pt-BR" href="https://obi-tirips.github.io/crypten/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://obi-tirips.github.io/crypten/pt-PT/">
+  <link rel="alternate" hreflang="ro-RO" href="https://obi-tirips.github.io/crypten/ro-RO/">
+  <link rel="alternate" hreflang="ru-RU" href="https://obi-tirips.github.io/crypten/ru-RU/">
+  <link rel="alternate" hreflang="es-ES" href="https://obi-tirips.github.io/crypten/es-ES/">
+  <link rel="alternate" hreflang="sv-SE" href="https://obi-tirips.github.io/crypten/sv-SE/">
+  <link rel="alternate" hreflang="th-TH" href="https://obi-tirips.github.io/crypten/th-TH/">
+  <link rel="alternate" hreflang="tr-TR" href="https://obi-tirips.github.io/crypten/tr-TR/">
+  <link rel="alternate" hreflang="ur-PK" href="https://obi-tirips.github.io/crypten/ur-PK/">
+  <link rel="alternate" hreflang="vi-VN" href="https://obi-tirips.github.io/crypten/vi-VN/">
+  <link rel="alternate" hreflang="x-default" href="https://obi-tirips.github.io/crypten/">
+  <!-- alternates:end -->
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/theme.js"></script>
+  <script src="../js/qr.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+<!-- Line icons: the path data of the app's Glyph.java (README.md, "Icons") on its 24 x 24 grid; download, menu, copy,
+     mail, monitor, phone and network are the website's own, drawn the same way. -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="g-shield-lock" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M10 11.3 H14 A0.9 0.9 0 0 1 14.9 12.2 V14.9 A0.9 0.9 0 0 1 14 15.8 H10 A0.9 0.9 0 0 1 9.1 14.9 V12.2 A0.9 0.9 0 0 1 10 11.3 Z M10.4 11.3 V9.9 A1.6 1.6 0 0 1 13.6 9.9 V11.3 M12 13.55 h0.01"/></symbol>
+  <symbol id="g-shield-check" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M8.9 12.1 L11.1 14.3 L15.3 10"/></symbol>
+  <symbol id="g-layers" viewBox="0 0 24 24"><path d="M12 3.6 L20.4 8 L12 12.4 L3.6 8 Z M3.6 12 L12 16.4 L20.4 12 M3.6 16 L12 20.4 L20.4 16"/></symbol>
+  <symbol id="g-file" viewBox="0 0 24 24"><path d="M14 3.2 H7.3 A1.8 1.8 0 0 0 5.5 5 V19 A1.8 1.8 0 0 0 7.3 20.8 H16.7 A1.8 1.8 0 0 0 18.5 19 V7.7 Z M14 3.2 V7.7 H18.5 M8.6 11.8 H15.4 M8.6 15.2 H13.2"/></symbol>
+  <symbol id="g-file-lock" viewBox="0 0 24 24"><path d="M11.2 20.8 H7.3 A1.8 1.8 0 0 1 5.5 19 V5 A1.8 1.8 0 0 1 7.3 3.2 H14 L18.5 7.7 V11 M14 3.2 V7.7 H18.5 M8.6 11.8 H14 M8.6 15.2 H10.8 M14.4 15.1 H19.4 A1.1 1.1 0 0 1 20.5 16.2 V19.8 A1.1 1.1 0 0 1 19.4 20.9 H14.4 A1.1 1.1 0 0 1 13.3 19.8 V16.2 A1.1 1.1 0 0 1 14.4 15.1 Z M15 15.1 V13.6 A1.9 1.9 0 0 1 18.8 13.6 V15.1 M16.9 18 h0.01"/></symbol>
+  <symbol id="g-folder-lock" viewBox="0 0 24 24"><path d="M11.2 19.4 H5.2 A1.8 1.8 0 0 1 3.4 17.6 V7.2 A1.8 1.8 0 0 1 5.2 5.4 H9.4 L11.4 7.6 H18.8 A1.8 1.8 0 0 1 20.6 9.4 V11.2 M14.4 15.1 H19.4 A1.1 1.1 0 0 1 20.5 16.2 V19.8 A1.1 1.1 0 0 1 19.4 20.9 H14.4 A1.1 1.1 0 0 1 13.3 19.8 V16.2 A1.1 1.1 0 0 1 14.4 15.1 Z M15 15.1 V13.6 A1.9 1.9 0 0 1 18.8 13.6 V15.1 M16.9 18 h0.01"/></symbol>
+  <symbol id="g-doc-check" viewBox="0 0 24 24"><path d="M11.2 20.8 H7.3 A1.8 1.8 0 0 1 5.5 19 V5 A1.8 1.8 0 0 1 7.3 3.2 H14 L18.5 7.7 V11 M14 3.2 V7.7 H18.5 M8.6 11.8 H14 M8.6 15.2 H10.8 M20.7 17.1 A3.7 3.7 0 1 1 13.3 17.1 A3.7 3.7 0 1 1 20.7 17.1 Z M15.3 17.2 L16.5 18.4 L18.8 15.9"/></symbol>
+  <symbol id="g-key" viewBox="0 0 24 24"><path d="M11.4 16.3 A3.7 3.7 0 1 1 4 16.3 A3.7 3.7 0 1 1 11.4 16.3 Z M10.3 13.7 L19.6 4.4 M16.3 7.7 L18.6 10 M14 10 L15.8 11.8"/></symbol>
+  <symbol id="g-padlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.6 8 V10.6 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-unlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.4 6.8 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-password" viewBox="0 0 24 24"><path d="M6.6 10.4 H17.4 A2.2 2.2 0 0 1 19.6 12.6 V18 A2.2 2.2 0 0 1 17.4 20.2 H6.6 A2.2 2.2 0 0 1 4.4 18 V12.6 A2.2 2.2 0 0 1 6.6 10.4 Z M8.2 10.4 V7.8 A3.8 3.8 0 0 1 15.8 7.8 V10.4 M8.7 15.3 h0.01 M12 15.3 h0.01 M15.3 15.3 h0.01"/></symbol>
+  <symbol id="g-gear" viewBox="0 0 24 24"><path d="M10.05 4.86 L10.35 2.54 A9.6 9.6 0 0 1 13.65 2.54 L13.95 4.86 A7.4 7.4 0 0 1 15.67 5.57 L15.67 5.57 L17.52 4.15 A9.6 9.6 0 0 1 19.85 6.48 L18.43 8.33 A7.4 7.4 0 0 1 19.14 10.05 L19.14 10.05 L21.46 10.35 A9.6 9.6 0 0 1 21.46 13.65 L19.14 13.95 A7.4 7.4 0 0 1 18.43 15.67 L18.43 15.67 L19.85 17.52 A9.6 9.6 0 0 1 17.52 19.85 L15.67 18.43 A7.4 7.4 0 0 1 13.95 19.14 L13.95 19.14 L13.65 21.46 A9.6 9.6 0 0 1 10.35 21.46 L10.05 19.14 A7.4 7.4 0 0 1 8.33 18.43 L8.33 18.43 L6.48 19.85 A9.6 9.6 0 0 1 4.15 17.52 L5.57 15.67 A7.4 7.4 0 0 1 4.86 13.95 L4.86 13.95 L2.54 13.65 A9.6 9.6 0 0 1 2.54 10.35 L4.86 10.05 A7.4 7.4 0 0 1 5.57 8.33 L5.57 8.33 L4.15 6.48 A9.6 9.6 0 0 1 6.48 4.15 L8.33 5.57 A7.4 7.4 0 0 1 10.05 4.86 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z"/></symbol>
+  <symbol id="g-info" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 11 V16.6 M12 7.9 h0.01"/></symbol>
+  <symbol id="g-compass" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M15.6 8.4 L13.5 13.5 L8.4 15.6 L10.5 10.5 Z"/></symbol>
+  <symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13.3 2.7 L5.7 13.4 H11.6 L10.7 21.3 L18.3 10.6 H12.4 Z"/></symbol>
+  <symbol id="g-chevron-right" viewBox="0 0 24 24"><path d="M9.4 5.6 L15.8 12 L9.4 18.4"/></symbol>
+  <symbol id="g-arrow-up" viewBox="0 0 24 24"><path d="M12 19.4 V4.8 M6.4 10.4 L12 4.8 L17.6 10.4"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="M5 12.7 L9.7 17.4 L19.1 7.3"/></symbol>
+  <symbol id="g-close" viewBox="0 0 24 24"><path d="M6.5 6.5 L17.5 17.5 M17.5 6.5 L6.5 17.5"/></symbol>
+  <symbol id="g-sun" viewBox="0 0 24 24"><path d="M15.8 12 A3.8 3.8 0 1 1 8.2 12 A3.8 3.8 0 1 1 15.8 12 Z M18.6 12 L21.1 12 M16.67 16.67 L18.43 18.43 M12 18.6 L12 21.1 M7.33 16.67 L5.57 18.43 M5.4 12 L2.9 12 M7.33 7.33 L5.57 5.57 M12 5.4 L12 2.9 M16.67 7.33 L18.43 5.57"/></symbol>
+  <symbol id="g-moon" viewBox="0 0 24 24"><path d="M19.4 14.7 A8 8 0 1 1 9.3 4.6 A6.3 6.3 0 0 0 19.4 14.7 Z"/></symbol>
+  <symbol id="g-swap" viewBox="0 0 24 24"><path d="M5 8.4 H18.6 M15.2 5 L18.6 8.4 L15.2 11.8 M19 15.6 H5.4 M8.8 12.2 L5.4 15.6 L8.8 19"/></symbol>
+  <symbol id="g-warning" viewBox="0 0 24 24"><path d="M12 3.8 L20.8 19.6 H3.2 Z M12 9.8 V14 M12 16.9 h0.01"/></symbol>
+  <symbol id="g-refresh" viewBox="0 0 24 24"><path d="M19.3 13.6 A7.4 7.4 0 1 1 17.7 7.3 L19.6 8.2 M19.6 3.6 V8.2 H15"/></symbol>
+  <symbol id="g-open-in-new" viewBox="0 0 24 24"><path d="M13.8 4.2 H19.8 V10.2 M19.8 4.2 L11.4 12.6 M17.8 13.8 V18.4 A1.6 1.6 0 0 1 16.2 20 H5.6 A1.6 1.6 0 0 1 4 18.4 V7.8 A1.6 1.6 0 0 1 5.6 6.2 H10.2"/></symbol>
+  <symbol id="g-eye" viewBox="0 0 24 24"><path d="M2.8 12 C5.2 7.7 8.4 5.6 12 5.6 C15.6 5.6 18.8 7.7 21.2 12 C18.8 16.3 15.6 18.4 12 18.4 C8.4 18.4 5.2 16.3 2.8 12 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z"/></symbol>
+  <symbol id="g-heart" viewBox="0 0 24 24"><path d="M12 20 C8.6 17.7 3.6 14.1 3.6 9.4 A4.4 4.4 0 0 1 12 7.5 A4.4 4.4 0 0 1 20.4 9.4 C20.4 14.1 15.4 17.7 12 20 Z"/></symbol>
+  <symbol id="g-globe" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M3 12 H21 M12 3 A13 13 0 0 0 12 21 A13 13 0 0 0 12 3"/></symbol>
+  <symbol id="g-download" viewBox="0 0 24 24"><path d="M12 4 V15 M7.4 10.6 L12 15.2 L16.6 10.6 M4.6 15.8 V18.2 A1.8 1.8 0 0 0 6.4 20 H17.6 A1.8 1.8 0 0 0 19.4 18.2 V15.8"/></symbol>
+  <symbol id="g-menu" viewBox="0 0 24 24"><path d="M4.4 7 H19.6 M4.4 12 H19.6 M4.4 17 H19.6"/></symbol>
+  <symbol id="g-copy" viewBox="0 0 24 24"><path d="M10.6 8.6 H18 A2 2 0 0 1 20 10.6 V18 A2 2 0 0 1 18 20 H10.6 A2 2 0 0 1 8.6 18 V10.6 A2 2 0 0 1 10.6 8.6 Z M15.4 8.6 V6 A2 2 0 0 0 13.4 4 H6 A2 2 0 0 0 4 6 V13.4 A2 2 0 0 0 6 15.4 H8.6"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M5.6 5.6 H18.4 A2.2 2.2 0 0 1 20.6 7.8 V16.2 A2.2 2.2 0 0 1 18.4 18.4 H5.6 A2.2 2.2 0 0 1 3.4 16.2 V7.8 A2.2 2.2 0 0 1 5.6 5.6 Z M4.2 7.4 L12 13 L19.8 7.4"/></symbol>
+  <symbol id="g-monitor" viewBox="0 0 24 24"><path d="M4.6 4.4 H19.4 A1.6 1.6 0 0 1 21 6 V15 A1.6 1.6 0 0 1 19.4 16.6 H4.6 A1.6 1.6 0 0 1 3 15 V6 A1.6 1.6 0 0 1 4.6 4.4 Z M12 16.6 V19.8 M8.2 19.8 H15.8"/></symbol>
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M8.4 2.8 H15.6 A1.8 1.8 0 0 1 17.4 4.6 V19.4 A1.8 1.8 0 0 1 15.6 21.2 H8.4 A1.8 1.8 0 0 1 6.6 19.4 V4.6 A1.8 1.8 0 0 1 8.4 2.8 Z M10.8 18.2 H13.2"/></symbol>
+  <symbol id="g-network" viewBox="0 0 24 24"><path d="M14.2 5 A2.2 2.2 0 1 1 9.8 5 A2.2 2.2 0 1 1 14.2 5 Z M7.7 17.6 A2.2 2.2 0 1 1 3.3 17.6 A2.2 2.2 0 1 1 7.7 17.6 Z M20.7 17.6 A2.2 2.2 0 1 1 16.3 17.6 A2.2 2.2 0 1 1 20.7 17.6 Z M10.7 7.5 L6.8 15.1 M13.3 7.5 L17.2 15.1 M8.3 17.6 H15.7"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main" data-i18n="lnkSiteSkip">Hoppa till innehållet</a>
+<canvas class="sky sky-base" aria-hidden="true"></canvas>
+<canvas class="sky sky-stars" aria-hidden="true"></canvas>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="topbar" data-topbar>
+  <nav class="nav container" aria-label="Huvudmeny" data-i18n-attr="aria-label=altSiteMainMenu">
+    <a class="brand" href="#home">
+      <svg class="glyph brand-mark" aria-hidden="true"><use href="#g-shield-lock"/></svg>
+      <span class="brand-name">Crypten</span>
+    </a>
+    <button class="icon-button nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Öppna menyn" data-label-open="Öppna menyn" data-label-close="Stäng menyn" data-i18n-attr="aria-label=altSiteMenuOpen;data-label-open=altSiteMenuOpen;data-label-close=altSiteMenuClose" data-nav-toggle>
+      <svg class="glyph icon-open" aria-hidden="true"><use href="#g-menu"/></svg>
+      <svg class="glyph icon-shut" aria-hidden="true"><use href="#g-close"/></svg>
+    </button>
+    <div class="nav-menu" id="nav-menu" data-nav-menu>
+      <ul class="nav-links">
+        <li><a href="#features" data-i18n="mnuSiteFeatures">Funktioner</a></li>
+        <li><a href="#security" data-i18n="mnuSiteSecurity">Säkerhet</a></li>
+        <li><a href="#free" data-i18n="mnuSiteFree">Gratis för alltid</a></li>
+        <li><a href="#donate" data-i18n="mnuSiteDonate">Donera</a></li>
+        <li><a href="#contact" data-i18n="mnuSiteContact">Kontakt</a></li>
+        <li><a href="#obi" data-i18n="mnuSiteObi">Vem är Obi Tirips?</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- languages:start (the language menu, left of the theme switch: written by WebsitePages, docs/LANGUAGES.md) -->
+        <details class="language-menu" data-language-menu>
+          <summary class="icon-button language-toggle" aria-label="Språk" title="Språk">
+            <svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg><span class="language-code">sv-SE</span>
+          </summary>
+          <ul class="language-list">
+            <li><a dir="ltr" href="../ar/" hreflang="ar" data-language="ar">Arabic ar - <span lang="ar">العربية</span> ar</a></li>
+            <li><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" data-language="bn-BD">Bengali bn-BD - <span lang="bn-BD">বাংলা</span> bn-BD</a></li>
+            <li><a dir="ltr" href="../zh-CN/" hreflang="zh-CN" data-language="zh-CN">Chinese zh-CN - <span lang="zh-CN">简体中文</span> zh-CN</a></li>
+            <li><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" data-language="nl-NL">Dutch nl-NL - <span lang="nl-NL">Nederlands</span> nl-NL</a></li>
+            <li><a dir="ltr" href="../" hreflang="en-US" data-language="en-US">English en-US - <span lang="en-US">English</span> en-US</a></li>
+            <li><a dir="ltr" href="../fi-FI/" hreflang="fi-FI" data-language="fi-FI">Finnish fi-FI - <span lang="fi-FI">Suomi</span> fi-FI</a></li>
+            <li><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" data-language="fr-FR">French fr-FR - <span lang="fr-FR">Français</span> fr-FR</a></li>
+            <li><a dir="ltr" href="../de-DE/" hreflang="de-DE" data-language="de-DE">German de-DE - <span lang="de-DE">Deutsch</span> de-DE</a></li>
+            <li><a dir="ltr" href="../el-GR/" hreflang="el-GR" data-language="el-GR">Greek el-GR - <span lang="el-GR">Ελληνικά</span> el-GR</a></li>
+            <li><a dir="ltr" href="../hi-IN/" hreflang="hi-IN" data-language="hi-IN">Hindi hi-IN - <span lang="hi-IN">हिन्दी</span> hi-IN</a></li>
+            <li><a dir="ltr" href="../hu-HU/" hreflang="hu-HU" data-language="hu-HU">Hungarian hu-HU - <span lang="hu-HU">Magyar</span> hu-HU</a></li>
+            <li><a dir="ltr" href="../id-ID/" hreflang="id-ID" data-language="id-ID">Indonesian id-ID - <span lang="id-ID">Bahasa Indonesia</span> id-ID</a></li>
+            <li><a dir="ltr" href="../it-IT/" hreflang="it-IT" data-language="it-IT">Italian it-IT - <span lang="it-IT">Italiano</span> it-IT</a></li>
+            <li><a dir="ltr" href="../ja-JP/" hreflang="ja-JP" data-language="ja-JP">Japanese ja-JP - <span lang="ja-JP">日本語</span> ja-JP</a></li>
+            <li><a dir="ltr" href="../ko-KR/" hreflang="ko-KR" data-language="ko-KR">Korean ko-KR - <span lang="ko-KR">한국어</span> ko-KR</a></li>
+            <li><a dir="ltr" href="../ar-LB/" hreflang="ar-LB" data-language="ar-LB">Lebanese ar-LB - <span lang="ar-LB">اللبنانية</span> ar-LB</a></li>
+            <li><a dir="ltr" href="../nb-NO/" hreflang="nb-NO" data-language="nb-NO">Norwegian nb-NO - <span lang="nb-NO">Norsk bokmål</span> nb-NO</a></li>
+            <li><a dir="ltr" href="../pl-PL/" hreflang="pl-PL" data-language="pl-PL">Polish pl-PL - <span lang="pl-PL">Polski</span> pl-PL</a></li>
+            <li><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" data-language="pt-BR">Portuguese pt-BR - <span lang="pt-BR">Português</span> pt-BR</a></li>
+            <li><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" data-language="pt-PT">Portuguese pt-PT - <span lang="pt-PT">Português</span> pt-PT</a></li>
+            <li><a dir="ltr" href="../ro-RO/" hreflang="ro-RO" data-language="ro-RO">Romanian ro-RO - <span lang="ro-RO">Română</span> ro-RO</a></li>
+            <li><a dir="ltr" href="../ru-RU/" hreflang="ru-RU" data-language="ru-RU">Russian ru-RU - <span lang="ru-RU">Русский</span> ru-RU</a></li>
+            <li><a dir="ltr" href="../es-ES/" hreflang="es-ES" data-language="es-ES">Spanish es-ES - <span lang="es-ES">Español</span> es-ES</a></li>
+            <li><a dir="ltr" href="../sv-SE/" hreflang="sv-SE" data-language="sv-SE" aria-current="true">Swedish sv-SE - <span lang="sv-SE">Svenska</span> sv-SE</a></li>
+            <li><a dir="ltr" href="../th-TH/" hreflang="th-TH" data-language="th-TH">Thai th-TH - <span lang="th-TH">ไทย</span> th-TH</a></li>
+            <li><a dir="ltr" href="../tr-TR/" hreflang="tr-TR" data-language="tr-TR">Turkish tr-TR - <span lang="tr-TR">Türkçe</span> tr-TR</a></li>
+            <li><a dir="ltr" href="../ur-PK/" hreflang="ur-PK" data-language="ur-PK">Urdu ur-PK - <span lang="ur-PK">اردو</span> ur-PK</a></li>
+            <li><a dir="ltr" href="../vi-VN/" hreflang="vi-VN" data-language="vi-VN">Vietnamese vi-VN - <span lang="vi-VN">Tiếng Việt</span> vi-VN</a></li>
+          </ul>
+        </details>
+        <!-- languages:end -->
+        <button class="icon-button theme-toggle" type="button" aria-label="Byt till ljust tema" data-label-light="Byt till ljust tema" data-label-dark="Byt till mörkt tema" data-i18n-attr="aria-label=altSiteThemeLight;data-label-light=altSiteThemeLight;data-label-dark=altSiteThemeDark" data-theme-toggle>
+          <svg class="glyph icon-sun" aria-hidden="true"><use href="#g-sun"/></svg>
+          <svg class="glyph icon-moon" aria-hidden="true"><use href="#g-moon"/></svg>
+        </button>
+        <a class="button button-primary" href="#download" data-i18n="btnSiteDownload">
+          <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ==== Home ================================================================================================ -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="pill tone-workspace" data-enter data-i18n="lblSiteHeroPill">
+          <svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>
+          Gratis för alltid · Inget konto · Inget lämnar din dator
+        </p>
+        <h1 class="hero-title" id="hero-title" data-enter data-i18n="ttlSiteHero">Kryptera allt.<br><span class="hero-accent">Förlora inget.</span></h1>
+        <p class="hero-lead" data-enter data-i18n="txtSiteHero">Crypten krypterar dina filer, mappar och hela arbetsytor med AES-256-GCM, kontrollerar varje resultat med SHA3-512 innan det behålls och skriver aldrig över något — inte ens när strömmen går mitt i.</p>
+        <div class="hero-actions" data-enter>
+          <a class="button button-primary button-large" href="#download" data-i18n="btnSiteDownloadCrypten">
+            <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner Crypten
+          </a>
+          <a class="button button-ghost button-large" href="#security" data-i18n="btnSiteHowSafe">
+            Så skyddar det dina filer<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg>
+          </a>
+        </div>
+        <ul class="trust-strip tone-workspace" aria-label="Vad varje resultat får" data-i18n-attr="aria-label=altSiteTrust" data-enter>
+          <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>AES-256-GCM</li>
+          <li>SHA3-512</li>
+          <li data-i18n="lblSiteVerified">Kontrollerat</li>
+          <li data-i18n="lblSiteCrashSafe">Kraschsäkert</li>
+          <li data-i18n="lblSiteFree">Gratis för alltid</li>
+        </ul>
+      </div>
+
+      <div class="emblem tone-brand" aria-hidden="true" data-enter>
+        <svg class="emblem-art" viewBox="0 0 240 240">
+          <defs>
+            <radialGradient id="emblem-core">
+              <stop offset="0" stop-color="currentColor" stop-opacity="0.30"/>
+              <stop offset="0.55" stop-color="currentColor" stop-opacity="0.12"/>
+              <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="120" cy="120" r="84" fill="url(#emblem-core)"/>
+          <circle class="emblem-ring" cx="120" cy="120" r="84"/>
+          <g class="emblem-orbit">
+            <circle class="emblem-path" cx="120" cy="120" r="106"/>
+            <circle class="emblem-satellite" cx="120" cy="14" r="5"/>
+          </g>
+          <svg class="emblem-shield" x="62" y="60" width="116" height="116" viewBox="0 0 24 24"><use href="#g-shield-lock"/></svg>
+        </svg>
+      </div>
+    </div>
+
+    <figure class="showcase container">
+      <div class="showcase-stage">
+        <div class="showcase-frame" data-tilt>
+          <div class="showcase-screen">
+            <picture>
+              <source srcset="../img/home-light.webp" width="2000" height="1281" media="(prefers-color-scheme: light)" data-light-shot>
+              <img class="showcase-shot" src="../img/home-dark.webp" width="2000" height="1299" fetchpriority="high" decoding="async"
+                   data-i18n-attr="alt=altSiteHomeScreen" alt="Cryptens startskärm: menyn till vänster — Hem, Arbetsyta, Filer, Mappar, Dekryptera, Nycklar, Inställningar, Om och Donera —, sedan Välkommen till Crypten med knappen Guida mig steg för steg, fyra snabbåtgärder (Öppna arbetsyta, Kryptera fil, Kryptera mapp, Dekryptera / Kontrollera) och korten Krypteringsnyckel, Lösenord och Krypterad arbetsyta.">
+            </picture>
+            <span class="hotspot hotspot-1" aria-hidden="true" data-spot="1">1</span>
+            <span class="hotspot hotspot-2" aria-hidden="true" data-spot="2">2</span>
+            <span class="hotspot hotspot-3" aria-hidden="true" data-spot="3">3</span>
+            <span class="hotspot hotspot-4" aria-hidden="true" data-spot="4">4</span>
+          </div>
+        </div>
+      </div>
+      <figcaption>
+        <p class="showcase-caption" data-i18n="txtSiteShowcase">Startskärmen i Crypten <span data-i18n-part="version" data-version>0.0.1</span>, i det tema du använder just nu.</p>
+        <ol class="tour">
+          <li data-spot="1"><span class="tour-number" aria-hidden="true">1</span><span data-i18n="txtSiteTourMenu"><strong>Menyn</strong> leder överallt: arbetsytor, filer, mappar, dekryptering, nycklar, inställningar — och i ett smalt fönster fälls den ihop till ikoner.</span></li>
+          <li data-spot="2"><span class="tour-number" aria-hidden="true">2</span><span data-i18n="txtSiteTourGuide"><strong>Guida mig steg för steg</strong> frågar vad du vill göra och leder dig sedan genom det.</span></li>
+          <li data-spot="3"><span class="tour-number" aria-hidden="true">3</span><span data-i18n="txtSiteTourActions"><strong>Snabbåtgärder</strong>: de fyra vardagliga uppgifterna, var och en i sin sorts färg.</span></li>
+          <li data-spot="4"><span class="tour-number" aria-hidden="true">4</span><span data-i18n="txtSiteTourKey"><strong>Din nyckel</strong> med en blick: vilken som är upplåst, med sitt namn. Ett klick låser den.</span></li>
+        </ol>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ==== What it is for ===================================================================================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow tone-brand" data-i18n="lblSiteAbout"><svg class="glyph" aria-hidden="true"><use href="#g-eye"/></svg>Vad det är till för</p>
+        <h2 id="about-title" data-i18n="ttlSiteAbout">För allt som inte angår någon annan</h2>
+        <p class="section-lead" data-i18n="txtSiteAbout">Skattepapper, avtal, journaler, foton, säkerhetskopian på ditt USB-minne. Crypten gör dem till filer som bara din nyckel öppnar — på din egen dator, utan konto, utan moln och utan att någon tittar dig över axeln.</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteLockAway">Lås in en fil eller en mapp</h3>
+          <p data-i18n="txtSiteLockAway">Välj den, välj din nyckel, så gör Crypten resten. Det arbetar på en kopia och behåller resultatet först när det har dekrypterat det igen och funnit det identiskt.</p>
+        </article>
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+          <h3 data-i18n="ttlSiteWorkIn">Arbeta i en krypterad arbetsyta</h3>
+          <p data-i18n="txtSiteWorkIn">En mapp som förblir krypterad på din disk. Öppna den, använd dess filer med dina vanliga program, stäng den — så är den förseglad igen, med den tidigare versionen sparad.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteShare">Dela en fil säkert</h3>
+          <p data-i18n="txtSiteShare">Skapa en nyckel bara för den filen. Skicka filen en väg och dess nyckelfil en annan, och berätta lösenordet bara personligen.</p>
+        </article>
+      </div>
+      <aside class="card tone-brand independent" aria-labelledby="independent-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+        <h3 id="independent-title" data-i18n="ttlSiteIndependent">Oberoende, och den enda Crypten</h3>
+        <p data-i18n="txtSiteIndependent">Crypten är oberoende, icke-kommersiell programvara. Appar och produkter med liknande namn eller liknande funktioner är inte Crypten och har inget med den att göra: den enda Crypten är den du laddar ner här.</p>
+        <p data-i18n="txtSiteIndependentName">Nästan varje bra namn tillhör redan något företag eller något program någonstans. Vi valde Crypten för att vi tyckte om det — aldrig för att ta ett namn, eller ett rykte, som tillhör någon annan.</p>
+        <p data-i18n="txtSiteIndependentOwn">Cryptens kod och bilder gjordes för Crypten, från grunden: inget av det kopierades någonstans ifrån. De byggstenar med öppen källkod som det vilar på, som Java, JavaFX och Bouncy Castle, används så som deras licenser tillåter.</p>
+        <p data-i18n="txtSiteIndependentTrademark">Crypten är inget varumärke. Det är helt enkelt namnet på ett gratis program, givet till alla.</p>
+        <p class="independent-close" data-i18n="txtSiteIndependentClose">Och om namnet fortfarande stör dig, ta ett djupt andetag: ett namn tar ingenting från någon. Det bästa svaret på vilken programvara som helst är bättre programvara.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Features ============================================================================================ -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteFeatures" class="eyebrow tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg>Funktioner</p>
+        <h2 data-i18n="ttlSiteFeatures" id="features-title">Stark kryptering, enkelt gjord</h2>
+        <p data-i18n="txtSiteFeatures" class="section-lead">Varje uppgift är några få tydliga steg, och varje resultat kontrolleras innan det behålls. Inget lämnas åt slumpen — eller åt ditt minne.</p>
+      </header>
+      <div class="cards cards-4">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteEncryptFiles">Kryptera filer</h3>
+          <p data-i18n="txtSiteEncryptFiles">Varje fil blir <code data-i18n-part="file">name.crypten</code>, med SHA3-512-hashar av originalet och av den krypterade filen sparade bredvid. Om originalet ska behållas väljer du själv.</p>
+        </article>
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-folder-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteEncryptFolders">Kryptera mappar</h3>
+          <p data-i18n="txtSiteEncryptFolders">En hel mapp komprimeras till en enda krypterad fil — dekrypteras sedan igen, och varje fil jämförs med sitt original.</p>
+        </article>
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+          <h3 data-i18n="ttlSiteWorkspaces">Krypterade arbetsytor</h3>
+          <p data-i18n="txtSiteWorkspaces">Öppna en, arbeta med dess filer i dina vanliga program, spara eller stäng den. Varje ändring blir en ny version, och de tidigare versionerna sparas tills du tar bort dem.</p>
+        </article>
+        <article class="card tone-decryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-doc-check"/></svg></span>
+          <h3 data-i18n="ttlSiteDecrypt">Dekryptera eller kontrollera</h3>
+          <p data-i18n="txtSiteDecrypt">Få tillbaka en fil eller mapp under ett ledigt namn — inget skrivs över — eller kontrollera bara att en krypterad fil är intakt.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteKeys">Nycklar som är dina</h3>
+          <p data-i18n="txtSiteKeys">256-bitarsnycklar, skapade på din dator, var och en sparad i en nyckelfil som är låst med ditt lösenord. Namnge dem som du vill och spara en kopia på ett USB-minne.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg></span>
+          <h3 data-i18n="ttlSitePasswords">Lösenord du kan byta</h3>
+          <p data-i18n="txtSitePasswords">Ett nytt lösenord krypterar om nyckelfilen. Själva nyckeln förblir densamma, så allt den har krypterat förblir läsbart.</p>
+        </article>
+        <article class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-compass"/></svg></span>
+          <h3 data-i18n="ttlSiteGuided">Guidat, steg för steg</h3>
+          <p data-i18n="txtSiteGuided">Varje uppgift är en kort guide vars Nästa väntar tills steget är rätt. Osäker på var du ska börja? <em>Guida mig steg för steg</em> frågar vad du vill göra.</p>
+        </article>
+        <article class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteSystems">Windows och Linux</h3>
+          <p data-i18n="txtSiteSystems">En app och en uppsättning format: en mapp som krypterats på det ena systemet öppnas på det andra. Ljust och mörkt tema följer ditt system.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Security ============================================================================================ -->
+  <section class="section" id="security" aria-labelledby="security-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteSecurity" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Säkerhet</p>
+        <h2 data-i18n="ttlSiteSecurity" id="security-title">Byggt så att inget går förlorat</h2>
+        <p data-i18n="txtSiteSecurity" class="section-lead">Stark kryptering är bara halva jobbet. Den andra halvan är att aldrig skada det du krypterar: Crypten arbetar aldrig på ditt original, kontrollerar varje resultat innan det behålls och klarar en krasch när som helst.</p>
+      </header>
+
+      <div class="pipeline" data-reveal>
+        <div class="pipeline-track" aria-hidden="true"><span class="pipeline-pulse"></span></div>
+        <ol class="pipeline-steps" aria-label="Vad som händer med varje fil Crypten krypterar" data-i18n-attr="aria-label=altSitePipeline">
+          <li class="step tone-decryption">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file"/></svg></span>
+            <h3 data-i18n="ttlSiteStepCopy"><span class="step-number" data-i18n-keep>1</span>Kopiera</h3>
+            <p data-i18n="txtSiteStepCopy">Ditt original kopieras till en dold arbetsmapp. Det bearbetas aldrig.</p>
+          </li>
+          <li class="step tone-encryption">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+            <h3 data-i18n="ttlSiteStepEncrypt"><span class="step-number" data-i18n-keep>2</span>Kryptera</h3>
+            <p data-i18n="txtSiteStepEncrypt">AES-256-GCM, i autentiserade segment om 1 MiB, med en ny undernyckel för varje fil.</p>
+          </li>
+          <li class="step tone-key">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-unlock"/></svg></span>
+            <h3 data-i18n="ttlSiteStepDecrypt"><span class="step-number" data-i18n-keep>3</span>Dekryptera igen</h3>
+            <p data-i18n="txtSiteStepDecrypt">Resultatet dekrypteras en gång till, direkt.</p>
+          </li>
+          <li class="step tone-workspace">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+            <h3 data-i18n="ttlSiteStepCompare"><span class="step-number" data-i18n-keep>4</span>Jämföra</h3>
+            <p data-i18n="txtSiteStepCompare">Innehållet måste stämma med originalets SHA3-512-hash — för en mapp, fil för fil.</p>
+          </li>
+          <li class="step tone-brand">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg></span>
+            <h3 data-i18n="ttlSiteStepKeep"><span class="step-number" data-i18n-keep>5</span>Behålla</h3>
+            <p data-i18n="txtSiteStepKeep">Först då byter det namn till sin plats. Inget skrivs någonsin över.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cards cards-2">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+          <h3 data-i18n="ttlSiteCrashSafe">Kraschsäkert i varje steg</h3>
+          <p data-i18n="txtSiteCrashSafe">Ett strömavbrott, en blåskärm eller en avbruten process när som helst lämnar antingen läget före åtgärden eller läget efter den — aldrig en halvskriven fil under ett riktigt namn, aldrig ett förlorat original. Avbrutet arbete slutförs eller rullas tillbaka nästa gång Crypten startar, och varje steg i varje åtgärd testas med en simulerad krasch.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+          <h3 data-i18n="ttlSiteTomorrow">Redo för morgondagens kryptografi</h3>
+          <p data-i18n="txtSiteTomorrow">Varje nyckel skapas för en kryptografiversion, som anges i nyckelfilen och i varje fil den krypterar — i dag AES-256-GCM, CV1. En starkare algoritm kan komma som CV2 utan att röra något du redan har krypterat.</p>
+        </article>
+      </div>
+
+      <div class="spec" data-reveal>
+        <div class="spec-head">
+          <svg class="glyph" aria-hidden="true"><use href="#g-gear"/></svg>
+          <h3 data-i18n="ttlSiteUnderTheHood">Under huven</h3>
+        </div>
+        <dl class="spec-list">
+          <div><dt data-i18n="lblSiteSpecCipher">Chiffer</dt><dd data-i18n="txtSiteSpecCipher">AES-256-GCM, kryptografiversion CV1 (Bouncy Castle)</dd></div>
+          <div><dt data-i18n="lblSiteSpecSegments">Segment</dt><dd data-i18n="txtSiteSpecSegments">Autentiserade, 1 MiB vardera</dd></div>
+          <div><dt data-i18n="lblSiteSpecSubkeys">Undernycklar</dt><dd data-i18n="txtSiteSpecSubkeys">HKDF-SHA-512, nya för varje fil</dd></div>
+          <div><dt data-i18n="lblSiteSpecKeys">Nycklar</dt><dd data-i18n="txtSiteSpecKeys">256 bitar, skapade på din dator</dd></div>
+          <div><dt data-i18n="lblSiteSpecKeyFiles">Nyckelfiler</dt><dd data-i18n="txtSiteSpecKeyFiles">Låsta med ditt lösenord via Argon2id</dd></div>
+          <div><dt data-i18n="lblSiteSpecHashes">Hashar</dt><dd data-i18n="txtSiteSpecHashes">SHA3-512 av originalet och av den krypterade filen</dd></div>
+          <div><dt data-i18n="lblSiteSpecWriting">Skrivning</dt><dd data-i18n="txtSiteSpecWriting">Arbetskopia → kontroll → namnbyte. Skriv aldrig över.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Privacy ============================================================================================= -->
+  <section class="section" id="privacy" aria-labelledby="privacy-title" data-nav="security">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSitePrivacy" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg>Integritet</p>
+        <h2 data-i18n="ttlSitePrivacy" id="privacy-title">Dina filer. Dina nycklar. Ingen annans.</h2>
+        <p data-i18n="txtSitePrivacy" class="section-lead">Crypten är gjort så att ingen behöver anförtros det som är ditt — inte ens vi.</p>
+      </header>
+      <ul class="cards cards-4 promises">
+        <li class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteNothingLeaves">Inget lämnar din enhet</h3>
+          <p data-i18n="txtSiteNothingLeaves">Inget moln och inga servrar: Crypten arbetar där dina filer finns och skickar ingenting någonstans.</p>
+        </li>
+        <li class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteOnlyYou">Bara du har nyckeln</h3>
+          <p data-i18n="txtSiteOnlyYou">Din nyckel skapas på din dator och låses med ditt lösenord. Vi ser den aldrig — och vi kan inte.</p>
+        </li>
+        <li class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlSiteNoAccount">Inget konto</h3>
+          <p data-i18n="txtSiteNoAccount">Inget att registrera sig för och inget att logga in på. Ladda ner det, starta det, använd det.</p>
+        </li>
+        <li class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-eye"/></svg></span>
+          <h3 data-i18n="ttlSiteNoTracking">Ingen spårning</h3>
+          <p data-i18n="txtSiteNoTracking">Inga annonser, ingen analys, ingen telemetri — varken i appen eller på den här webbplatsen.</p>
+        </li>
+      </ul>
+
+      <!-- The apps' first promise on About, word for word (core Privacy; WebsiteTest). -->
+      <aside class="offline tone-password" aria-labelledby="offline-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg></span>
+          <h3 data-i18n="ttlPrivacy" id="offline-title">Privat och offline: inget lämnar din enhet</h3>
+        </div>
+        <p data-i18n="txtPrivacy" class="offline-lead">Crypten fungerar helt offline, på din egen dator eller telefon, och håller allt där. Det samlar inget och skickar inget: inget konto, inga servrar, inget moln, ingen analys eller telemetri, inga kraschrapporter, inga annonser och ingen spårning — varken av dina filer, av vad du gör eller av var du är. Ingen dold tjänst körs i bakgrunden för att skicka något någonstans. Dina filer, dina nycklar och dina lösenord lämnar din enhet bara om du själv flyttar dem, och de som gör Crypten ser aldrig något av dem. Dina data är bara dina, och du har full kontroll över dem.</p>
+        <ul class="warning-points offline-points">
+          <li data-i18n="txtPrivacyDesktop"><strong data-i18n="lblPrivacyDesktop"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Windows och Linux</strong>På din dator ansluter Crypten aldrig till internet. Den enda anslutning det öppnar stannar inne i din dator: den låter en andra start av Crypten ta fram det öppna fönstret. Felloggen stannar också på din dator och lämnar den bara om du själv bifogar den i ett meddelande.</li>
+          <li data-i18n="txtPrivacyAndroid"><strong data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg>Android</strong>På din telefon ber Crypten inte ens Android om internetåtkomst, så det skulle inte kunna skicka något ens om det försökte — och det ber aldrig heller om din plats, dina kontakter, kameran eller mikrofonen. Det arbetar i bakgrunden bara för att slutföra en uppgift du har startat, som att kryptera en fil eller försegla en arbetsyta — och Android visar att det körs medan det pågår.</li>
+        </ul>
+      </aside>
+
+      <aside class="warning tone-danger" aria-labelledby="warning-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSafety" id="warning-title">Vi kommer aldrig att be om ditt lösenord, dina nycklar eller dina data</h3>
+        </div>
+        <p data-i18n="txtSafety" class="warning-lead">Ingen från Crypten — inte våra utvecklare, inte vårt ”företag” (vi är varken registrerade eller drivna som ett företag), verkligen ingen — kommer någonsin att be dig om ditt lösenord, dina nyckelfiler eller några av dina data. Inte via e-post, inte i ett meddelande, inte per telefon, inte av någon anledning.</p>
+        <ul class="warning-points">
+          <li data-i18n="txtSafetyFakeEmails"><strong data-i18n="ttlSafetyFakeEmails">Akta dig för falska mejl.</strong> Bedragare kan kopiera vårt namn och vårt utseende. Skriv bara till vår officiella adress, <a data-i18n-part="email" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a>, och kontrollera alltid vem ett meddelande verkligen kommer från innan du svarar, öppnar länkarna eller laddar ner det som skickas.</li>
+          <li data-i18n="txtSafetyLost"><strong data-i18n="ttlSafetyLost">Förlorat är förlorat.</strong> Om du glömmer ditt lösenord eller tappar bort din nyckelfil kan vi inte återskapa dem — och det kan ingen annan heller. Det är ingen brist: stark kryptering är byggd så att den aldrig kan knäckas eller vändas tillbaka.</li>
+          <li data-i18n="txtSafetyRecovery"><strong data-i18n="ttlSafetyRecovery">Misstro varje ”återställnings”-erbjudande.</strong> Den som erbjuder sig att återställa ditt lösenord eller dekryptera dina filer utan nyckeln lovar just det som stark kryptering är gjord för att förhindra. Tänk hundra gånger innan du skickar dina nycklar eller filer till någon.</li>
+        </ul>
+        <p data-i18n="txtSafetyAgain" class="warning-again">En gång till: vi kommer aldrig att be om ditt lösenord, dina nycklar eller dina data.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Free forever ======================================================================================== -->
+  <section class="section" id="free" aria-labelledby="free-title">
+    <div class="container free-grid">
+      <div class="free-copy">
+        <header class="section-head section-head-start" data-reveal>
+          <p data-i18n="lblSiteFree" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg>Gratis för alltid</p>
+          <h2 data-i18n="ttlSiteFree" id="free-title">Gratis. För alla. För alltid.</h2>
+        </header>
+        <blockquote class="statement" data-reveal>
+          <p data-i18n="txtSiteStatement">Teknik, information, integritet och säkerhet tillhör alla.</p>
+        </blockquote>
+        <p data-i18n="txtSiteFreeWhy" class="free-text" data-reveal>Därför gjorde vi Crypten gratis — och därför förblir det gratis, för alla, för alltid.</p>
+        <p data-i18n="txtSiteFreeAbundance" class="free-text muted" data-reveal>Vår civilisation har nått en tid av överflöd: teknik och resurser har aldrig funnits i större mängd. Ändå bestämmer regeringar, centralbanker och organisationer fortfarande vem som får tillgång till dem — och genom censur till och med vilken information vi får se. Vi stöder inget av det.</p>
+      </div>
+      <div class="price tone-brand" data-reveal>
+        <div class="price-inner">
+          <p class="price-tag"><span class="price-currency">$</span>0</p>
+          <p data-i18n="lblSitePriceNote" class="price-note">I dag, i morgon, för alltid.</p>
+          <ul class="price-list">
+            <li data-i18n="lblSitePriceFree"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Gratis att använda, för alla</li>
+            <li data-i18n="lblSitePriceNoAccount"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Inget konto, ingen prenumeration</li>
+            <li data-i18n="lblSitePriceNoAds"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Inga annonser, ingen spårning</li>
+            <li data-i18n="lblSitePriceDonations"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Donationer välkomna, aldrig ett krav</li>
+          </ul>
+          <a data-i18n="btnSiteDownloadCrypten" class="button button-primary button-block" href="#download">
+            <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner Crypten
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <h3 data-i18n="ttlSiteStandFor" class="group-title" data-reveal>Det vi står för</h3>
+      <div class="cards cards-4">
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteForEveryone">Teknik för alla</h3>
+          <p data-i18n="txtSiteForEveryone">De bästa verktygen borde inte bero på vad du har råd med. Crypten är gratis för alla, var som helst i världen.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlSiteNoCensorship">Information utan censur</h3>
+          <p data-i18n="txtSiteNoCensorship">Kunskap tillhör oss alla. Ingen borde bestämma åt dig vad du får läsa, skriva eller spara.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3 data-i18n="ttlSitePrivacyRight">Integritet, som en rättighet</h3>
+          <p data-i18n="txtSitePrivacyRight">Det som är ditt förblir ditt. Dina filer krypteras med din nyckel, och bara du har den — inte vi, inte någon.</p>
+        </article>
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityAll">Säkerhet för alla</h3>
+          <p data-i18n="txtSiteSecurityAll">Stark kryptering borde skydda alla, inte bara dem som har råd.</p>
+        </article>
+      </div>
+      <p data-i18n="txtSitePledge" class="pledge" data-reveal>Vi står på frihetens sida.</p>
+    </div>
+  </section>
+
+  <!-- ==== Download ============================================================================================ -->
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="btnSiteDownload" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner</p>
+        <h2 data-i18n="ttlSiteDownload" id="download-title">Skaffa Crypten</h2>
+        <p class="section-lead" data-i18n="txtSiteDownload">Version <span data-i18n-part="version" data-version>0.0.1</span> för Windows och Linux. Inget konto och ingen registrering: ladda ner och sätt igång.</p>
+      </header>
+
+      <div class="download" data-reveal>
+        <div class="release">
+          <img class="release-icon" src="../img/logo-256.webp" width="88" height="88" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="release-name">Crypten <span data-version>0.0.1</span></p>
+            <p data-i18n="lblSiteReleaseMeta" class="release-meta">Gratis · Windows och Linux · Android under utveckling</p>
+          </div>
+        </div>
+
+        <div class="tabs" data-tabs="os">
+          <div class="tablist os-list" role="tablist" aria-label="Ditt system" data-i18n-attr="aria-label=altSiteSystem">
+            <button class="tab" type="button" role="tab" id="tab-windows" aria-controls="os-windows" aria-selected="true">Windows</button>
+            <button class="tab" type="button" role="tab" id="tab-android" aria-controls="os-android" aria-selected="false" tabindex="-1">Android</button>
+            <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="os-linux" aria-selected="false" tabindex="-1">Linux</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-windows" aria-labelledby="tab-windows" tabindex="0">
+            <h3 class="panel-title">Windows</h3>
+            <div class="runners">
+              <article class="runner runner-featured tone-brand">
+                <p data-i18n="lblSiteRecommended" class="runner-badge">Rekommenderas</p>
+                <h4 data-i18n="ttlSiteInstaller">Installationsprogram</h4>
+                <p data-i18n="txtSiteInstaller">Installerar Crypten med eget Java i Program Files, med en post i Start-menyn och om du vill en genväg på skrivbordet. Avinstallera det från Windows inställningar.</p>
+                <p data-i18n="lblSiteNeedsNothing" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Behöver inget annat</p>
+                <a data-i18n="btnSiteDownloadInstaller" class="button button-primary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_embeddedJRE27.exe">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner installationsprogrammet
+                </a>
+                <p class="runner-file">crypten_v0.0.1_embeddedJRE27.exe</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">Signatur och SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-installer" data-sha3>79ec4116 b2b76c1e 2d9848f5 079dc0c4 e510efd4 6902ce68 a151e0b0 7c5ea18d fdf25d4d b893959c c4e8d334 634424de c832e320 ca64b27a fab4adf8 097a62b6</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-installer" data-copy-joined data-copied="Installationsprogrammets SHA3-512 är kopierad." data-i18n-attr="data-copied=msgSiteCopiedInstallerHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">Kopiera SHA3-512</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">Signatur</p>
+                    <code class="hash runner-signature" id="signature-installer" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-installer" data-copied="Installationsprogrammets signatur är kopierad." data-i18n-attr="data-copied=msgSiteCopiedInstallerSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Kopiera signaturen</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-workspace">
+                <h4 data-i18n="ttlSitePortable">Portabel</h4>
+                <p data-i18n="txtSitePortable">Packa upp den var du vill och kör <code data-i18n-part="exe">Crypten.exe</code>. Inget installeras, och den har med sig eget Java.</p>
+                <p data-i18n="lblSiteNeedsNothing" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>Behöver inget annat</p>
+                <a data-i18n="btnSiteDownloadZip" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_embeddedJRE27.zip">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner .zip
+                </a>
+                <p class="runner-file">crypten_v0.0.1_embeddedJRE27.zip</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">Signatur och SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-portable" data-sha3>561bd420 83c8ed1e edda5d6e ea986cff 76e06bef 9d20fe76 6b0f3334 060cc164 45e4417c d774dd8f cfd62cb0 98a81ecb 562b1256 c7c57afd 58746706 79680d85</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-portable" data-copy-joined data-copied="SHA3-512 för .zip-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedZipHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">Kopiera SHA3-512</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">Signatur</p>
+                    <code class="hash runner-signature" id="signature-portable" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-portable" data-copied="Signaturen för .zip-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedZipSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Kopiera signaturen</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-key">
+                <h4 data-i18n="ttlSiteLauncher">Startprogram</h4>
+                <p data-i18n="txtSiteLauncher">En liten nedladdning som använder Java på din dator. Hittar den inget säger den det och öppnar adoptium.net.</p>
+                <p data-i18n="lblSiteNeedsJava" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Kräver Java 25 eller senare</p>
+                <a data-i18n="btnSiteDownloadExe" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1.exe">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner .exe
+                </a>
+                <p class="runner-file">crypten_v0.0.1.exe</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">Signatur och SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-launcher" data-sha3>b22aa344 880316fa 4c42c90f bab2fa00 d8b1b4e8 c8d335d7 b03095f8 a50ce3a3 e34f2bcf 08ea7546 80c5e93e 7f3370b5 4426a8d9 e3e792e2 2088299c 9c8f3b5b</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-launcher" data-copy-joined data-copied="SHA3-512 för .exe-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedExeHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">Kopiera SHA3-512</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">Signatur</p>
+                    <code class="hash runner-signature" id="signature-launcher" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-launcher" data-copied="Signaturen för .exe-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedExeSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Kopiera signaturen</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-decryption">
+                <h4 data-i18n="ttlSiteJar">Jar</h4>
+                <p data-i18n="txtSiteJar">Crypten i en enda fil. Dubbelklicka på den eller kör <code data-i18n-part="command">java -jar crypten_v0.0.1.jar</code>.</p>
+                <p data-i18n="lblSiteNeedsJava" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Kräver Java 25 eller senare</p>
+                <a data-i18n="btnSiteDownloadJar" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1.jar">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner .jar
+                </a>
+                <p class="runner-file">crypten_v0.0.1.jar</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">Signatur och SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-jar" data-sha3>80d4544b d9c7858d 476a62d3 24c8c43a 8fadf22b 9d94b0c0 12d6635d 06c6bb36 8d113abc 5d42ee5b 8e892730 537b498b 3680f2a0 f43b4212 f99d3e50 e21c1865</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-jar" data-copy-joined data-copied="SHA3-512 för .jar-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedJarHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">Kopiera SHA3-512</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">Signatur</p>
+                    <code class="hash runner-signature" id="signature-jar" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-jar" data-copied="Signaturen för .jar-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedJarSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Kopiera signaturen</span></button>
+                  </div>
+                </details>
+              </article>
+            </div>
+            <p class="notice tone-brand runners-note">
+              <svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>
+              <span data-i18n="txtSiteWindowsWarns"><strong>Om Windows varnar dig.</strong> Cryptens nedladdningar är signerade med dess egen nyckel, inte med ett Windows-certifikat: ett sådant certifikat namnger personen eller företaget bakom, och Crypten namnger ingen. Första gången du öppnar en kan Microsoft Defender SmartScreen därför visa <em>Windows skyddade datorn</em> och nämna en okänd utgivare. Kontrollera först filen, som <em>Kontrollera din nedladdning</em> nedan beskriver, och välj sedan <em>Mer information</em> och <em>Kör ändå</em>. Om Smart appkontroll är på blockerar Windows program utan ett sådant certifikat och erbjuder ingen <em>Kör ändå</em>; det låter dem starta först när Smart appkontroll har stängts av. Och om ditt antivirusprogram varnar för någon av filerna, kontrollera den på samma sätt: en fil vars signatur och SHA3-512 stämmer är den vi publicerade.</span>
+            </p>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-android" aria-labelledby="tab-android" tabindex="0">
+            <h3 class="panel-title">Android</h3>
+            <div class="soon tone-workspace">
+              <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+              <div>
+                <h4 data-i18n="ttlSiteOnItsWay">På väg</h4>
+                <p data-i18n="txtSiteOnItsWay">Android-appen är under utveckling. Den har redan Cryptens utseende, och den kommer att läsa och skriva exakt samma filer som skrivbordsappen.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-linux" aria-labelledby="tab-linux" tabindex="0">
+            <h3 class="panel-title">Linux</h3>
+            <div class="runners runners-single">
+              <article class="runner runner-featured tone-brand">
+                <h4 data-i18n="ttlSiteJarLinux">Jar för Linux</h4>
+                <p data-i18n="txtSiteJarLinux">Crypten i en enda fil, med JavaFX för Linux (x64). Kör <code data-i18n-part="command">java -jar crypten_v0.0.1_linux.jar</code>, eller öppna den från skrivbordet.</p>
+                <p class="runner-needs" data-i18n="txtSiteNeedsJavaFrom"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Kräver Java 25 eller senare, gratis från <a data-i18n-part="site" class="external" href="https://adoptium.net/" rel="noopener noreferrer" target="_blank">adoptium.net<svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg></a></p>
+                <a data-i18n="btnSiteDownloadLinux" class="button button-primary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_linux.jar">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Ladda ner för Linux
+                </a>
+                <p class="runner-file">crypten_v0.0.1_linux.jar</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">Signatur och SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-linux" data-sha3>ce3c089d c46c36bf d8e846ea dec79ec0 97c345be bef45342 7aba7ca5 bbdb2a5f f8ab7e52 4440d9ed 902e4c90 1b233eeb 89a7e405 e9fe59ed 42c93421 c5196e5c</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-linux" data-copy-joined data-copied="SHA3-512 för Linux-jar-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedLinuxHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">Kopiera SHA3-512</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">Signatur</p>
+                    <code class="hash runner-signature" id="signature-linux" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-linux" data-copied="Signaturen för Linux-jar-filen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedLinuxSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">Kopiera signaturen</span></button>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards cards-2 download-notes">
+        <aside class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteFirstStart">Före första starten</h3>
+          <p data-i18n="txtSiteFirstStart">Crypten säger det vid varje start, och vi säger det här: ingenting kan återställas utan <strong>både</strong> nyckelfilen och dess lösenord. Spara en kopia av din nyckelfil på ett säkert ställe — ett USB-minne duger — och glöm aldrig lösenordet.</p>
+        </aside>
+        <aside class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteCheckDownload">Kontrollera din nedladdning</h3>
+          <p data-i18n="txtSiteCheckDownload">Varje fil här är signerad med Cryptens egen ML-DSA-87-nyckel, och dess signatur och SHA3-512-hash visas bredvid (öppna <em>Signatur och SHA3-512</em> under nedladdningen). Har du redan Crypten på datorn, öppna <strong>Om → Signaturer → Kontrollera en nedladdning</strong>, välj filen och klistra in dess signatur. Första gången jämför du nyckelns fingeravtryck som Om visar med det här (<a data-i18n-part="key" data-i18n="lnkSitePublicKey" href="../crypten-signing-public-key.txt" download>den publika nyckeln</a> finns också här):</p>
+          <code class="hash hash-groups" data-key-fingerprint>f94b4e9b 92a88a5b cbe98be9 71c2065e 953d0828 95183af2 031d74df 5cc468b9 7b0058aa 8c0a6e6c 88f2d1f8 0304ba31 dd6d8ac8 f465b310 d34d8f9f 04a35b1a</code>
+          <p data-i18n="txtSiteSecondTool">Kontrollera sedan också filens SHA3-512 med ett andra verktyg, ett som inte är Crypten: en manipulerad kopia av Crypten skulle kunna kalla vilken fil som helst äkta. Gratis verktyg som beräknar den, där <code data-i18n-part="file">&lt;file&gt;</code> är filen du laddade ner:</p>
+          <ul class="commands">
+            <li><span>Windows 11</span><code>certutil -hashfile &lt;file&gt; SHA3-512</code></li>
+            <li><span>Linux</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+            <li><span>Python 3</span><code>python3 -c "import hashlib,sys; print(hashlib.sha3_512(open(sys.argv[1],'rb').read()).hexdigest())" &lt;file&gt;</code></li>
+            <li><span>Git Bash</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+          </ul>
+          <p class="commands-note" data-i18n="txtSiteCommandsNote">certutil finns i Windows 11 24H2 och senare. Python 3 fungerar på alla system (skriv <code data-i18n-part="py">py</code> i stället för <code data-i18n-part="python">python3</code> på Windows), och Git Bash, från Git for Windows, på alla Windows.</p>
+        </aside>
+      </div>
+
+      <aside class="card tone-encryption download-update" aria-labelledby="update-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+        <h3 data-i18n="ttlUpdates" id="update-title">Behåll versionen du har innan du uppdaterar</h3>
+        <p data-i18n="txtUpdates">Varje ny version av Crypten är gjord för att öppna det som tidigare versioner krypterat — men behåll versionen du använder nu tills du är säker. Installera den nya, kontrollera att den verifierar och dekrypterar dina befintliga krypterade filer och arbetsytor, och ta först därefter bort den gamla.</p>
+        <p data-i18n="txtSiteUpdatesMore">Tidigare versioner finns i de flesta fall kvar i nedladdningshistoriken för <a data-i18n-part="releases" data-i18n="lnkSiteReleases" class="external" href="https://github.com/obi-tirips/crypten/releases" rel="noopener noreferrer" target="_blank">Cryptens versioner på GitHub<svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg></a> — men din egen kopia av programmet du använder nu är den säkrare. På Android installerar Google Play uppdateringar på egen hand: för att behålla din version tills du har kontrollerat en ny, öppna Crypten i Google Play, tryck på menyn med tre punkter och avmarkera <em>Aktivera automatisk uppdatering</em>. Skrivbordsappen läser exakt samma filer.</p>
+      </aside>
+
+      <aside class="card tone-workspace download-recovery" aria-labelledby="recovery-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+        <h3 data-i18n="ttlUpdateRecovery" id="recovery-title">Om en ny version inte kan öppna dina data</h3>
+        <p data-i18n="txtUpdateRecovery">Varje ny version av Crypten är gjord för att öppna det som tidigare versioner krypterat. Om en version någon gång inte kan det — den säger att en nyckel, en fil, en mapp eller en arbetsyta behöver en annan version, eller öppnar den inte —, är inget förlorat: dina data är fortfarande krypterade och intakta. Få ut dem med versionen som skapade dem och kryptera dem sedan igen med den nya.</p>
+        <ol class="recovery-steps">
+          <li data-i18n="txtUpdateRecoveryStep1">Skaffa den äldre versionen — den du använde senast. Din egen kopia är den säkraste; tidigare versioner finns i de flesta fall i nedladdningshistoriken för Cryptens versioner på GitHub (github.com/obi-tirips/crypten/releases).</li>
+          <li data-i18n="txtUpdateRecoveryStep2">Dekryptera i den äldre versionen de filer och mappar du behöver, och exportera dekrypterade kopior av dina arbetsytor (Exportera dekrypterad kopia, på varje arbetsyta eller någon av dess versioner).</li>
+          <li data-i18n="txtUpdateRecoveryStep3">Spara dessa dekrypterade data på ett ställe som bara du kommer åt. De är inte krypterade medan de väntar där, så håll den tiden kort.</li>
+          <li data-i18n="txtUpdateRecoveryStep4">Öppna den nyare versionen och kryptera dina data igen — med samma nyckel om den nyare versionen godtar den, annars med en ny nyckel som du skapar i den (och förvara den nyckelfilen och dess lösenord säkert, som alltid).</li>
+          <li data-i18n="txtUpdateRecoveryStep5">Kontrollera att de nya krypterade kopiorna verifieras och dekrypteras, och ta sedan bort de dekrypterade datan.</li>
+        </ol>
+        <p data-i18n="txtUpdateRecoveryWhich">Vilken version som skapade dem: en nyckelfil anger appen och versionen som skapade den på sin rad Created-By, och en arbetsyta i sin crypten-workspace.properties (createdBy, och sealedBy för den senaste sparningen).</p>
+        <p data-i18n="txtUpdateRecoveryAndroid">Google Play erbjuder bara sin senaste version, så en äldre Android-app kan inte installeras därifrån igen. Om den redan har uppdaterats: säkerhetskopiera arbetsytan (Säkerhetskopiera), exportera dess nyckelfil (Nyckel och säkerhet, Exportera), kopiera dem och dina krypterade filer till en dator och följ där de här stegen med skrivbordsappen i versionen som skapade dem — den läser Android-appens nycklar, filer och arbetsytor.</p>
+        <p data-i18n="txtSiteRecoveryApps">Båda apparna visar de här stegen under Återställning: skrivbordsappen i sidomenyn, Android-appen under Inställningar och Om.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Donate ============================================================================================== -->
+  <section class="section" id="donate" aria-labelledby="donate-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteDonate" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>Donera</p>
+        <h2 data-i18n="ttlSiteDonate" id="donate-title">Stöd Crypten</h2>
+        <p data-i18n="txtSiteDonate" class="section-lead">Crypten är gratis att använda. En donation, i någon av de här sju kryptovalutorna, håller utvecklingen igång.</p>
+      </header>
+
+      <div class="donate">
+        <div class="donate-why" data-reveal>
+          <div class="donate-why-main">
+          <div class="thanks">
+            <img src="../img/donate-192.webp" width="96" height="96" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 data-i18n="ttlSiteThanks">Tack för att du väljer att stödja Crypten!</h3>
+              <p data-i18n="txtSiteThanks">Det betyder verkligen otroligt mycket för oss. Bakom Crypten finns år av erfarenhet och kunskap inom många områden av datavetenskapen, bland dem kryptografi och AI. Varje donation, hur stor den än är, säger oss att det här arbetet betyder något för dig — och det är det som driver oss framåt.</p>
+            </div>
+          </div>
+          <p class="notice tone-brand">
+            <svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>
+            <span data-i18n="txtSiteLoveIt">Om Crypten har förtjänat en plats på din enhet, visa oss att du gillar det. Ditt stöd uppskattas mycket — tack, från oss alla!</span>
+          </p>
+          </div>
+          <div class="donate-why-facts">
+          <h3 data-i18n="ttlSiteMakesPossible" class="group-title">Vad din donation gör möjligt</h3>
+          <ul class="facts">
+            <li class="tone-workspace">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+              <div><h4 data-i18n="ttlSiteUpToDate">Alltid aktuellt</h4><p data-i18n="txtSiteUpToDate">Teknik och kryptografi utvecklas hela tiden, och vårt team hänger med i varje steg. Ditt stöd håller Crypten aktuellt, version efter version.</p></div>
+            </li>
+            <li class="tone-encryption">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+              <div><h4 data-i18n="ttlSiteCosts">Våra kostnader täckta</h4><p data-i18n="txtSiteCosts">Att hålla Crypten igång kostar riktiga driftkostnader. Din donation hjälper till att täcka dem, så att arbetet kan fortsätta.</p></div>
+            </li>
+            <li class="tone-key">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-gear"/></svg></span>
+              <div><h4 data-i18n="ttlSiteAnswers">Svar och rättningar</h4><p data-i18n="txtSiteAnswers">Varje besvarat mejl och varje rättat fel kräver tid och omsorg. Ditt stöd ger oss den tiden.</p></div>
+            </li>
+            <li class="tone-password">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+              <div><h4 data-i18n="ttlSiteBeyond">Crypten och mer därtill</h4><p data-i18n="txtSiteBeyond">Det hjälper oss att fortsätta förbättra Crypten — och den andra programvaran vi har byggt och fortfarande bygger.</p></div>
+            </li>
+          </ul>
+          </div>
+        </div>
+
+        <div class="donate-how" data-reveal>
+          <h3 data-i18n="ttlSiteHowToDonate" class="group-title">Så donerar du</h3>
+          <p data-i18n="txtSiteHowToDonate" class="muted">Skanna en kod med din plånboksapp, eller kopiera adressen. Skicka bara en kryptovaluta som kortet nämner, på det nätverk det nämner: mynt som skickas på ett annat nätverk kan gå förlorade för gott.</p>
+
+          <div class="tabs wallet-menu" data-tabs="wallet" data-qr-label="QR-kod för {name}-adressen" data-i18n-attr="data-qr-label=altSiteQrCode">
+            <div class="tablist coin-list" role="tablist" aria-label="Kryptovaluta" aria-orientation="vertical" data-i18n-attr="aria-label=altSiteCoins">
+              <button class="tab coin" type="button" role="tab" id="coin-bitcoin" aria-controls="wallet-bitcoin" aria-selected="true"><span class="coin-ticker">BTC</span><span class="coin-name">Bitcoin</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-ethereum" aria-controls="wallet-ethereum" aria-selected="false" tabindex="-1"><span class="coin-ticker">ETH</span><span class="coin-name">Ethereum USDC USDT</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-solana" aria-controls="wallet-solana" aria-selected="false" tabindex="-1"><span class="coin-ticker">SOL</span><span class="coin-name">Solana USDC USDT</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-polkadot" aria-controls="wallet-polkadot" aria-selected="false" tabindex="-1"><span class="coin-ticker">DOT</span><span class="coin-name">Polkadot</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-kaspa" aria-controls="wallet-kaspa" aria-selected="false" tabindex="-1"><span class="coin-ticker">KAS</span><span class="coin-name">Kaspa</span></button>
+            </div>
+
+            <!-- The wallets of support.yaml, in its order; a test compares them (core: WebsiteTest). -->
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-bitcoin" aria-labelledby="coin-bitcoin">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Bitcoin</h4>
+                <p class="wallet-network">Bitcoin mainnet</p>
+                <code class="wallet-address" id="address-bitcoin">bc1qd2tm89qnqzudc9z6ylx6vae7gapsfqzdf0flcc</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-bitcoin" data-copied="Bitcoin-adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedBitcoin"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-ethereum" aria-labelledby="coin-ethereum">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Ethereum USDC USDT</h4>
+                <p class="wallet-network">Ethereum mainnet (ERC-20)</p>
+                <code class="wallet-address" id="address-ethereum">0x902cF27b4bc49D3b7F0dcd6D16923F7D1f1Cac13</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-ethereum" data-copied="Ethereum USDC USDT-adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedEthereum"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-solana" aria-labelledby="coin-solana">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Solana USDC USDT</h4>
+                <p class="wallet-network">Solana mainnet</p>
+                <code class="wallet-address" id="address-solana">CwBWtPCXKJgT2DQMcfCRvA7CzRSqkGcmysKeeYbQr4jb</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-solana" data-copied="Solana USDC USDT-adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedSolana"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-polkadot" aria-labelledby="coin-polkadot">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Polkadot</h4>
+                <p class="wallet-network">Polkadot mainnet</p>
+                <code class="wallet-address" id="address-polkadot">16aeK655ggi65xdyuPABaRDESUc8R78KfziBpQpQ9TnLybqP</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-polkadot" data-copied="Polkadot-adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedPolkadot"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-kaspa" aria-labelledby="coin-kaspa">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Kaspa</h4>
+                <p class="wallet-network">Kaspa mainnet</p>
+                <code class="wallet-address" id="address-kaspa">kaspa:qr50z3dhxf346r0xmkj9p6h8evx8yvxu8y4t5v7h22wnysz7umwv7dlefqefy</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-kaspa" data-copied="Kaspa-adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedKaspa"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="fingerprint">
+            <h3 data-i18n="ttlSiteCheckAddresses" class="group-title">Kontrollera adresserna</h3>
+            <p data-i18n="txtSiteCheckAddresses" class="muted">Varje kopia av Crypten kontrollerar sina donationsuppgifter — de här adresserna, vår kontaktadress och namnet på dess utvecklare, Obi Tirips — mot deras SHA3-512-fingeravtryck varje gång den startar, och startar inte om de skiljer sig. Det här är det fingeravtrycket:</p>
+            <code class="hash" id="donation-hash">3e75167db835aa31d405f1de6b35aa4a899d8a275b27ff4519d5b368a479d632c493f484d2d6becbfcee770b93ab89fddb9f0a16b198e14593c4e008a946f8a8</code>
+            <button class="button button-ghost copy" type="button" data-copy="#donation-hash" data-copied="Fingeravtrycket är kopierat." data-i18n-attr="data-copied=msgSiteCopiedFingerprint"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyFingerprint">Kopiera fingeravtrycket</span></button>
+            <p class="muted" data-i18n="txtSiteSignedToo">De är dessutom signerade med Cryptens egen ML-DSA-87-nyckel, som varje kopia av Crypten bär med sig och kontrollerar dem mot. Dess fingeravtryck, samma som under <a data-i18n-part="check" data-i18n="ttlSiteCheckDownload" href="#download">Kontrollera din nedladdning</a>:</p>
+            <code class="hash hash-groups" data-key-fingerprint>f94b4e9b 92a88a5b cbe98be9 71c2065e 953d0828 95183af2 031d74df 5cc468b9 7b0058aa 8c0a6e6c 88f2d1f8 0304ba31 dd6d8ac8 f465b310 d34d8f9f 04a35b1a</code>
+            <p data-i18n="txtSiteDonateOnly" class="fingerprint-note"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Donera bara till adresserna på den här sidan eller i Crypten-appen. Adresser som någon skickar till dig är inte våra.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="refunds card tone-workspace" data-reveal>
+        <div class="refunds-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+          <div>
+            <h3 data-i18n="ttlSiteRefunds">Skickade du för mycket eller fel belopp?</h3>
+            <p data-i18n="txtSiteRefundsLead" class="refunds-lead">Ingen fara, och ingen panik: du har 30 dagar på dig att be om att få tillbaka det.</p>
+          </div>
+        </div>
+        <p data-i18n="txtSiteRefunds">Skriv till oss via e-post — här under <a data-i18n-part="contact" data-i18n="mnuSiteContact" href="#contact">Kontakt</a>, eller under Om i appen, välj ”Begäran om att ändra en donation” — och berätta vad som gick fel: du skickade för mycket, fel belopp, eller du ångrade dig. Vi skickar tillbaka det till dig. Vi är ärliga människor, och ärliga utvecklare.</p>
+        <h4 data-i18n="ttlSiteRules">Reglerna</h4>
+        <ol class="rules">
+          <li data-i18n="txtRefundRule1">Skriv till oss inom 30 dagar från den dag du skickade donationen.</li>
+          <li data-i18n="txtRefundRule2">Skicka oss donationens transaktions-id.</li>
+          <li data-i18n="txtRefundRule3">Skicka oss plånboksadressen du skickade den från — samma som transaktionen visar.</li>
+          <li data-i18n="txtRefundRule4">Vi skickar tillbaka den — allt, eller den del du inte tänkte ge — bara till exakt samma adress.</li>
+        </ol>
+        <p data-i18n="txtRefundReason" class="muted">Varför så strikt: någon som aldrig har donerat skulle kunna göra anspråk på en donation och be att få den skickad till sig. Transaktions-id:t och adressen den kom från visar att donationen är din, och den går inte tillbaka någon annanstans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Questions =========================================================================================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title" data-nav="contact">
+    <div class="container container-narrow">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteQuestions" class="eyebrow tone-key"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Frågor</p>
+        <h2 data-i18n="ttlSiteFaq" id="faq-title">Bra frågor, raka svar</h2>
+      </header>
+      <div class="faq" data-reveal>
+        <details>
+          <summary data-i18n="ttlSiteFaqFree">Är Crypten verkligen gratis?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqFree">Ja. Crypten är gratis att använda, för alla, och förblir gratis — för alltid. Det finns inget konto, ingen prenumeration och ingen reklam. Donationer håller utvecklingen igång, men de är aldrig ett krav.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqForgot">Vad händer om jag glömmer mitt lösenord eller tappar bort min nyckelfil?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqForgot">Då kan det som den nyckeln krypterade inte öppnas igen — inte av dig, inte av oss, inte av någon. Det är det stark kryptering är till för, och Crypten påminner dig om det vid varje start. Spara en kopia av din nyckelfil på ett säkert ställe, till exempel ett USB-minne, och glöm aldrig lösenordet.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSend">Skickar Crypten mina filer eller nycklar någonstans?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqSend">Nej. Crypten arbetar på din dator och skickar ingenting någonstans: inget moln, inget konto, ingen telemetri. Dina filer, dina nycklar och dina lösenord stannar hos dig.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrash">Vad händer om datorn kraschar medan Crypten arbetar?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqCrash">Inget går förlorat. Crypten arbetar aldrig på ditt original och antecknar varje steg medan det pågår, så nästa gång det startar slutför det det avbrutna arbetet eller rullar tillbaka det. Kvar blir läget före åtgärden eller läget efter den — aldrig en halvskriven fil.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqOther">Kan jag öppna mina filer på en annan dator?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqOther">Ja. Crypten på Windows och Linux läser och skriver samma format. Ta med den krypterade filen och dess nyckelfil, lägg till nyckelfilen i Crypten där och lås upp den med lösenordet.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrypto">Vilken kryptografi använder Crypten?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqCrypto">AES-256-GCM — kryptografiversion CV1, via Bouncy Castle — i autentiserade segment om 1 MiB, med en ny HKDF-SHA-512-undernyckel för varje fil. Nyckelfilerna är låsta med ditt lösenord via Argon2id, och varje resultat kontrolleras mot SHA3-512-hashar. En starkare algoritm kan läggas till senare som en ny version, utan att röra något som redan är krypterat.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqUninstall">Vad händer om jag avinstallerar Crypten?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqUninstall">På en dator tar avinstallationen bara bort programmet: dina nyckelfiler och arbetsytor stannar där du sparade dem. Innan du avinstallerar, eller för att flytta till en annan enhet, använd <em>Exportera allt</em> (Inställningar eller Om): det kopierar dina nyckelfiler, arbetsytor och krypterade filer till en enda mapp — ett USB-minne fungerar —, krypterade, som vi rekommenderar, eller okrypterade efter en tydlig varning om att alla som öppnar mappen kan läsa den. Android-appen, fortfarande under utveckling, håller sina nycklar och arbetsytor i sin egen lagring, som en avinstallation raderar: den kommer att hålla en krypterad kopia i en säkerhetskopieringsmapp som du väljer och kunna återställa därifrån. Spara alltid kopior av dina nyckelfiler, och håll själv reda på dina lösenord — Crypten sparar aldrig något.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqContact">Kommer någon från Crypten någonsin att kontakta mig?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqContact">Bara för att svara när du skriver till oss, och bara från <a data-i18n-part="email" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a>. Ingen från Crypten kommer någonsin att be om ditt lösenord, dina nycklar eller dina data: ett meddelande som gör det är inte från oss.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Contact ============================================================================================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteContact" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>Kontakt</p>
+        <h2 data-i18n="ttlSiteContact" id="contact-title">Skriv till oss</h2>
+        <p data-i18n="txtSiteContact" class="section-lead">Ett fel, en idé, något som borde fungera annorlunda, eller en donation som ska tillbaka: välj vad du skriver om, så visas e-postmallen bredvid — ett exempel att kopiera in i ett nytt meddelande i ditt eget e-postprogram.</p>
+      </header>
+      <div class="contact-grid" data-tabs="mail">
+        <div class="contact card tone-brand" data-reveal>
+          <p data-i18n="lblSiteOnlyAddress" class="contact-label">Vår enda adress</p>
+          <p class="contact-address"><a id="contact-address" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a></p>
+          <div class="contact-actions">
+            <button class="button button-primary copy" type="button" data-copy="#contact-address" data-copied="Adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">Kopiera adressen</span></button>
+          </div>
+          <div class="topic-picker">
+            <p data-i18n="txtSiteTopicsLead" class="topics-lead">Vad skriver du om? Välj ett ämne för att se dess e-postmall.</p>
+            <!-- Each template is the app's own mail form (core-desktop Contact.Topic; WebsiteTest compares them). -->
+            <div class="topics" role="tablist" aria-label="E-postmallar" data-i18n-attr="aria-label=altSiteTemplates">
+              <button class="topic tone-danger" type="button" role="tab" id="topic-bug" aria-controls="template-bug" aria-selected="true" data-i18n="lblContactBug"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>Rapportera ett fel<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-encryption" type="button" role="tab" id="topic-feature" aria-controls="template-feature" aria-selected="false" tabindex="-1" data-i18n="lblContactFeature"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>Önska en funktion<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-key" type="button" role="tab" id="topic-change" aria-controls="template-change" aria-selected="false" tabindex="-1" data-i18n="lblContactChange"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>Begär en ändring<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-workspace" type="button" role="tab" id="topic-donation" aria-controls="template-donation" aria-selected="false" tabindex="-1" data-i18n="lblContactDonation"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>Begäran om att ändra en donation<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="templates" data-reveal>
+          <article class="card mail-template tabpanel tone-danger" role="tabpanel" id="template-bug" aria-labelledby="topic-bug" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-postmall — ett exempel att kopiera</p>
+            <h3 data-i18n="lblContactBug">Rapportera ett fel</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">Inget skickas från den här sidan. Kopiera adressen, ämnet och meddelandet till ett nytt mejl i ditt eget e-postprogram, besvara frågorna och skicka det sedan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">Till</dt><dd><code id="template-bug-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-to" data-copied="Adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">Ämne</dt><dd><code data-i18n="lblContactSubjectBug" id="template-bug-subject">Crypten: felrapport</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-subject" data-copied="Ämnet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">Meddelande</dt><dd><pre id="template-bug-body"><span data-i18n="txtContactFormBug">Vad som hände:
+
+
+Vad du väntade dig skulle hända:
+
+
+Steg för att få det att hända igen:
+1. 
+
+Fellogg (valfritt): om du vill kan du bifoga felloggfilen från dagen det hände - eller en .zip med flera - från mappen som ”Visa fellogg” öppnar under Om. Den innehåller inga lösenord, nycklar, filer, filnamn eller något annat som identifierar dig. Bifoga inget annat: vi behöver aldrig dina nycklar, lösenord eller dokument.</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Din Crypten-version och ditt system (Crypten visar dem under Om):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-bug-body" data-copied="Meddelandet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Kopiera meddelandet</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-encryption" role="tabpanel" id="template-feature" aria-labelledby="topic-feature" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-postmall — ett exempel att kopiera</p>
+            <h3 data-i18n="lblContactFeature">Önska en funktion</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">Inget skickas från den här sidan. Kopiera adressen, ämnet och meddelandet till ett nytt mejl i ditt eget e-postprogram, besvara frågorna och skicka det sedan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">Till</dt><dd><code id="template-feature-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-to" data-copied="Adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">Ämne</dt><dd><code data-i18n="lblContactSubjectFeature" id="template-feature-subject">Crypten: funktionsönskemål</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-subject" data-copied="Ämnet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">Meddelande</dt><dd><pre id="template-feature-body"><span data-i18n="txtContactFormFeature">Funktionen du skulle vilja ha:
+
+
+Vad den skulle hjälpa dig med:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Din Crypten-version och ditt system (Crypten visar dem under Om):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-feature-body" data-copied="Meddelandet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Kopiera meddelandet</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-key" role="tabpanel" id="template-change" aria-labelledby="topic-change" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-postmall — ett exempel att kopiera</p>
+            <h3 data-i18n="lblContactChange">Begär en ändring</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">Inget skickas från den här sidan. Kopiera adressen, ämnet och meddelandet till ett nytt mejl i ditt eget e-postprogram, besvara frågorna och skicka det sedan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">Till</dt><dd><code id="template-change-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-change-to" data-copied="Adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">Ämne</dt><dd><code data-i18n="lblContactSubjectChange" id="template-change-subject">Crypten: ändringsbegäran</code><button class="button button-ghost copy" type="button" data-copy="#template-change-subject" data-copied="Ämnet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">Meddelande</dt><dd><pre id="template-change-body"><span data-i18n="txtContactFormChange">Vad som borde fungera annorlunda:
+
+
+Hur det fungerar nu, och varför det är ett problem:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Din Crypten-version och ditt system (Crypten visar dem under Om):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-change-body" data-copied="Meddelandet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Kopiera meddelandet</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-workspace" role="tabpanel" id="template-donation" aria-labelledby="topic-donation" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>E-postmall — ett exempel att kopiera</p>
+            <h3 data-i18n="lblContactDonation">Begäran om att ändra en donation</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">Inget skickas från den här sidan. Kopiera adressen, ämnet och meddelandet till ett nytt mejl i ditt eget e-postprogram, besvara frågorna och skicka det sedan.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">Till</dt><dd><code id="template-donation-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-to" data-copied="Adressen är kopierad." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">Ämne</dt><dd><code data-i18n="lblContactSubjectDonation" id="template-donation-subject">Crypten: begäran om att ändra en donation</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-subject" data-copied="Ämnet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">Kopiera</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">Meddelande</dt><dd><pre id="template-donation-body"><span data-i18n="txtContactFormDonation">Donationens transaktions-id:
+
+
+Plånboksadressen du skickade den från:
+
+
+Kryptovalutan, och nätverket du skickade den på:
+
+
+Dagen du skickade den:
+
+
+Vad som gick fel, och vad du skulle vilja - allt tillbaka, eller den del du inte tänkte ge:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">Din Crypten-version och ditt system (Crypten visar dem under Om):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-donation-body" data-copied="Meddelandet är kopierat." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">Kopiera meddelandet</span></button></dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <aside class="warning contact-warning tone-danger" aria-labelledby="contact-warning-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSiteBeforeWrite" id="contact-warning-title">Innan du skriver — eller svarar</h3>
+        </div>
+        <p data-i18n="txtSiteBeforeWrite">Vi kommer aldrig att be om ditt lösenord, dina nycklar eller dina data. Skriv bara till adressen på den här sidan, och kontrollera alltid vem ett meddelande verkligen kommer från innan du svarar, öppnar länkarna eller laddar ner det som skickas.</p>
+        <p class="muted" data-i18n="txtSiteMistake">Om du skickat en donation av misstag, läs först <a data-i18n-part="rules" data-i18n="lnkSiteRules" href="#donate">reglerna</a>: de säger vad du ska skicka till oss.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Who is Obi Tirips? ================================================================================== -->
+  <section class="section obi" id="obi" aria-labelledby="obi-title">
+    <div class="container">
+      <div class="obi-intro">
+        <div class="obi-copy">
+          <header class="section-head section-head-start" data-reveal>
+            <p data-i18n="lblSiteObiDeveloper" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Utvecklaren bakom Crypten</p>
+            <h2 id="obi-title" data-i18n="ttlSiteObi">Vem är <span class="obi-name" data-i18n-part="name">Obi Tirips</span>?</h2>
+          </header>
+          <p data-i18n="txtSiteObiLead" class="obi-lead" data-reveal>En programmerare — och ett löfte.</p>
+          <p data-i18n="txtSiteObiIntro" class="obi-text" data-reveal>Obi Tirips är en erfaren programmerare som bygger de verktyg som friheten behöver — och ger dem till alla, gratis.</p>
+          <div class="expertise" data-reveal>
+            <p data-i18n="lblSiteSpecialized" class="expertise-label" id="expertise-label">Specialiserad på</p>
+            <ul class="expertise-list" aria-labelledby="expertise-label">
+              <li data-i18n="lblSiteCryptography" class="tone-key"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg>Kryptografi</li>
+              <li data-i18n="lblSiteDigitalSecurity" class="tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Digital säkerhet</li>
+              <li data-i18n="lblSiteDecentralizedSystems" class="tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-network"/></svg>Decentraliserade system</li>
+              <li data-i18n="lblSiteFinancialSystems" class="tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg>Finansiella system</li>
+            </ul>
+          </div>
+          <p data-i18n="txtSiteObiGuardian" class="obi-text muted" data-reveal>Obi är en väktare av sann frihet och av allt som lever — och står emot ondskan, var den än härskar.</p>
+        </div>
+        <div class="card dossier tone-password" data-reveal>
+          <div class="dossier-head">
+            <p data-i18n="lblSiteProfile" class="dossier-label">Profil</p>
+          </div>
+          <div class="emblem portrait">
+            <svg class="emblem-art" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+              <g class="emblem-orbit emblem-orbit-reverse">
+                <circle class="emblem-path" cx="120" cy="120" r="110"/>
+                <circle class="emblem-satellite" cx="120" cy="230" r="5"/>
+              </g>
+            </svg>
+            <img class="portrait-photo" data-i18n-attr="alt=altSiteObiPortrait" src="../img/obi-tirips.webp" width="640" height="640" loading="lazy" decoding="async"
+                 alt="Obi Tirips profilbild: en gestalt med huva i vitt och guld, med en gloria av ljus bakom huvan och vingar av ljus vid axeln.">
+          </div>
+          <dl class="dossier-facts">
+            <div><dt data-i18n="lblSiteName">Namn</dt><dd>Obi Tirips</dd></div>
+            <div><dt data-i18n="lblSiteProfession">Yrke</dt><dd data-i18n="lblSiteProgrammer">Programmerare</dd></div>
+            <div><dt data-i18n="lblSiteWorksFor">Arbetar för</dt><dd data-i18n="lblSiteFreedom">Friheten</dd></div>
+            <div><dt data-i18n="lblSiteTools">Verktyg</dt><dd data-i18n="lblSiteKnowledgeTechnology">Kunskap och teknik</dd></div>
+            <div><dt data-i18n="lblSiteStandsAgainst">Står emot</dt><dd data-i18n="lblSiteEvil">Ondskan, i alla former</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="manifesto">
+        <header class="section-head" data-reveal>
+          <p data-i18n="lblSiteObiWords" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>Med Obis egna ord</p>
+          <h3 data-i18n="ttlSitePath" class="obi-subtitle">Vägen vi väljer</h3>
+        </header>
+        <div class="chapters">
+          <article class="chapter tone-danger" data-reveal>
+            <span class="chapter-number" aria-hidden="true">I</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterSystem">Ett tusenårigt system</h4>
+              <p data-i18n="txtSiteChapterSystem">Regeringarna har blivit korrupta bortom all räddning. Sättet vi styrs på är ett system som är tusentals år gammalt, och det måste ersättas med något bättre — innan det förslavar mänskligheten ännu mer, och innan det utplånar oss från jordens yta, tillsammans med den här planeten och allt som lever på den.</p>
+            </div>
+          </article>
+          <article class="chapter tone-encryption" data-reveal>
+            <span class="chapter-number" aria-hidden="true">II</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterGovernment">Regeringen är inte din vän</h4>
+              <p data-i18n="txtSiteChapterGovernment">Inte någonstans i världen. Regeringarna har tappat kontrollen, och de styr för sin egen skull. De manipulerar oss och splittrar oss — folket. De tar pengarna du har slitit för och ger dem till sig själva, till jättelika koncerner, till eliterna och till meningslösa projekt; det som blir över, om något, sipprar ner till de fattiga.</p>
+              <p data-i18n="txtSiteChapterGovernmentTurn" class="chapter-turn">De kontrollerar en enorm del av ekonomin. <strong>Men inte kryptovalutorna.</strong></p>
+            </div>
+          </article>
+          <article class="chapter tone-password" data-reveal>
+            <span class="chapter-number" aria-hidden="true">III</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterSpirit">Vår ande måste hinna ikapp</h4>
+              <p data-i18n="txtSiteChapterSpiritQuote" class="chapter-quote">All teknik kan användas till gott eller till ont.</p>
+              <p data-i18n="txtSiteChapterSpirit">Mänskligheten har kommit långt tekniskt, men bara en liten bit andligt — och vår karaktär och vår ande måste växa lika mycket. Som människor måste vi fråga oss vilken väg vi tar och vad vi väljer.</p>
+            </div>
+          </article>
+          <article class="chapter tone-workspace" data-reveal>
+            <span class="chapter-number" aria-hidden="true">IV</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterFreedom">Frihet, byggd i kod</h4>
+              <p data-i18n="txtSiteChapterFreedom">Jag ska göra allt jag kan för att ge mänskligheten frihet — genom teknik, genom anonymitet, genom oberoende. Inte genom att be om den, utan genom att bygga den, och ge den till alla, gratis.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="awaken">
+        <p data-i18n="ttlSiteAwaken" class="awaken-call" data-reveal>Öppna ögonen.<br><span class="awaken-accent">Vakna.</span></p>
+        <ul class="cards cards-4 before-list">
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-unlock"/></svg></span>
+            <p data-i18n="lblSiteBeforeTake" class="before-verb">Innan de tar</p>
+            <p data-i18n="lblSiteYourFreedom" class="before-what">din frihet</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>
+            <p data-i18n="lblSiteBeforeControl" class="before-verb">Innan de styr</p>
+            <p data-i18n="lblSiteYourLife" class="before-what">ditt liv</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+            <p data-i18n="lblSiteBeforeDecide" class="before-verb">Innan de bestämmer</p>
+            <p data-i18n="lblSiteBuyAndSell" class="before-what">vad du får köpa och sälja</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+            <p data-i18n="lblSiteBeforeControl" class="before-verb">Innan de styr</p>
+            <p data-i18n="lblSiteBankAccount" class="before-what">ditt bankkonto</p>
+          </li>
+        </ul>
+      </div>
+
+      <blockquote class="creed" data-reveal>
+        <p data-i18n="txtSiteCreed" class="creed-line">Kunskap och teknik är vår frihet.</p>
+        <p data-i18n="txtSiteCreedCall" class="creed-call">Tro mig. <strong>Stå emot deras system.</strong> Godta det inte. Anamma det inte.</p>
+      </blockquote>
+
+      <div class="roadmap">
+        <header class="section-head" data-reveal>
+          <p data-i18n="lblSiteComing" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-compass"/></svg>Det som kommer</p>
+          <h3 data-i18n="ttlSiteSmallStep" class="obi-subtitle">Den här programvaran är bara ett litet steg</h3>
+          <p data-i18n="txtSiteSmallStep" class="section-lead">— av det som snart kommer.</p>
+        </header>
+        <ol class="milestones">
+          <li class="milestone tone-encryption" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-monitor"/></svg></span>
+            <p data-i18n="lblSiteHereToday" class="milestone-when">Här i dag</p>
+            <h4 data-i18n="ttlSiteDesktopApp">Crypten för datorn</h4>
+            <p data-i18n="txtSiteMilestoneDesktop">Filer, mappar och hela arbetsytor, krypterade på Windows och Linux. Gratis, för alltid.</p>
+          </li>
+          <li class="milestone tone-brand" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-phone"/></svg></span>
+            <p data-i18n="lblSiteNextStep" class="milestone-when">Nästa steg</p>
+            <h4 data-i18n="ttlSiteAndroidApp">Crypten för Android</h4>
+            <p data-i18n="txtSiteMilestoneAndroid">Samma skydd och samma format, i fickan.</p>
+          </li>
+          <li class="milestone tone-workspace" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-network"/></svg></span>
+            <p data-i18n="lblSiteSurpriseWhen" class="milestone-when">Mitten av 2027 · den stora överraskningen</p>
+            <h4>Neuralchain</h4>
+            <p data-i18n="txtSiteMilestoneNeuralchain">Ett postkvant finansiellt system för kryptovalutor. Blockkedjans nästa steg.</p>
+          </li>
+        </ol>
+
+        <article class="neuralchain tone-workspace" aria-labelledby="neuralchain-title" data-reveal>
+          <div class="neuralchain-inner">
+            <div class="neuralchain-head">
+              <div class="neuralchain-copy">
+                <p data-i18n="lblSiteSurprise" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-network"/></svg>Den stora överraskningen · mitten av 2027</p>
+                <h4 class="neuralchain-title" id="neuralchain-title">Neuralchain</h4>
+                <p data-i18n="ttlSiteNeuralchainTagline" class="neuralchain-tagline">Nya koncept. En ny arkitektur. Blockkedjans nästa steg.</p>
+                <p data-i18n="txtSiteNeuralchain" class="neuralchain-text">Ett nytt postkvant (PQC) finansiellt system för kryptovalutor — decentraliserat, öppen källkod och gratis, för er alla. Jag tror att elitens nästa plan är en stor finanskris och en tid av global instabilitet. Neuralchain ska vara redo innan den kommer, så att du behåller det som är ditt, i ett nätverk som ingen äger.</p>
+              </div>
+              <svg class="neural-net" viewBox="0 0 400 240" aria-hidden="true" focusable="false">
+                <g class="net-links">
+                  <path d="M50 50 L200 30 M50 50 L200 90 M50 50 L200 150 M50 50 L200 210"/>
+                  <path d="M50 120 L200 30 M50 120 L200 90 M50 120 L200 150 M50 120 L200 210"/>
+                  <path d="M50 190 L200 30 M50 190 L200 90 M50 190 L200 150 M50 190 L200 210"/>
+                  <path d="M200 30 L350 50 M200 30 L350 120 M200 30 L350 190"/>
+                  <path d="M200 90 L350 50 M200 90 L350 120 M200 90 L350 190"/>
+                  <path d="M200 150 L350 50 M200 150 L350 120 M200 150 L350 190"/>
+                  <path d="M200 210 L350 50 M200 210 L350 120 M200 210 L350 190"/>
+                </g>
+                <g class="net-pulses">
+                  <path d="M50 120 L200 30 L350 120" pathLength="100"/>
+                  <path d="M50 50 L200 150 L350 50" pathLength="100"/>
+                  <path d="M50 190 L200 90 L350 190" pathLength="100"/>
+                  <path d="M50 120 L200 210 L350 120" pathLength="100"/>
+                </g>
+                <g class="net-nodes">
+                  <circle cx="50" cy="50" r="8"/>
+                  <circle cx="50" cy="120" r="8"/>
+                  <circle cx="50" cy="190" r="8"/>
+                  <circle cx="200" cy="30" r="8"/>
+                  <circle cx="200" cy="90" r="8"/>
+                  <circle cx="200" cy="150" r="8"/>
+                  <circle cx="200" cy="210" r="8"/>
+                  <circle cx="350" cy="50" r="8"/>
+                  <circle cx="350" cy="120" r="8"/>
+                  <circle cx="350" cy="190" r="8"/>
+                </g>
+              </svg>
+            </div>
+            <ul class="cards cards-3 neural-features">
+              <li class="card tone-key">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+                <h5 data-i18n="ttlSiteNcSignatures">Postkvanta signaturer</h5>
+                <p data-i18n="txtSiteNcSignatures">ML-DSA-87, den starkaste nivån i standarden FIPS 204, gjord för att stå emot kvantdatorer lika väl som dagens. Samma algoritm signerar redan Crypten.</p>
+              </li>
+              <li class="card tone-workspace">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+                <h5 data-i18n="ttlSiteNcUpgradeable">Utbytbar kryptografi</h5>
+                <p data-i18n="txtSiteNcUpgradeable">Dess algoritmer kan bytas ut utan att äventyra nätverket — så det förblir säkert, hur långt datorerna än kommer.</p>
+              </li>
+              <li class="card tone-brand">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+                <h5 data-i18n="ttlSiteNcOpen">Decentraliserat, öppen källkod, gratis</h5>
+                <p data-i18n="txtSiteNcOpen">Ingen ägare, ingen grindvakt, ingen tillåtelse att be om. För alla.</p>
+              </li>
+              <li class="card tone-password">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg></span>
+                <h5 data-i18n="ttlSiteNcConsensus">En ytterst säker konsensus</h5>
+                <p data-i18n="txtSiteNcConsensus">Sättet nätverket kommer överens på är framför allt utformat för att vara säkert.</p>
+              </li>
+              <li class="card tone-encryption">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+                <h5 data-i18n="ttlSiteNcHeritage">Arv och efterträdare</h5>
+                <p data-i18n="txtSiteNcHeritage">Det du äger kan gå vidare till de människor du väljer.</p>
+              </li>
+              <li class="card tone-decryption">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+                <h5 data-i18n="ttlSiteNcTransactions">Direkta, schemalagda, återkommande</h5>
+                <p data-i18n="txtSiteNcTransactions">Nya typer av transaktioner: just nu, vid en tid du bestämmer, eller om och om igen.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="obi-sign" data-reveal>
+        <p data-i18n="txtSiteObiPledge" class="pledge">Frihet genom teknik, anonymitet och oberoende.</p>
+        <p class="signature">— Obi Tirips</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== More apps: the apps' About section, in core MoreApps's words (WebsiteTest) ========================== -->
+  <section class="section" id="more" aria-labelledby="more-title" data-nav="obi">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="ttlMoreApps" class="eyebrow tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg>Fler appar</p>
+        <h2 data-i18n="ttlSiteMoreFromMakers" id="more-title">Mer från skaparna av Crypten</h2>
+        <p data-i18n="txtMoreApps" class="section-lead">Andra gratis verktyg från skaparna av Crypten, gjorda på samma sätt: offline, utan att något samlas in eller skickas.</p>
+      </header>
+      <article class="card tone-encryption more-app" id="more-wallet-organizer" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+        <h3>Crypten Wallet Organizer</h3>
+        <p data-i18n="ttlMoreAppWalletOrganizer" class="more-tagline">Varje plånbokshemlighet, i en krypterad arbetsyta</p>
+        <p data-i18n="txtMoreAppWalletOrganizer">Förvarar nätverken du använder, dina plånboksadresser, de privata nycklarna och återställningsfraserna bakom dem och lösenorden till dina plånboksappar i en krypterad arbetsyta, på din egen enhet. Byggd på Cryptens motor går den aldrig ut på nätet — ett kassaskåp, inte en plånbok.</p>
+        <a data-i18n="btnSiteVisitWebsite" class="button button-primary more-link" href="https://obi-tirips.github.io/crypten-wallet-organizer/" rel="noopener noreferrer" target="_blank">
+          <svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg>Besök webbplatsen
+        </a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#home">
+        <svg class="glyph brand-mark" aria-hidden="true"><use href="#g-shield-lock"/></svg>
+        <span class="brand-name">Crypten</span>
+      </a>
+      <p data-i18n="txtSiteSlogan">Kryptera allt. Förlora inget.</p>
+      <p data-i18n="txtSiteFreeForEveryone" class="muted">Gratis för alla, för alltid.</p>
+    </div>
+    <nav class="footer-links" aria-label="Mer" data-i18n-attr="aria-label=altSiteFooterMenu">
+      <ul>
+        <li><a data-i18n="mnuSiteFeatures" href="#features">Funktioner</a></li>
+        <li><a data-i18n="mnuSiteSecurity" href="#security">Säkerhet</a></li>
+        <li><a data-i18n="mnuSitePrivacy" href="#privacy">Integritet</a></li>
+        <li><a data-i18n="mnuSitePrivacyPolicy" href="privacy.html">Integritetspolicy</a></li>
+        <li><a data-i18n="btnSiteDownload" href="#download">Ladda ner</a></li>
+      </ul>
+      <ul>
+        <li><a data-i18n="mnuSiteFree" href="#free">Gratis för alltid</a></li>
+        <li><a data-i18n="mnuSiteDonate" href="#donate">Donera</a></li>
+        <li><a data-i18n="mnuSiteQuestions" href="#faq">Frågor</a></li>
+        <li><a data-i18n="mnuSiteContact" href="#contact">Kontakt</a></li>
+        <li><a data-i18n="mnuSiteObi" href="#obi">Vem är Obi Tirips?</a></li>
+        <li><a data-i18n="ttlMoreApps" href="#more">Fler appar</a></li>
+      </ul>
+    </nav>
+    <p class="footer-note tone-workspace">
+      <svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>
+      <span data-i18n="txtSiteNoCookies">Den här webbplatsen sätter inga kakor, kör inga spårare och laddar inget från någon annan: allt du ser kommer från dess egna få filer.</span>
+    </p>
+  </div>
+  <div class="container footer-bottom">
+    <p data-i18n="txtSiteCopyright">© 2026 Crypten · Version <span data-i18n-part="version" data-version>0.0.1</span></p>
+    <a data-i18n="lnkSiteBackToTop" class="to-top" href="#home">Till toppen<svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg></a>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" data-say-copied="Kopierat." data-say-copied-label="Kopierat" data-say-refused="Din webbläsare lät inte sidan kopiera det: markera texten och kopiera den själv." data-say-example="En exempellänk: Cryptens första offentliga version har inte kommit ut än." data-i18n-attr="data-say-copied=msgSiteCopied;data-say-copied-label=lblSiteCopied;data-say-refused=errSiteCopyRefused;data-say-example=msgSiteExampleLink" data-toast></div>
+</body>
+</html>

@@ -1,0 +1,1318 @@
+<!doctype html>
+<html lang="ko-KR" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Everything comes from this site's own files: no scripts, styles, fonts or pictures from anyone else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-i18n="ttlSitePage">Crypten — 모든 것을 암호화하세요. 아무것도 잃지 마세요.</title>
+  <meta name="description" content="Crypten은 파일, 폴더, 작업 공간 전체를 AES-256-GCM으로 암호화하고, 모든 결과를 SHA3-512로 확인하며, 절대 아무것도 덮어쓰지 않습니다. 모두에게 영원히 무료이며 Windows와 Linux에서 사용할 수 있습니다." data-i18n-attr="content=txtSiteDescription">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#050a17" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7faff" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Crypten — 모든 것을 암호화하세요. 아무것도 잃지 마세요." data-i18n-attr="content=ttlSitePage">
+  <meta property="og:description" content="모든 결과를 확인하고 절대 아무것도 덮어쓰지 않는 무료 파일·폴더·작업 공간 암호화." data-i18n-attr="content=txtSiteShareDescription">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../img/favicon-16.png" sizes="16x16" type="image/png">
+  <!-- alternates:start (this page in every language: written by WebsitePages, docs/LANGUAGES.md) -->
+  <link rel="alternate" hreflang="ar" href="https://obi-tirips.github.io/crypten/ar/">
+  <link rel="alternate" hreflang="bn-BD" href="https://obi-tirips.github.io/crypten/bn-BD/">
+  <link rel="alternate" hreflang="zh-CN" href="https://obi-tirips.github.io/crypten/zh-CN/">
+  <link rel="alternate" hreflang="nl-NL" href="https://obi-tirips.github.io/crypten/nl-NL/">
+  <link rel="alternate" hreflang="en-US" href="https://obi-tirips.github.io/crypten/">
+  <link rel="alternate" hreflang="fi-FI" href="https://obi-tirips.github.io/crypten/fi-FI/">
+  <link rel="alternate" hreflang="fr-FR" href="https://obi-tirips.github.io/crypten/fr-FR/">
+  <link rel="alternate" hreflang="de-DE" href="https://obi-tirips.github.io/crypten/de-DE/">
+  <link rel="alternate" hreflang="el-GR" href="https://obi-tirips.github.io/crypten/el-GR/">
+  <link rel="alternate" hreflang="hi-IN" href="https://obi-tirips.github.io/crypten/hi-IN/">
+  <link rel="alternate" hreflang="hu-HU" href="https://obi-tirips.github.io/crypten/hu-HU/">
+  <link rel="alternate" hreflang="id-ID" href="https://obi-tirips.github.io/crypten/id-ID/">
+  <link rel="alternate" hreflang="it-IT" href="https://obi-tirips.github.io/crypten/it-IT/">
+  <link rel="alternate" hreflang="ja-JP" href="https://obi-tirips.github.io/crypten/ja-JP/">
+  <link rel="alternate" hreflang="ko-KR" href="https://obi-tirips.github.io/crypten/ko-KR/">
+  <link rel="alternate" hreflang="ar-LB" href="https://obi-tirips.github.io/crypten/ar-LB/">
+  <link rel="alternate" hreflang="nb-NO" href="https://obi-tirips.github.io/crypten/nb-NO/">
+  <link rel="alternate" hreflang="pl-PL" href="https://obi-tirips.github.io/crypten/pl-PL/">
+  <link rel="alternate" hreflang="pt-BR" href="https://obi-tirips.github.io/crypten/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://obi-tirips.github.io/crypten/pt-PT/">
+  <link rel="alternate" hreflang="ro-RO" href="https://obi-tirips.github.io/crypten/ro-RO/">
+  <link rel="alternate" hreflang="ru-RU" href="https://obi-tirips.github.io/crypten/ru-RU/">
+  <link rel="alternate" hreflang="es-ES" href="https://obi-tirips.github.io/crypten/es-ES/">
+  <link rel="alternate" hreflang="sv-SE" href="https://obi-tirips.github.io/crypten/sv-SE/">
+  <link rel="alternate" hreflang="th-TH" href="https://obi-tirips.github.io/crypten/th-TH/">
+  <link rel="alternate" hreflang="tr-TR" href="https://obi-tirips.github.io/crypten/tr-TR/">
+  <link rel="alternate" hreflang="ur-PK" href="https://obi-tirips.github.io/crypten/ur-PK/">
+  <link rel="alternate" hreflang="vi-VN" href="https://obi-tirips.github.io/crypten/vi-VN/">
+  <link rel="alternate" hreflang="x-default" href="https://obi-tirips.github.io/crypten/">
+  <!-- alternates:end -->
+  <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/theme.js"></script>
+  <script src="../js/qr.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+<!-- Line icons: the path data of the app's Glyph.java (README.md, "Icons") on its 24 x 24 grid; download, menu, copy,
+     mail, monitor, phone and network are the website's own, drawn the same way. -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="g-shield-lock" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M10 11.3 H14 A0.9 0.9 0 0 1 14.9 12.2 V14.9 A0.9 0.9 0 0 1 14 15.8 H10 A0.9 0.9 0 0 1 9.1 14.9 V12.2 A0.9 0.9 0 0 1 10 11.3 Z M10.4 11.3 V9.9 A1.6 1.6 0 0 1 13.6 9.9 V11.3 M12 13.55 h0.01"/></symbol>
+  <symbol id="g-shield-check" viewBox="0 0 24 24"><path d="M12 2.9 L19.1 5.7 V11.3 C19.1 15.9 16.1 19.5 12 21.1 C7.9 19.5 4.9 15.9 4.9 11.3 V5.7 Z M8.9 12.1 L11.1 14.3 L15.3 10"/></symbol>
+  <symbol id="g-layers" viewBox="0 0 24 24"><path d="M12 3.6 L20.4 8 L12 12.4 L3.6 8 Z M3.6 12 L12 16.4 L20.4 12 M3.6 16 L12 20.4 L20.4 16"/></symbol>
+  <symbol id="g-file" viewBox="0 0 24 24"><path d="M14 3.2 H7.3 A1.8 1.8 0 0 0 5.5 5 V19 A1.8 1.8 0 0 0 7.3 20.8 H16.7 A1.8 1.8 0 0 0 18.5 19 V7.7 Z M14 3.2 V7.7 H18.5 M8.6 11.8 H15.4 M8.6 15.2 H13.2"/></symbol>
+  <symbol id="g-file-lock" viewBox="0 0 24 24"><path d="M11.2 20.8 H7.3 A1.8 1.8 0 0 1 5.5 19 V5 A1.8 1.8 0 0 1 7.3 3.2 H14 L18.5 7.7 V11 M14 3.2 V7.7 H18.5 M8.6 11.8 H14 M8.6 15.2 H10.8 M14.4 15.1 H19.4 A1.1 1.1 0 0 1 20.5 16.2 V19.8 A1.1 1.1 0 0 1 19.4 20.9 H14.4 A1.1 1.1 0 0 1 13.3 19.8 V16.2 A1.1 1.1 0 0 1 14.4 15.1 Z M15 15.1 V13.6 A1.9 1.9 0 0 1 18.8 13.6 V15.1 M16.9 18 h0.01"/></symbol>
+  <symbol id="g-folder-lock" viewBox="0 0 24 24"><path d="M11.2 19.4 H5.2 A1.8 1.8 0 0 1 3.4 17.6 V7.2 A1.8 1.8 0 0 1 5.2 5.4 H9.4 L11.4 7.6 H18.8 A1.8 1.8 0 0 1 20.6 9.4 V11.2 M14.4 15.1 H19.4 A1.1 1.1 0 0 1 20.5 16.2 V19.8 A1.1 1.1 0 0 1 19.4 20.9 H14.4 A1.1 1.1 0 0 1 13.3 19.8 V16.2 A1.1 1.1 0 0 1 14.4 15.1 Z M15 15.1 V13.6 A1.9 1.9 0 0 1 18.8 13.6 V15.1 M16.9 18 h0.01"/></symbol>
+  <symbol id="g-doc-check" viewBox="0 0 24 24"><path d="M11.2 20.8 H7.3 A1.8 1.8 0 0 1 5.5 19 V5 A1.8 1.8 0 0 1 7.3 3.2 H14 L18.5 7.7 V11 M14 3.2 V7.7 H18.5 M8.6 11.8 H14 M8.6 15.2 H10.8 M20.7 17.1 A3.7 3.7 0 1 1 13.3 17.1 A3.7 3.7 0 1 1 20.7 17.1 Z M15.3 17.2 L16.5 18.4 L18.8 15.9"/></symbol>
+  <symbol id="g-key" viewBox="0 0 24 24"><path d="M11.4 16.3 A3.7 3.7 0 1 1 4 16.3 A3.7 3.7 0 1 1 11.4 16.3 Z M10.3 13.7 L19.6 4.4 M16.3 7.7 L18.6 10 M14 10 L15.8 11.8"/></symbol>
+  <symbol id="g-padlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.6 8 V10.6 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-unlock" viewBox="0 0 24 24"><path d="M7.6 10.6 H16.4 A2 2 0 0 1 18.4 12.6 V18.4 A2 2 0 0 1 16.4 20.4 H7.6 A2 2 0 0 1 5.6 18.4 V12.6 A2 2 0 0 1 7.6 10.6 Z M8.4 10.6 V8 A3.6 3.6 0 0 1 15.4 6.8 M12 14.3 V16.7"/></symbol>
+  <symbol id="g-password" viewBox="0 0 24 24"><path d="M6.6 10.4 H17.4 A2.2 2.2 0 0 1 19.6 12.6 V18 A2.2 2.2 0 0 1 17.4 20.2 H6.6 A2.2 2.2 0 0 1 4.4 18 V12.6 A2.2 2.2 0 0 1 6.6 10.4 Z M8.2 10.4 V7.8 A3.8 3.8 0 0 1 15.8 7.8 V10.4 M8.7 15.3 h0.01 M12 15.3 h0.01 M15.3 15.3 h0.01"/></symbol>
+  <symbol id="g-gear" viewBox="0 0 24 24"><path d="M10.05 4.86 L10.35 2.54 A9.6 9.6 0 0 1 13.65 2.54 L13.95 4.86 A7.4 7.4 0 0 1 15.67 5.57 L15.67 5.57 L17.52 4.15 A9.6 9.6 0 0 1 19.85 6.48 L18.43 8.33 A7.4 7.4 0 0 1 19.14 10.05 L19.14 10.05 L21.46 10.35 A9.6 9.6 0 0 1 21.46 13.65 L19.14 13.95 A7.4 7.4 0 0 1 18.43 15.67 L18.43 15.67 L19.85 17.52 A9.6 9.6 0 0 1 17.52 19.85 L15.67 18.43 A7.4 7.4 0 0 1 13.95 19.14 L13.95 19.14 L13.65 21.46 A9.6 9.6 0 0 1 10.35 21.46 L10.05 19.14 A7.4 7.4 0 0 1 8.33 18.43 L8.33 18.43 L6.48 19.85 A9.6 9.6 0 0 1 4.15 17.52 L5.57 15.67 A7.4 7.4 0 0 1 4.86 13.95 L4.86 13.95 L2.54 13.65 A9.6 9.6 0 0 1 2.54 10.35 L4.86 10.05 A7.4 7.4 0 0 1 5.57 8.33 L5.57 8.33 L4.15 6.48 A9.6 9.6 0 0 1 6.48 4.15 L8.33 5.57 A7.4 7.4 0 0 1 10.05 4.86 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z"/></symbol>
+  <symbol id="g-info" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M12 11 V16.6 M12 7.9 h0.01"/></symbol>
+  <symbol id="g-compass" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M15.6 8.4 L13.5 13.5 L8.4 15.6 L10.5 10.5 Z"/></symbol>
+  <symbol id="g-bolt" viewBox="0 0 24 24"><path d="M13.3 2.7 L5.7 13.4 H11.6 L10.7 21.3 L18.3 10.6 H12.4 Z"/></symbol>
+  <symbol id="g-chevron-right" viewBox="0 0 24 24"><path d="M9.4 5.6 L15.8 12 L9.4 18.4"/></symbol>
+  <symbol id="g-arrow-up" viewBox="0 0 24 24"><path d="M12 19.4 V4.8 M6.4 10.4 L12 4.8 L17.6 10.4"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="M5 12.7 L9.7 17.4 L19.1 7.3"/></symbol>
+  <symbol id="g-close" viewBox="0 0 24 24"><path d="M6.5 6.5 L17.5 17.5 M17.5 6.5 L6.5 17.5"/></symbol>
+  <symbol id="g-sun" viewBox="0 0 24 24"><path d="M15.8 12 A3.8 3.8 0 1 1 8.2 12 A3.8 3.8 0 1 1 15.8 12 Z M18.6 12 L21.1 12 M16.67 16.67 L18.43 18.43 M12 18.6 L12 21.1 M7.33 16.67 L5.57 18.43 M5.4 12 L2.9 12 M7.33 7.33 L5.57 5.57 M12 5.4 L12 2.9 M16.67 7.33 L18.43 5.57"/></symbol>
+  <symbol id="g-moon" viewBox="0 0 24 24"><path d="M19.4 14.7 A8 8 0 1 1 9.3 4.6 A6.3 6.3 0 0 0 19.4 14.7 Z"/></symbol>
+  <symbol id="g-swap" viewBox="0 0 24 24"><path d="M5 8.4 H18.6 M15.2 5 L18.6 8.4 L15.2 11.8 M19 15.6 H5.4 M8.8 12.2 L5.4 15.6 L8.8 19"/></symbol>
+  <symbol id="g-warning" viewBox="0 0 24 24"><path d="M12 3.8 L20.8 19.6 H3.2 Z M12 9.8 V14 M12 16.9 h0.01"/></symbol>
+  <symbol id="g-refresh" viewBox="0 0 24 24"><path d="M19.3 13.6 A7.4 7.4 0 1 1 17.7 7.3 L19.6 8.2 M19.6 3.6 V8.2 H15"/></symbol>
+  <symbol id="g-open-in-new" viewBox="0 0 24 24"><path d="M13.8 4.2 H19.8 V10.2 M19.8 4.2 L11.4 12.6 M17.8 13.8 V18.4 A1.6 1.6 0 0 1 16.2 20 H5.6 A1.6 1.6 0 0 1 4 18.4 V7.8 A1.6 1.6 0 0 1 5.6 6.2 H10.2"/></symbol>
+  <symbol id="g-eye" viewBox="0 0 24 24"><path d="M2.8 12 C5.2 7.7 8.4 5.6 12 5.6 C15.6 5.6 18.8 7.7 21.2 12 C18.8 16.3 15.6 18.4 12 18.4 C8.4 18.4 5.2 16.3 2.8 12 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12 Z"/></symbol>
+  <symbol id="g-heart" viewBox="0 0 24 24"><path d="M12 20 C8.6 17.7 3.6 14.1 3.6 9.4 A4.4 4.4 0 0 1 12 7.5 A4.4 4.4 0 0 1 20.4 9.4 C20.4 14.1 15.4 17.7 12 20 Z"/></symbol>
+  <symbol id="g-globe" viewBox="0 0 24 24"><path d="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 Z M3 12 H21 M12 3 A13 13 0 0 0 12 21 A13 13 0 0 0 12 3"/></symbol>
+  <symbol id="g-download" viewBox="0 0 24 24"><path d="M12 4 V15 M7.4 10.6 L12 15.2 L16.6 10.6 M4.6 15.8 V18.2 A1.8 1.8 0 0 0 6.4 20 H17.6 A1.8 1.8 0 0 0 19.4 18.2 V15.8"/></symbol>
+  <symbol id="g-menu" viewBox="0 0 24 24"><path d="M4.4 7 H19.6 M4.4 12 H19.6 M4.4 17 H19.6"/></symbol>
+  <symbol id="g-copy" viewBox="0 0 24 24"><path d="M10.6 8.6 H18 A2 2 0 0 1 20 10.6 V18 A2 2 0 0 1 18 20 H10.6 A2 2 0 0 1 8.6 18 V10.6 A2 2 0 0 1 10.6 8.6 Z M15.4 8.6 V6 A2 2 0 0 0 13.4 4 H6 A2 2 0 0 0 4 6 V13.4 A2 2 0 0 0 6 15.4 H8.6"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M5.6 5.6 H18.4 A2.2 2.2 0 0 1 20.6 7.8 V16.2 A2.2 2.2 0 0 1 18.4 18.4 H5.6 A2.2 2.2 0 0 1 3.4 16.2 V7.8 A2.2 2.2 0 0 1 5.6 5.6 Z M4.2 7.4 L12 13 L19.8 7.4"/></symbol>
+  <symbol id="g-monitor" viewBox="0 0 24 24"><path d="M4.6 4.4 H19.4 A1.6 1.6 0 0 1 21 6 V15 A1.6 1.6 0 0 1 19.4 16.6 H4.6 A1.6 1.6 0 0 1 3 15 V6 A1.6 1.6 0 0 1 4.6 4.4 Z M12 16.6 V19.8 M8.2 19.8 H15.8"/></symbol>
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M8.4 2.8 H15.6 A1.8 1.8 0 0 1 17.4 4.6 V19.4 A1.8 1.8 0 0 1 15.6 21.2 H8.4 A1.8 1.8 0 0 1 6.6 19.4 V4.6 A1.8 1.8 0 0 1 8.4 2.8 Z M10.8 18.2 H13.2"/></symbol>
+  <symbol id="g-network" viewBox="0 0 24 24"><path d="M14.2 5 A2.2 2.2 0 1 1 9.8 5 A2.2 2.2 0 1 1 14.2 5 Z M7.7 17.6 A2.2 2.2 0 1 1 3.3 17.6 A2.2 2.2 0 1 1 7.7 17.6 Z M20.7 17.6 A2.2 2.2 0 1 1 16.3 17.6 A2.2 2.2 0 1 1 20.7 17.6 Z M10.7 7.5 L6.8 15.1 M13.3 7.5 L17.2 15.1 M8.3 17.6 H15.7"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main" data-i18n="lnkSiteSkip">본문으로 건너뛰기</a>
+<canvas class="sky sky-base" aria-hidden="true"></canvas>
+<canvas class="sky sky-stars" aria-hidden="true"></canvas>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="topbar" data-topbar>
+  <nav class="nav container" aria-label="주 메뉴" data-i18n-attr="aria-label=altSiteMainMenu">
+    <a class="brand" href="#home">
+      <svg class="glyph brand-mark" aria-hidden="true"><use href="#g-shield-lock"/></svg>
+      <span class="brand-name">Crypten</span>
+    </a>
+    <button class="icon-button nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="메뉴 열기" data-label-open="메뉴 열기" data-label-close="메뉴 닫기" data-i18n-attr="aria-label=altSiteMenuOpen;data-label-open=altSiteMenuOpen;data-label-close=altSiteMenuClose" data-nav-toggle>
+      <svg class="glyph icon-open" aria-hidden="true"><use href="#g-menu"/></svg>
+      <svg class="glyph icon-shut" aria-hidden="true"><use href="#g-close"/></svg>
+    </button>
+    <div class="nav-menu" id="nav-menu" data-nav-menu>
+      <ul class="nav-links">
+        <li><a href="#features" data-i18n="mnuSiteFeatures">기능</a></li>
+        <li><a href="#security" data-i18n="mnuSiteSecurity">보안</a></li>
+        <li><a href="#free" data-i18n="mnuSiteFree">영원히 무료</a></li>
+        <li><a href="#donate" data-i18n="mnuSiteDonate">후원</a></li>
+        <li><a href="#contact" data-i18n="mnuSiteContact">문의</a></li>
+        <li><a href="#obi" data-i18n="mnuSiteObi">Obi Tirips는 누구인가요?</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- languages:start (the language menu, left of the theme switch: written by WebsitePages, docs/LANGUAGES.md) -->
+        <details class="language-menu" data-language-menu>
+          <summary class="icon-button language-toggle" aria-label="언어" title="언어">
+            <svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg><span class="language-code">ko-KR</span>
+          </summary>
+          <ul class="language-list">
+            <li><a dir="ltr" href="../ar/" hreflang="ar" data-language="ar">Arabic ar - <span lang="ar">العربية</span> ar</a></li>
+            <li><a dir="ltr" href="../bn-BD/" hreflang="bn-BD" data-language="bn-BD">Bengali bn-BD - <span lang="bn-BD">বাংলা</span> bn-BD</a></li>
+            <li><a dir="ltr" href="../zh-CN/" hreflang="zh-CN" data-language="zh-CN">Chinese zh-CN - <span lang="zh-CN">简体中文</span> zh-CN</a></li>
+            <li><a dir="ltr" href="../nl-NL/" hreflang="nl-NL" data-language="nl-NL">Dutch nl-NL - <span lang="nl-NL">Nederlands</span> nl-NL</a></li>
+            <li><a dir="ltr" href="../" hreflang="en-US" data-language="en-US">English en-US - <span lang="en-US">English</span> en-US</a></li>
+            <li><a dir="ltr" href="../fi-FI/" hreflang="fi-FI" data-language="fi-FI">Finnish fi-FI - <span lang="fi-FI">Suomi</span> fi-FI</a></li>
+            <li><a dir="ltr" href="../fr-FR/" hreflang="fr-FR" data-language="fr-FR">French fr-FR - <span lang="fr-FR">Français</span> fr-FR</a></li>
+            <li><a dir="ltr" href="../de-DE/" hreflang="de-DE" data-language="de-DE">German de-DE - <span lang="de-DE">Deutsch</span> de-DE</a></li>
+            <li><a dir="ltr" href="../el-GR/" hreflang="el-GR" data-language="el-GR">Greek el-GR - <span lang="el-GR">Ελληνικά</span> el-GR</a></li>
+            <li><a dir="ltr" href="../hi-IN/" hreflang="hi-IN" data-language="hi-IN">Hindi hi-IN - <span lang="hi-IN">हिन्दी</span> hi-IN</a></li>
+            <li><a dir="ltr" href="../hu-HU/" hreflang="hu-HU" data-language="hu-HU">Hungarian hu-HU - <span lang="hu-HU">Magyar</span> hu-HU</a></li>
+            <li><a dir="ltr" href="../id-ID/" hreflang="id-ID" data-language="id-ID">Indonesian id-ID - <span lang="id-ID">Bahasa Indonesia</span> id-ID</a></li>
+            <li><a dir="ltr" href="../it-IT/" hreflang="it-IT" data-language="it-IT">Italian it-IT - <span lang="it-IT">Italiano</span> it-IT</a></li>
+            <li><a dir="ltr" href="../ja-JP/" hreflang="ja-JP" data-language="ja-JP">Japanese ja-JP - <span lang="ja-JP">日本語</span> ja-JP</a></li>
+            <li><a dir="ltr" href="../ko-KR/" hreflang="ko-KR" data-language="ko-KR" aria-current="true">Korean ko-KR - <span lang="ko-KR">한국어</span> ko-KR</a></li>
+            <li><a dir="ltr" href="../ar-LB/" hreflang="ar-LB" data-language="ar-LB">Lebanese ar-LB - <span lang="ar-LB">اللبنانية</span> ar-LB</a></li>
+            <li><a dir="ltr" href="../nb-NO/" hreflang="nb-NO" data-language="nb-NO">Norwegian nb-NO - <span lang="nb-NO">Norsk bokmål</span> nb-NO</a></li>
+            <li><a dir="ltr" href="../pl-PL/" hreflang="pl-PL" data-language="pl-PL">Polish pl-PL - <span lang="pl-PL">Polski</span> pl-PL</a></li>
+            <li><a dir="ltr" href="../pt-BR/" hreflang="pt-BR" data-language="pt-BR">Portuguese pt-BR - <span lang="pt-BR">Português</span> pt-BR</a></li>
+            <li><a dir="ltr" href="../pt-PT/" hreflang="pt-PT" data-language="pt-PT">Portuguese pt-PT - <span lang="pt-PT">Português</span> pt-PT</a></li>
+            <li><a dir="ltr" href="../ro-RO/" hreflang="ro-RO" data-language="ro-RO">Romanian ro-RO - <span lang="ro-RO">Română</span> ro-RO</a></li>
+            <li><a dir="ltr" href="../ru-RU/" hreflang="ru-RU" data-language="ru-RU">Russian ru-RU - <span lang="ru-RU">Русский</span> ru-RU</a></li>
+            <li><a dir="ltr" href="../es-ES/" hreflang="es-ES" data-language="es-ES">Spanish es-ES - <span lang="es-ES">Español</span> es-ES</a></li>
+            <li><a dir="ltr" href="../sv-SE/" hreflang="sv-SE" data-language="sv-SE">Swedish sv-SE - <span lang="sv-SE">Svenska</span> sv-SE</a></li>
+            <li><a dir="ltr" href="../th-TH/" hreflang="th-TH" data-language="th-TH">Thai th-TH - <span lang="th-TH">ไทย</span> th-TH</a></li>
+            <li><a dir="ltr" href="../tr-TR/" hreflang="tr-TR" data-language="tr-TR">Turkish tr-TR - <span lang="tr-TR">Türkçe</span> tr-TR</a></li>
+            <li><a dir="ltr" href="../ur-PK/" hreflang="ur-PK" data-language="ur-PK">Urdu ur-PK - <span lang="ur-PK">اردو</span> ur-PK</a></li>
+            <li><a dir="ltr" href="../vi-VN/" hreflang="vi-VN" data-language="vi-VN">Vietnamese vi-VN - <span lang="vi-VN">Tiếng Việt</span> vi-VN</a></li>
+          </ul>
+        </details>
+        <!-- languages:end -->
+        <button class="icon-button theme-toggle" type="button" aria-label="밝은 테마로 전환" data-label-light="밝은 테마로 전환" data-label-dark="어두운 테마로 전환" data-i18n-attr="aria-label=altSiteThemeLight;data-label-light=altSiteThemeLight;data-label-dark=altSiteThemeDark" data-theme-toggle>
+          <svg class="glyph icon-sun" aria-hidden="true"><use href="#g-sun"/></svg>
+          <svg class="glyph icon-moon" aria-hidden="true"><use href="#g-moon"/></svg>
+        </button>
+        <a class="button button-primary" href="#download" data-i18n="btnSiteDownload">
+          <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>다운로드
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ==== Home ================================================================================================ -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="pill tone-workspace" data-enter data-i18n="lblSiteHeroPill">
+          <svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>
+          영원히 무료 · 계정 불필요 · 아무것도 컴퓨터 밖으로 나가지 않습니다
+        </p>
+        <h1 class="hero-title" id="hero-title" data-enter data-i18n="ttlSiteHero">모든 것을 암호화하세요.<br><span class="hero-accent">아무것도 잃지 마세요.</span></h1>
+        <p class="hero-lead" data-enter data-i18n="txtSiteHero">Crypten은 파일, 폴더, 작업 공간 전체를 AES-256-GCM으로 암호화하고, 결과를 보관하기 전에 모두 SHA3-512로 확인하며, 절대 아무것도 덮어쓰지 않습니다 — 도중에 전원이 나가도 마찬가지입니다.</p>
+        <div class="hero-actions" data-enter>
+          <a class="button button-primary button-large" href="#download" data-i18n="btnSiteDownloadCrypten">
+            <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Crypten 다운로드
+          </a>
+          <a class="button button-ghost button-large" href="#security" data-i18n="btnSiteHowSafe">
+            파일을 안전하게 지키는 방법<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg>
+          </a>
+        </div>
+        <ul class="trust-strip tone-workspace" aria-label="모든 결과가 거치는 과정" data-i18n-attr="aria-label=altSiteTrust" data-enter>
+          <li><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>AES-256-GCM</li>
+          <li>SHA3-512</li>
+          <li data-i18n="lblSiteVerified">검증됨</li>
+          <li data-i18n="lblSiteCrashSafe">충돌에도 안전</li>
+          <li data-i18n="lblSiteFree">영원히 무료</li>
+        </ul>
+      </div>
+
+      <div class="emblem tone-brand" aria-hidden="true" data-enter>
+        <svg class="emblem-art" viewBox="0 0 240 240">
+          <defs>
+            <radialGradient id="emblem-core">
+              <stop offset="0" stop-color="currentColor" stop-opacity="0.30"/>
+              <stop offset="0.55" stop-color="currentColor" stop-opacity="0.12"/>
+              <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="120" cy="120" r="84" fill="url(#emblem-core)"/>
+          <circle class="emblem-ring" cx="120" cy="120" r="84"/>
+          <g class="emblem-orbit">
+            <circle class="emblem-path" cx="120" cy="120" r="106"/>
+            <circle class="emblem-satellite" cx="120" cy="14" r="5"/>
+          </g>
+          <svg class="emblem-shield" x="62" y="60" width="116" height="116" viewBox="0 0 24 24"><use href="#g-shield-lock"/></svg>
+        </svg>
+      </div>
+    </div>
+
+    <figure class="showcase container">
+      <div class="showcase-stage">
+        <div class="showcase-frame" data-tilt>
+          <div class="showcase-screen">
+            <picture>
+              <source srcset="../img/home-light.webp" width="2000" height="1281" media="(prefers-color-scheme: light)" data-light-shot>
+              <img class="showcase-shot" src="../img/home-dark.webp" width="2000" height="1299" fetchpriority="high" decoding="async"
+                   data-i18n-attr="alt=altSiteHomeScreen" alt="Crypten의 홈 화면: 왼쪽에 메뉴(홈, 작업 공간, 파일, 폴더, 복호화, 키, 설정, 정보, 후원), 그 옆에 단계별로 안내 버튼이 있는 Crypten에 오신 것을 환영합니다, 네 가지 빠른 작업(작업 공간 열기, 파일 암호화, 폴더 암호화, 복호화 / 확인), 그리고 암호화 키, 비밀번호, 암호화된 작업 공간 카드.">
+            </picture>
+            <span class="hotspot hotspot-1" aria-hidden="true" data-spot="1">1</span>
+            <span class="hotspot hotspot-2" aria-hidden="true" data-spot="2">2</span>
+            <span class="hotspot hotspot-3" aria-hidden="true" data-spot="3">3</span>
+            <span class="hotspot hotspot-4" aria-hidden="true" data-spot="4">4</span>
+          </div>
+        </div>
+      </div>
+      <figcaption>
+        <p class="showcase-caption" data-i18n="txtSiteShowcase">Crypten <span data-i18n-part="version" data-version>0.0.1</span>의 홈 화면을 지금 사용 중인 테마로 보여 줍니다.</p>
+        <ol class="tour">
+          <li data-spot="1"><span class="tour-number" aria-hidden="true">1</span><span data-i18n="txtSiteTourMenu"><strong>메뉴</strong>에서 어디로든 갈 수 있습니다: 작업 공간, 파일, 폴더, 복호화, 키, 설정 — 좁은 창에서는 아이콘만 남도록 접힙니다.</span></li>
+          <li data-spot="2"><span class="tour-number" aria-hidden="true">2</span><span data-i18n="txtSiteTourGuide"><strong>단계별로 안내</strong>는 무엇을 하고 싶은지 묻고, 끝까지 안내합니다.</span></li>
+          <li data-spot="3"><span class="tour-number" aria-hidden="true">3</span><span data-i18n="txtSiteTourActions"><strong>빠른 작업</strong>: 매일 쓰는 네 가지 작업, 각각 그 종류의 색으로 표시됩니다.</span></li>
+          <li data-spot="4"><span class="tour-number" aria-hidden="true">4</span><span data-i18n="txtSiteTourKey"><strong>내 키</strong>를 한눈에: 어떤 키가 잠금 해제되어 있는지 이름으로 보여 줍니다. 한 번 클릭하면 잠깁니다.</span></li>
+        </ol>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ==== What it is for ===================================================================================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow tone-brand" data-i18n="lblSiteAbout"><svg class="glyph" aria-hidden="true"><use href="#g-eye"/></svg>무엇을 위한 것인가요</p>
+        <h2 id="about-title" data-i18n="ttlSiteAbout">다른 누구와도 상관없는 모든 것을 위해</h2>
+        <p class="section-lead" data-i18n="txtSiteAbout">세금 서류, 계약서, 진료 기록, 사진, USB 메모리의 백업. Crypten은 이것들을 내 키로만 열리는 파일로 바꿉니다 — 내 컴퓨터에서, 계정도 클라우드도 없이, 누구도 어깨 너머로 엿보지 못하게.</p>
+      </header>
+      <div class="cards cards-3">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteLockAway">파일이나 폴더를 잠가 두세요</h3>
+          <p data-i18n="txtSiteLockAway">대상을 고르고 키를 고르면 나머지는 Crypten이 합니다. 사본으로 작업하고, 다시 복호화해 똑같은지 확인한 뒤에만 결과를 보관합니다.</p>
+        </article>
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+          <h3 data-i18n="ttlSiteWorkIn">암호화된 작업 공간에서 작업하세요</h3>
+          <p data-i18n="txtSiteWorkIn">디스크에서 암호화된 상태로 남아 있는 폴더입니다. 열어서 평소 쓰는 프로그램으로 파일을 사용하고 닫으면 — 다시 봉인되며, 이전 버전도 보관됩니다.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteShare">파일을 안전하게 공유하세요</h3>
+          <p data-i18n="txtSiteShare">그 파일만을 위한 키를 만드세요. 파일과 키 파일은 서로 다른 경로로 보내고, 비밀번호는 직접 만나서만 알려 주세요.</p>
+        </article>
+      </div>
+      <aside class="card tone-brand independent" aria-labelledby="independent-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+        <h3 id="independent-title" data-i18n="ttlSiteIndependent">독립적인, 단 하나의 Crypten</h3>
+        <p data-i18n="txtSiteIndependent">Crypten은 독립적인 비상업 소프트웨어입니다. 이름이나 기능이 비슷한 앱과 제품은 Crypten이 아니며 Crypten과 아무 관계가 없습니다. 진짜 Crypten은 여기서 다운로드하는 것뿐입니다.</p>
+        <p data-i18n="txtSiteIndependentName">좋은 이름은 거의 모두 이미 어딘가의 회사나 프로그램이 쓰고 있습니다. 저희는 마음에 들어서 Crypten을 골랐습니다 — 다른 누구의 이름이나 평판을 가져가려는 것이 결코 아닙니다.</p>
+        <p data-i18n="txtSiteIndependentOwn">Crypten의 코드와 그림은 Crypten을 위해 처음부터 새로 만들었습니다. 어디에서도 복사하지 않았습니다. 기반이 되는 Java, JavaFX, Bouncy Castle 같은 오픈 소스 구성 요소는 각 라이선스가 허용하는 대로 사용합니다.</p>
+        <p data-i18n="txtSiteIndependentTrademark">Crypten은 상표가 아닙니다. 모두에게 주어진 무료 프로그램의 이름일 뿐입니다.</p>
+        <p class="independent-close" data-i18n="txtSiteIndependentClose">그래도 이름이 마음에 걸린다면 숨을 깊이 들이쉬어 보세요. 이름은 누구에게서도 아무것도 빼앗지 않습니다. 어떤 소프트웨어에든 가장 좋은 대답은 더 나은 소프트웨어입니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Features ============================================================================================ -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteFeatures" class="eyebrow tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg>기능</p>
+        <h2 data-i18n="ttlSiteFeatures" id="features-title">강력한 암호화, 쉽게</h2>
+        <p data-i18n="txtSiteFeatures" class="section-lead">모든 작업은 몇 단계의 분명한 과정이고, 모든 결과는 보관하기 전에 확인합니다. 운에 맡기는 것도, 기억에 맡기는 것도 없습니다.</p>
+      </header>
+      <div class="cards cards-4">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteEncryptFiles">파일 암호화</h3>
+          <p data-i18n="txtSiteEncryptFiles">어떤 파일이든 <code data-i18n-part="file">name.crypten</code> 형태로 바뀌며, 원본과 암호화된 파일의 SHA3-512 해시가 그 옆에 저장됩니다. 원본을 남길지는 직접 선택합니다.</p>
+        </article>
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-folder-lock"/></svg></span>
+          <h3 data-i18n="ttlSiteEncryptFolders">폴더 암호화</h3>
+          <p data-i18n="txtSiteEncryptFolders">폴더 전체를 하나의 암호화된 파일로 압축합니다 — 그런 다음 다시 복호화하여 모든 파일을 원본과 비교합니다.</p>
+        </article>
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+          <h3 data-i18n="ttlSiteWorkspaces">암호화된 작업 공간</h3>
+          <p data-i18n="txtSiteWorkspaces">작업 공간을 열고, 평소 쓰는 프로그램으로 파일을 작업한 뒤 저장하거나 닫으세요. 모든 변경은 새 버전이 되며, 이전 버전은 삭제할 때까지 보관됩니다.</p>
+        </article>
+        <article class="card tone-decryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-doc-check"/></svg></span>
+          <h3 data-i18n="ttlSiteDecrypt">복호화 또는 확인</h3>
+          <p data-i18n="txtSiteDecrypt">파일이나 폴더를 비어 있는 이름으로 되찾거나 — 아무것도 덮어쓰지 않습니다 — 암호화된 파일이 온전한지만 확인할 수 있습니다.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteKeys">내 것인 키</h3>
+          <p data-i18n="txtSiteKeys">256비트 키를 내 컴퓨터에서 만들고, 각 키는 비밀번호로 잠긴 키 파일에 저장됩니다. 원하는 이름을 붙이고 USB 메모리에 사본을 보관하세요.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg></span>
+          <h3 data-i18n="ttlSitePasswords">바꿀 수 있는 비밀번호</h3>
+          <p data-i18n="txtSitePasswords">새 비밀번호로 키 파일을 다시 암호화합니다. 키 자체는 그대로이므로 그 키로 암호화한 모든 것을 계속 읽을 수 있습니다.</p>
+        </article>
+        <article class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-compass"/></svg></span>
+          <h3 data-i18n="ttlSiteGuided">단계별 안내</h3>
+          <p data-i18n="txtSiteGuided">모든 작업은 짧은 마법사이며, 다음 버튼은 단계가 올바를 때까지 기다립니다. 어디서 시작할지 모르겠나요? <em>단계별로 안내</em>가 무엇을 하고 싶은지 묻습니다.</p>
+        </article>
+        <article class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteSystems">Windows와 Linux</h3>
+          <p data-i18n="txtSiteSystems">하나의 앱과 하나의 형식: 한 시스템에서 암호화한 폴더가 다른 시스템에서도 열립니다. 밝은 테마와 어두운 테마는 시스템 설정을 따릅니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Security ============================================================================================ -->
+  <section class="section" id="security" aria-labelledby="security-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteSecurity" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>보안</p>
+        <h2 data-i18n="ttlSiteSecurity" id="security-title">아무것도 잃지 않도록 만들었습니다</h2>
+        <p data-i18n="txtSiteSecurity" class="section-lead">강력한 암호화는 일의 절반일 뿐입니다. 나머지 절반은 암호화하는 대상을 절대 손상시키지 않는 것입니다. Crypten은 원본으로 작업하지 않고, 보관하기 전에 모든 결과를 확인하며, 어느 순간의 충돌도 견뎌 냅니다.</p>
+      </header>
+
+      <div class="pipeline" data-reveal>
+        <div class="pipeline-track" aria-hidden="true"><span class="pipeline-pulse"></span></div>
+        <ol class="pipeline-steps" aria-label="Crypten이 암호화하는 모든 파일에 일어나는 일" data-i18n-attr="aria-label=altSitePipeline">
+          <li class="step tone-decryption">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-file"/></svg></span>
+            <h3 data-i18n="ttlSiteStepCopy"><span class="step-number" data-i18n-keep>1</span>복사</h3>
+            <p data-i18n="txtSiteStepCopy">원본은 숨겨진 작업 폴더로 복사됩니다. 원본 자체는 절대 건드리지 않습니다.</p>
+          </li>
+          <li class="step tone-encryption">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+            <h3 data-i18n="ttlSiteStepEncrypt"><span class="step-number" data-i18n-keep>2</span>암호화</h3>
+            <p data-i18n="txtSiteStepEncrypt">AES-256-GCM으로, 인증된 1 MiB 단위 세그먼트마다, 파일마다 새 하위 키를 사용합니다.</p>
+          </li>
+          <li class="step tone-key">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-unlock"/></svg></span>
+            <h3 data-i18n="ttlSiteStepDecrypt"><span class="step-number" data-i18n-keep>3</span>다시 복호화</h3>
+            <p data-i18n="txtSiteStepDecrypt">결과를 곧바로 한 번 더 복호화합니다.</p>
+          </li>
+          <li class="step tone-workspace">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+            <h3 data-i18n="ttlSiteStepCompare"><span class="step-number" data-i18n-keep>4</span>비교</h3>
+            <p data-i18n="txtSiteStepCompare">그 내용은 원본의 SHA3-512 해시와 일치해야 합니다 — 폴더라면 파일 하나하나가.</p>
+          </li>
+          <li class="step tone-brand">
+            <span class="step-icon"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg></span>
+            <h3 data-i18n="ttlSiteStepKeep"><span class="step-number" data-i18n-keep>5</span>보관</h3>
+            <p data-i18n="txtSiteStepKeep">그때서야 제자리로 이름이 바뀝니다. 아무것도 덮어쓰지 않습니다.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cards cards-2">
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+          <h3 data-i18n="ttlSiteCrashSafe">모든 단계에서 충돌에도 안전</h3>
+          <p data-i18n="txtSiteCrashSafe">정전, 블루스크린, 강제 종료된 프로세스 — 언제 일어나든 남는 것은 작업 전 상태나 작업 후 상태 중 하나입니다. 실제 이름을 가진 반쯤 쓰인 파일도, 잃어버린 원본도 절대 남지 않습니다. 중단된 작업은 다음에 Crypten을 시작할 때 마무리되거나 되돌려지며, 모든 작업의 모든 단계는 모의 충돌로 테스트됩니다.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+          <h3 data-i18n="ttlSiteTomorrow">내일의 암호 기술에 대비</h3>
+          <p data-i18n="txtSiteTomorrow">모든 키는 하나의 암호 버전용으로 만들어지며, 그 버전은 키 파일과 그 키로 암호화한 모든 파일에 기록됩니다 — 현재는 AES-256-GCM, CV1입니다. 더 강력한 알고리즘이 CV2로 추가되어도 이미 암호화한 것은 전혀 건드리지 않습니다.</p>
+        </article>
+      </div>
+
+      <div class="spec" data-reveal>
+        <div class="spec-head">
+          <svg class="glyph" aria-hidden="true"><use href="#g-gear"/></svg>
+          <h3 data-i18n="ttlSiteUnderTheHood">내부 구조</h3>
+        </div>
+        <dl class="spec-list">
+          <div><dt data-i18n="lblSiteSpecCipher">암호 방식</dt><dd data-i18n="txtSiteSpecCipher">AES-256-GCM, 암호 버전 CV1(Bouncy Castle)</dd></div>
+          <div><dt data-i18n="lblSiteSpecSegments">세그먼트</dt><dd data-i18n="txtSiteSpecSegments">인증됨, 각 1 MiB</dd></div>
+          <div><dt data-i18n="lblSiteSpecSubkeys">하위 키</dt><dd data-i18n="txtSiteSpecSubkeys">HKDF-SHA-512, 파일마다 새로 생성</dd></div>
+          <div><dt data-i18n="lblSiteSpecKeys">키</dt><dd data-i18n="txtSiteSpecKeys">256비트, 내 컴퓨터에서 생성</dd></div>
+          <div><dt data-i18n="lblSiteSpecKeyFiles">키 파일</dt><dd data-i18n="txtSiteSpecKeyFiles">Argon2id를 통해 비밀번호로 잠금</dd></div>
+          <div><dt data-i18n="lblSiteSpecHashes">해시</dt><dd data-i18n="txtSiteSpecHashes">원본과 암호화된 파일의 SHA3-512</dd></div>
+          <div><dt data-i18n="lblSiteSpecWriting">쓰기</dt><dd data-i18n="txtSiteSpecWriting">작업 사본 → 확인 → 이름 변경. 절대 덮어쓰지 않음.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Privacy ============================================================================================= -->
+  <section class="section" id="privacy" aria-labelledby="privacy-title" data-nav="security">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSitePrivacy" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-password"/></svg>개인정보 보호</p>
+        <h2 data-i18n="ttlSitePrivacy" id="privacy-title">내 파일. 내 키. 다른 누구의 것도 아닙니다.</h2>
+        <p data-i18n="txtSitePrivacy" class="section-lead">Crypten은 내 것을 누구에게도 맡길 필요가 없도록 만들어졌습니다 — 저희에게조차도.</p>
+      </header>
+      <ul class="cards cards-4 promises">
+        <li class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteNothingLeaves">아무것도 기기 밖으로 나가지 않습니다</h3>
+          <p data-i18n="txtSiteNothingLeaves">클라우드도 서버도 없습니다. Crypten은 파일이 있는 곳에서 작동하며 어디에도 아무것도 보내지 않습니다.</p>
+        </li>
+        <li class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteOnlyYou">키는 나만 가지고 있습니다</h3>
+          <p data-i18n="txtSiteOnlyYou">키는 내 컴퓨터에서 만들어지고 내 비밀번호로 잠깁니다. 저희는 결코 볼 수 없습니다 — 볼 방법도 없습니다.</p>
+        </li>
+        <li class="card tone-brand" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlSiteNoAccount">계정 불필요</h3>
+          <p data-i18n="txtSiteNoAccount">가입할 것도, 로그인할 것도 없습니다. 다운로드하고, 실행하고, 사용하세요.</p>
+        </li>
+        <li class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-eye"/></svg></span>
+          <h3 data-i18n="ttlSiteNoTracking">추적 없음</h3>
+          <p data-i18n="txtSiteNoTracking">광고도, 분석도, 원격 측정도 없습니다 — 앱에서도 이 웹사이트에서도 마찬가지입니다.</p>
+        </li>
+      </ul>
+
+      <!-- The apps' first promise on About, word for word (core Privacy; WebsiteTest). -->
+      <aside class="offline tone-password" aria-labelledby="offline-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg></span>
+          <h3 data-i18n="ttlPrivacy" id="offline-title">비공개 및 오프라인: 아무것도 기기 밖으로 나가지 않습니다</h3>
+        </div>
+        <p data-i18n="txtPrivacy" class="offline-lead">Crypten은 내 컴퓨터나 휴대폰에서 완전히 오프라인으로 작동하며 모든 것을 그곳에 보관합니다. 아무것도 수집하지 않고 아무것도 보내지 않습니다. 계정도, 서버도, 클라우드도, 분석이나 원격 측정도, 충돌 보고서도, 광고도, 추적도 없습니다 — 파일도, 하는 일도, 있는 곳도 추적하지 않습니다. 무언가를 어딘가로 보내기 위해 백그라운드에서 실행되는 숨겨진 서비스도 없습니다. 파일, 키, 비밀번호는 직접 옮길 때만 기기 밖으로 나가며, Crypten을 만든 사람들은 그중 어느 것도 보지 못합니다. 데이터는 오직 내 것이고, 모든 통제권은 나에게 있습니다.</p>
+        <ul class="warning-points offline-points">
+          <li data-i18n="txtPrivacyDesktop"><strong data-i18n="lblPrivacyDesktop"><svg class="glyph" aria-hidden="true"><use href="#g-monitor"/></svg>Windows와 Linux</strong>컴퓨터에서 Crypten은 절대 인터넷에 연결하지 않습니다. Crypten이 여는 유일한 연결은 컴퓨터 안에만 머무르며, Crypten을 두 번째로 실행했을 때 열려 있는 창을 앞으로 가져오는 데 쓰입니다. 오류 로그도 컴퓨터에 남으며, 직접 메시지에 첨부할 때만 밖으로 나갑니다.</li>
+          <li data-i18n="txtPrivacyAndroid"><strong data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-phone"/></svg>Android</strong>휴대폰에서 Crypten은 Android에 인터넷 접근 권한조차 요청하지 않으므로, 시도하더라도 아무것도 보낼 수 없습니다 — 위치, 연락처, 카메라, 마이크도 절대 요청하지 않습니다. 백그라운드에서는 파일 암호화나 작업 공간 봉인처럼 사용자가 시작한 작업을 마치기 위해서만 작동하며, 그동안 Android가 실행 중임을 표시합니다.</li>
+        </ul>
+      </aside>
+
+      <aside class="warning tone-danger" aria-labelledby="warning-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSafety" id="warning-title">저희는 절대 비밀번호, 키, 데이터를 요구하지 않습니다</h3>
+        </div>
+        <p data-i18n="txtSafety" class="warning-lead">Crypten의 누구도 — 저희 개발자도, 저희 '회사'도(저희는 회사로 분류되거나 운영되지 않습니다), 정말 그 누구도 — 비밀번호, 키 파일, 그 밖의 어떤 데이터도 절대 요구하지 않습니다. 이메일로도, 메시지로도, 전화로도, 어떤 이유로도요.</p>
+        <ul class="warning-points">
+          <li data-i18n="txtSafetyFakeEmails"><strong data-i18n="ttlSafetyFakeEmails">가짜 이메일에 주의하세요.</strong> 사기꾼이 저희 이름과 모습을 흉내 낼 수 있습니다. 공식 주소 <a data-i18n-part="email" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a>로만 연락하고, 답장하거나 링크를 열거나 보내온 것을 다운로드하기 전에 메시지가 실제로 누구에게서 왔는지 항상 확인하세요.</li>
+          <li data-i18n="txtSafetyLost"><strong data-i18n="ttlSafetyLost">잃어버리면 끝입니다.</strong> 비밀번호를 잊거나 키 파일을 잃어버리면 저희는 복구할 수 없습니다 — 다른 누구도 마찬가지입니다. 이는 결함이 아닙니다. 강력한 암호화는 절대 깨지거나 되돌려지지 않도록 만들어졌습니다.</li>
+          <li data-i18n="txtSafetyRecovery"><strong data-i18n="ttlSafetyRecovery">모든 '복구' 제안을 의심하세요.</strong> 키 없이 비밀번호를 복구하거나 파일을 복호화해 주겠다는 사람은, 강력한 암호화가 막도록 만들어진 바로 그것을 약속하는 것입니다. 키나 파일을 누군가에게 보내기 전에 백 번 생각하세요.</li>
+        </ul>
+        <p data-i18n="txtSafetyAgain" class="warning-again">다시 한번 말씀드립니다. 저희는 절대 비밀번호, 키, 데이터를 요구하지 않습니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Free forever ======================================================================================== -->
+  <section class="section" id="free" aria-labelledby="free-title">
+    <div class="container free-grid">
+      <div class="free-copy">
+        <header class="section-head section-head-start" data-reveal>
+          <p data-i18n="lblSiteFree" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg>영원히 무료</p>
+          <h2 data-i18n="ttlSiteFree" id="free-title">무료. 모두에게. 영원히.</h2>
+        </header>
+        <blockquote class="statement" data-reveal>
+          <p data-i18n="txtSiteStatement">기술, 정보, 개인정보, 보안은 모두의 것입니다.</p>
+        </blockquote>
+        <p data-i18n="txtSiteFreeWhy" class="free-text" data-reveal>그래서 저희는 Crypten을 무료로 만들었습니다 — 그리고 그래서 모두에게, 영원히 무료로 남을 것입니다.</p>
+        <p data-i18n="txtSiteFreeAbundance" class="free-text muted" data-reveal>우리 문명은 풍요의 시대에 이르렀습니다. 기술과 자원이 이토록 풍부했던 적은 없습니다. 그런데도 정부, 중앙은행, 각종 기관은 누가 그것에 닿을 수 있는지를 여전히 통제하고 — 검열을 통해 우리가 어떤 정보를 볼 수 있는지까지 통제합니다. 저희는 그 어느 것도 지지하지 않습니다.</p>
+      </div>
+      <div class="price tone-brand" data-reveal>
+        <div class="price-inner">
+          <p class="price-tag"><span class="price-currency">$</span>0</p>
+          <p data-i18n="lblSitePriceNote" class="price-note">오늘도, 내일도, 영원히.</p>
+          <ul class="price-list">
+            <li data-i18n="lblSitePriceFree"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>누구나 무료로 사용</li>
+            <li data-i18n="lblSitePriceNoAccount"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>계정도 구독도 없음</li>
+            <li data-i18n="lblSitePriceNoAds"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>광고도 추적도 없음</li>
+            <li data-i18n="lblSitePriceDonations"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>후원은 환영, 하지만 절대 필수 아님</li>
+          </ul>
+          <a data-i18n="btnSiteDownloadCrypten" class="button button-primary button-block" href="#download">
+            <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Crypten 다운로드
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <h3 data-i18n="ttlSiteStandFor" class="group-title" data-reveal>저희가 지키는 가치</h3>
+      <div class="cards cards-4">
+        <article class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+          <h3 data-i18n="ttlSiteForEveryone">모두를 위한 기술</h3>
+          <p data-i18n="txtSiteForEveryone">최고의 도구가 지불 능력에 좌우되어서는 안 됩니다. Crypten은 세계 어디에 있는 누구에게나 무료입니다.</p>
+        </article>
+        <article class="card tone-key" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg></span>
+          <h3 data-i18n="ttlSiteNoCensorship">검열 없는 정보</h3>
+          <p data-i18n="txtSiteNoCensorship">지식은 우리 모두의 것입니다. 무엇을 읽고, 쓰고, 간직할지를 누구도 나 대신 정해서는 안 됩니다.</p>
+        </article>
+        <article class="card tone-password" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+          <h3 data-i18n="ttlSitePrivacyRight">권리로서의 개인정보</h3>
+          <p data-i18n="txtSitePrivacyRight">내 것은 계속 내 것입니다. 파일은 내 키로 암호화되고, 그 키는 나만 가지고 있습니다 — 저희도, 그 누구도 아닙니다.</p>
+        </article>
+        <article class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteSecurityAll">모두를 위한 보안</h3>
+          <p data-i18n="txtSiteSecurityAll">강력한 암호화는 비용을 감당할 수 있는 사람만이 아니라 모두를 보호해야 합니다.</p>
+        </article>
+      </div>
+      <p data-i18n="txtSitePledge" class="pledge" data-reveal>저희는 자유의 편에 섭니다.</p>
+    </div>
+  </section>
+
+  <!-- ==== Download ============================================================================================ -->
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="btnSiteDownload" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>다운로드</p>
+        <h2 data-i18n="ttlSiteDownload" id="download-title">Crypten 받기</h2>
+        <p class="section-lead" data-i18n="txtSiteDownload">Windows와 Linux용 버전 <span data-i18n-part="version" data-version>0.0.1</span>. 계정도 가입도 필요 없습니다. 다운로드하고 바로 시작하세요.</p>
+      </header>
+
+      <div class="download" data-reveal>
+        <div class="release">
+          <img class="release-icon" src="../img/logo-256.webp" width="88" height="88" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="release-name">Crypten <span data-version>0.0.1</span></p>
+            <p data-i18n="lblSiteReleaseMeta" class="release-meta">무료 · Windows와 Linux · Android 개발 중</p>
+          </div>
+        </div>
+
+        <div class="tabs" data-tabs="os">
+          <div class="tablist os-list" role="tablist" aria-label="사용 중인 시스템" data-i18n-attr="aria-label=altSiteSystem">
+            <button class="tab" type="button" role="tab" id="tab-windows" aria-controls="os-windows" aria-selected="true">Windows</button>
+            <button class="tab" type="button" role="tab" id="tab-android" aria-controls="os-android" aria-selected="false" tabindex="-1">Android</button>
+            <button class="tab" type="button" role="tab" id="tab-linux" aria-controls="os-linux" aria-selected="false" tabindex="-1">Linux</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-windows" aria-labelledby="tab-windows" tabindex="0">
+            <h3 class="panel-title">Windows</h3>
+            <div class="runners">
+              <article class="runner runner-featured tone-brand">
+                <p data-i18n="lblSiteRecommended" class="runner-badge">권장</p>
+                <h4 data-i18n="ttlSiteInstaller">설치 프로그램</h4>
+                <p data-i18n="txtSiteInstaller">Crypten을 자체 Java와 함께 Program Files에 설치하고, 시작 메뉴 항목과 원하면 바탕 화면 바로 가기도 만듭니다. 제거는 Windows 설정에서 할 수 있습니다.</p>
+                <p data-i18n="lblSiteNeedsNothing" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>다른 것은 필요 없음</p>
+                <a data-i18n="btnSiteDownloadInstaller" class="button button-primary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_embeddedJRE27.exe">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>설치 프로그램 다운로드
+                </a>
+                <p class="runner-file">crypten_v0.0.1_embeddedJRE27.exe</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">서명 및 SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-installer" data-sha3>79ec4116 b2b76c1e 2d9848f5 079dc0c4 e510efd4 6902ce68 a151e0b0 7c5ea18d fdf25d4d b893959c c4e8d334 634424de c832e320 ca64b27a fab4adf8 097a62b6</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-installer" data-copy-joined data-copied="설치 프로그램의 SHA3-512를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedInstallerHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 복사</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">서명</p>
+                    <code class="hash runner-signature" id="signature-installer" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-installer" data-copied="설치 프로그램의 서명을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedInstallerSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">서명 복사</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-workspace">
+                <h4 data-i18n="ttlSitePortable">포터블</h4>
+                <p data-i18n="txtSitePortable">원하는 곳에 압축을 풀고 <code data-i18n-part="exe">Crypten.exe</code>을(를) 실행하세요. 아무것도 설치되지 않으며, 자체 Java가 들어 있습니다.</p>
+                <p data-i18n="lblSiteNeedsNothing" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-check"/></svg>다른 것은 필요 없음</p>
+                <a data-i18n="btnSiteDownloadZip" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_embeddedJRE27.zip">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.zip 다운로드
+                </a>
+                <p class="runner-file">crypten_v0.0.1_embeddedJRE27.zip</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">서명 및 SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-portable" data-sha3>561bd420 83c8ed1e edda5d6e ea986cff 76e06bef 9d20fe76 6b0f3334 060cc164 45e4417c d774dd8f cfd62cb0 98a81ecb 562b1256 c7c57afd 58746706 79680d85</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-portable" data-copy-joined data-copied=".zip의 SHA3-512를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedZipHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 복사</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">서명</p>
+                    <code class="hash runner-signature" id="signature-portable" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-portable" data-copied=".zip의 서명을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedZipSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">서명 복사</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-key">
+                <h4 data-i18n="ttlSiteLauncher">런처</h4>
+                <p data-i18n="txtSiteLauncher">컴퓨터에 있는 Java로 실행되는 작은 다운로드입니다. Java를 찾지 못하면 알려 주고 adoptium.net을 엽니다.</p>
+                <p data-i18n="lblSiteNeedsJava" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 25 이상 필요</p>
+                <a data-i18n="btnSiteDownloadExe" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1.exe">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.exe 다운로드
+                </a>
+                <p class="runner-file">crypten_v0.0.1.exe</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">서명 및 SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-launcher" data-sha3>b22aa344 880316fa 4c42c90f bab2fa00 d8b1b4e8 c8d335d7 b03095f8 a50ce3a3 e34f2bcf 08ea7546 80c5e93e 7f3370b5 4426a8d9 e3e792e2 2088299c 9c8f3b5b</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-launcher" data-copy-joined data-copied=".exe의 SHA3-512를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedExeHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 복사</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">서명</p>
+                    <code class="hash runner-signature" id="signature-launcher" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-launcher" data-copied=".exe의 서명을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedExeSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">서명 복사</span></button>
+                  </div>
+                </details>
+              </article>
+              <article class="runner tone-decryption">
+                <h4 data-i18n="ttlSiteJar">Jar</h4>
+                <p data-i18n="txtSiteJar">파일 하나에 담은 Crypten입니다. 두 번 클릭하거나 <code data-i18n-part="command">java -jar crypten_v0.0.1.jar</code>을(를) 실행하세요.</p>
+                <p data-i18n="lblSiteNeedsJava" class="runner-needs"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 25 이상 필요</p>
+                <a data-i18n="btnSiteDownloadJar" class="button button-secondary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1.jar">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>.jar 다운로드
+                </a>
+                <p class="runner-file">crypten_v0.0.1.jar</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">서명 및 SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-jar" data-sha3>80d4544b d9c7858d 476a62d3 24c8c43a 8fadf22b 9d94b0c0 12d6635d 06c6bb36 8d113abc 5d42ee5b 8e892730 537b498b 3680f2a0 f43b4212 f99d3e50 e21c1865</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-jar" data-copy-joined data-copied=".jar의 SHA3-512를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedJarHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 복사</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">서명</p>
+                    <code class="hash runner-signature" id="signature-jar" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-jar" data-copied=".jar의 서명을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedJarSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">서명 복사</span></button>
+                  </div>
+                </details>
+              </article>
+            </div>
+            <p class="notice tone-brand runners-note">
+              <svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>
+              <span data-i18n="txtSiteWindowsWarns"><strong>Windows가 경고한다면.</strong> Crypten의 다운로드 파일은 Windows 인증서가 아니라 Crypten 자체 키로 서명되어 있습니다. 그런 인증서에는 그 뒤에 있는 사람이나 회사의 이름이 들어가는데, Crypten은 누구의 이름도 밝히지 않기 때문입니다. 그래서 처음 열 때 Microsoft Defender SmartScreen이 <em>Windows의 PC 보호</em>를 표시하고 게시자를 알 수 없다고 할 수 있습니다. 먼저 아래 <em>다운로드 확인</em>에서 설명하는 대로 파일을 확인한 다음 <em>추가 정보</em>와 <em>실행</em>을 선택하세요. 스마트 앱 컨트롤이 켜져 있으면 Windows는 그런 인증서가 없는 프로그램을 차단하고 <em>실행</em>을 제공하지 않으며, 스마트 앱 컨트롤을 끈 뒤에야 실행을 허용합니다. 그리고 백신 프로그램이 이 파일 중 하나를 신고하면 같은 방법으로 확인하세요. 서명과 SHA3-512가 일치하는 파일이 바로 저희가 게시한 파일입니다.</span>
+            </p>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-android" aria-labelledby="tab-android" tabindex="0">
+            <h3 class="panel-title">Android</h3>
+            <div class="soon tone-workspace">
+              <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+              <div>
+                <h4 data-i18n="ttlSiteOnItsWay">준비 중</h4>
+                <p data-i18n="txtSiteOnItsWay">Android 앱은 개발 중입니다. 이미 Crypten의 모습을 갖추었고, 데스크톱 앱과 똑같은 파일을 읽고 쓸 것입니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="os-linux" aria-labelledby="tab-linux" tabindex="0">
+            <h3 class="panel-title">Linux</h3>
+            <div class="runners runners-single">
+              <article class="runner runner-featured tone-brand">
+                <h4 data-i18n="ttlSiteJarLinux">Linux용 Jar</h4>
+                <p data-i18n="txtSiteJarLinux">Linux(x64)용 JavaFX를 포함해 파일 하나에 담은 Crypten입니다. <code data-i18n-part="command">java -jar crypten_v0.0.1_linux.jar</code>을(를) 실행하거나 데스크톱에서 여세요.</p>
+                <p class="runner-needs" data-i18n="txtSiteNeedsJavaFrom"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>Java 25 이상 필요, <a data-i18n-part="site" class="external" href="https://adoptium.net/" rel="noopener noreferrer" target="_blank">adoptium.net<svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg></a>에서 무료로 받을 수 있습니다</p>
+                <a data-i18n="btnSiteDownloadLinux" class="button button-primary button-block" href="https://github.com/obi-tirips/crypten/releases/download/v0.0.1/crypten_v0.0.1_linux.jar">
+                  <svg class="glyph" aria-hidden="true"><use href="#g-download"/></svg>Linux용 다운로드
+                </a>
+                <p class="runner-file">crypten_v0.0.1_linux.jar</p>
+                <details class="runner-proof">
+                  <summary data-i18n="lblSiteProof">서명 및 SHA3-512</summary>
+                  <div class="runner-proof-body">
+                    <p class="runner-proof-label">SHA3-512</p>
+                    <code class="hash hash-groups" id="sha3-linux" data-sha3>ce3c089d c46c36bf d8e846ea dec79ec0 97c345be bef45342 7aba7ca5 bbdb2a5f f8ab7e52 4440d9ed 902e4c90 1b233eeb 89a7e405 e9fe59ed 42c93421 c5196e5c</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#sha3-linux" data-copy-joined data-copied="Linux용 jar의 SHA3-512를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedLinuxHash"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyHash">SHA3-512 복사</span></button>
+                    <p data-i18n="lblSiteSignature" class="runner-proof-label">서명</p>
+                    <code class="hash runner-signature" id="signature-linux" data-signature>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</code>
+                    <button class="button button-secondary copy" type="button" data-copy="#signature-linux" data-copied="Linux용 jar의 서명을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedLinuxSignature"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopySignature">서명 복사</span></button>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards cards-2 download-notes">
+        <aside class="card tone-encryption" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+          <h3 data-i18n="ttlSiteFirstStart">처음 실행하기 전에</h3>
+          <p data-i18n="txtSiteFirstStart">Crypten은 실행할 때마다 이렇게 알려 드리고, 저희도 여기서 말씀드립니다. 키 파일과 그 비밀번호, <strong>둘 다</strong> 없으면 아무것도 복구할 수 없습니다. 키 파일 사본을 안전한 곳에 보관하고 — USB 메모리면 충분합니다 — 비밀번호는 절대 잊지 마세요.</p>
+        </aside>
+        <aside class="card tone-workspace" data-reveal>
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+          <h3 data-i18n="ttlSiteCheckDownload">다운로드 확인</h3>
+          <p data-i18n="txtSiteCheckDownload">여기 있는 모든 파일은 Crypten 자체 ML-DSA-87 키로 서명되어 있으며, 서명과 SHA3-512 해시가 옆에 표시됩니다(다운로드 아래의 <em>서명 및 SHA3-512</em>를 여세요). 컴퓨터에 이미 Crypten이 있다면 <strong>정보 → 서명 → 다운로드 확인</strong>을 열고, 파일을 선택한 뒤 서명을 붙여 넣으세요. 처음에는 정보 화면에 표시되는 키 지문을 이것과 비교하세요(<a data-i18n-part="key" data-i18n="lnkSitePublicKey" href="../crypten-signing-public-key.txt" download>공개 키</a>도 여기 있습니다).</p>
+          <code class="hash hash-groups" data-key-fingerprint>f94b4e9b 92a88a5b cbe98be9 71c2065e 953d0828 95183af2 031d74df 5cc468b9 7b0058aa 8c0a6e6c 88f2d1f8 0304ba31 dd6d8ac8 f465b310 d34d8f9f 04a35b1a</code>
+          <p data-i18n="txtSiteSecondTool">그다음 Crypten이 아닌 두 번째 도구로도 파일의 SHA3-512를 확인하세요. 변조된 Crypten 사본은 어떤 파일이든 진짜라고 할 수 있기 때문입니다. 이를 계산하는 무료 도구는 다음과 같습니다(<code data-i18n-part="file">&lt;file&gt;</code>은 다운로드한 파일입니다).</p>
+          <ul class="commands">
+            <li><span>Windows 11</span><code>certutil -hashfile &lt;file&gt; SHA3-512</code></li>
+            <li><span>Linux</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+            <li><span>Python 3</span><code>python3 -c "import hashlib,sys; print(hashlib.sha3_512(open(sys.argv[1],'rb').read()).hexdigest())" &lt;file&gt;</code></li>
+            <li><span>Git Bash</span><code>openssl dgst -sha3-512 &lt;file&gt;</code></li>
+          </ul>
+          <p class="commands-note" data-i18n="txtSiteCommandsNote">certutil은 Windows 11 24H2 이상에 기본으로 들어 있습니다. Python 3은 모든 시스템에서 작동하며(Windows에서는 <code data-i18n-part="python">python3</code> 대신 <code data-i18n-part="py">py</code>를 입력하세요), Git for Windows에 포함된 Git Bash는 어떤 Windows에서도 작동합니다.</p>
+        </aside>
+      </div>
+
+      <aside class="card tone-encryption download-update" aria-labelledby="update-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+        <h3 data-i18n="ttlUpdates" id="update-title">업데이트하기 전에 지금 버전을 보관하세요</h3>
+        <p data-i18n="txtUpdates">Crypten의 모든 새 버전은 이전 버전이 암호화한 것을 열 수 있도록 만들어집니다 — 하지만 확실해질 때까지는 지금 사용하는 버전을 보관하세요. 새 버전을 설치하고, 기존의 암호화된 파일과 작업 공간을 확인하고 복호화하는지 점검한 뒤에야 이전 버전을 제거하세요.</p>
+        <p data-i18n="txtSiteUpdatesMore">이전 버전은 대부분 <a data-i18n-part="releases" data-i18n="lnkSiteReleases" class="external" href="https://github.com/obi-tirips/crypten/releases" rel="noopener noreferrer" target="_blank">GitHub의 Crypten 릴리스<svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg></a>의 다운로드 기록에 아직 남아 있습니다 — 하지만 지금 사용하는 프로그램의 내 사본이 더 안전합니다. Android에서는 Google Play가 업데이트를 알아서 설치합니다. 새 버전을 확인할 때까지 내 버전을 유지하려면 Google Play에서 Crypten을 열고, 점 세 개 메뉴를 탭한 다음 <em>자동 업데이트 사용</em>의 체크를 해제하세요. 데스크톱 앱도 똑같은 파일을 읽습니다.</p>
+      </aside>
+
+      <aside class="card tone-workspace download-recovery" aria-labelledby="recovery-title" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+        <h3 data-i18n="ttlUpdateRecovery" id="recovery-title">새 버전이 데이터를 열지 못할 때</h3>
+        <p data-i18n="txtUpdateRecovery">Crypten의 모든 새 버전은 이전 버전이 암호화한 것을 열 수 있도록 만들어집니다. 그래도 어떤 버전이 열지 못한다면 — 키, 파일, 폴더, 작업 공간에 다른 버전이 필요하다고 하거나 열지 않는다면 —, 잃은 것은 없습니다. 데이터는 여전히 암호화된 채 온전합니다. 그것을 만든 버전으로 꺼낸 다음, 새 버전으로 다시 암호화하세요.</p>
+        <ol class="recovery-steps">
+          <li data-i18n="txtUpdateRecoveryStep1">이전 버전 — 마지막으로 사용한 버전 — 을 구하세요. 내 사본이 가장 안전합니다. 이전 버전은 대부분 GitHub의 Crypten 릴리스 다운로드 기록에 있습니다(github.com/obi-tirips/crypten/releases).</li>
+          <li data-i18n="txtUpdateRecoveryStep2">이전 버전에서 필요한 파일과 폴더를 복호화하고, 작업 공간의 복호화된 사본을 내보내세요(각 작업 공간이나 그 버전 어디서든 '복호화된 사본 내보내기').</li>
+          <li data-i18n="txtUpdateRecoveryStep3">복호화된 데이터를 나만 접근할 수 있는 곳에 저장하세요. 그곳에 있는 동안에는 암호화되어 있지 않으니 그 시간을 짧게 하세요.</li>
+          <li data-i18n="txtUpdateRecoveryStep4">새 버전을 열고 데이터를 다시 암호화하세요 — 새 버전이 받아들이면 같은 키로, 그렇지 않으면 새 버전에서 만든 새 키로(그리고 언제나처럼 그 키 파일과 비밀번호를 안전하게 보관하세요).</li>
+          <li data-i18n="txtUpdateRecoveryStep5">새로 암호화한 사본이 확인되고 복호화되는지 점검한 다음, 복호화된 데이터를 삭제하세요.</li>
+        </ol>
+        <p data-i18n="txtUpdateRecoveryWhich">어떤 버전이 만들었는지: 키 파일은 Created-By 줄에 자신을 만든 앱과 버전을 적어 두고, 작업 공간은 crypten-workspace.properties에 적어 둡니다(createdBy, 그리고 마지막 저장은 sealedBy).</p>
+        <p data-i18n="txtUpdateRecoveryAndroid">Google Play는 최신 버전만 제공하므로, 이전 Android 앱을 거기서 다시 설치할 수는 없습니다. 이미 업데이트되었다면 작업 공간을 백업하고(백업), 그 키 파일을 내보낸 뒤(키 및 보안, 내보내기), 이것들과 암호화된 파일을 컴퓨터로 복사하여 그것을 만든 버전의 데스크톱 앱으로 이 단계를 따르세요 — 데스크톱 앱은 Android 앱의 키, 파일, 작업 공간을 읽을 수 있습니다.</p>
+        <p data-i18n="txtSiteRecoveryApps">두 앱 모두 '복구'에서 이 단계를 보여 줍니다. 데스크톱 앱은 사이드 메뉴에, Android 앱은 설정과 정보에 있습니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Donate ============================================================================================== -->
+  <section class="section" id="donate" aria-labelledby="donate-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteDonate" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>후원</p>
+        <h2 data-i18n="ttlSiteDonate" id="donate-title">Crypten 후원하기</h2>
+        <p data-i18n="txtSiteDonate" class="section-lead">Crypten은 무료로 사용할 수 있습니다. 이 일곱 가지 암호화폐 중 어느 것으로든 기부해 주시면 개발을 이어 갈 수 있습니다.</p>
+      </header>
+
+      <div class="donate">
+        <div class="donate-why" data-reveal>
+          <div class="donate-why-main">
+          <div class="thanks">
+            <img src="../img/donate-192.webp" width="96" height="96" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 data-i18n="ttlSiteThanks">Crypten을 후원해 주셔서 감사합니다!</h3>
+              <p data-i18n="txtSiteThanks">저희에게 정말 큰 의미가 있습니다. Crypten 뒤에는 암호학과 AI를 비롯한 컴퓨팅의 여러 분야에서 쌓은 수년간의 경험과 지식이 있습니다. 금액에 상관없이 모든 기부는 이 일이 여러분에게 중요하다는 것을 알려 줍니다 — 그리고 그것이 저희를 계속 나아가게 합니다.</p>
+            </div>
+          </div>
+          <p class="notice tone-brand">
+            <svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>
+            <span data-i18n="txtSiteLoveIt">Crypten이 여러분의 기기에 자리 잡을 만했다면, 마음에 든다는 것을 보여 주세요. 여러분의 후원에 깊이 감사드립니다 — 저희 모두가 고맙습니다!</span>
+          </p>
+          </div>
+          <div class="donate-why-facts">
+          <h3 data-i18n="ttlSiteMakesPossible" class="group-title">기부가 가능하게 하는 것</h3>
+          <ul class="facts">
+            <li class="tone-workspace">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+              <div><h4 data-i18n="ttlSiteUpToDate">언제나 최신으로</h4><p data-i18n="txtSiteUpToDate">기술과 암호학은 끊임없이 발전하고, 저희 팀은 그 모든 걸음을 따라갑니다. 여러분의 후원이 릴리스마다 Crypten을 최신으로 유지합니다.</p></div>
+            </li>
+            <li class="tone-encryption">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+              <div><h4 data-i18n="ttlSiteCosts">운영 비용 충당</h4><p data-i18n="txtSiteCosts">Crypten을 계속 운영하는 데는 실제 운영 비용이 듭니다. 기부는 그 비용을 충당해 일을 계속할 수 있게 합니다.</p></div>
+            </li>
+            <li class="tone-key">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-gear"/></svg></span>
+              <div><h4 data-i18n="ttlSiteAnswers">답변과 수정</h4><p data-i18n="txtSiteAnswers">답장하는 이메일 하나, 고치는 버그 하나에도 시간과 정성이 듭니다. 여러분의 후원이 저희에게 그 시간을 줍니다.</p></div>
+            </li>
+            <li class="tone-password">
+              <span class="fact-icon"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg></span>
+              <div><h4 data-i18n="ttlSiteBeyond">Crypten, 그리고 그 너머</h4><p data-i18n="txtSiteBeyond">Crypten을 계속 개선하는 데 — 그리고 저희가 만들었고 지금도 만들고 있는 다른 소프트웨어에도 도움이 됩니다.</p></div>
+            </li>
+          </ul>
+          </div>
+        </div>
+
+        <div class="donate-how" data-reveal>
+          <h3 data-i18n="ttlSiteHowToDonate" class="group-title">기부 방법</h3>
+          <p data-i18n="txtSiteHowToDonate" class="muted">지갑 앱으로 코드를 스캔하거나 주소를 복사하세요. 카드에 적힌 암호화폐만, 적힌 네트워크로만 보내세요. 다른 네트워크로 보낸 코인은 영영 사라질 수 있습니다.</p>
+
+          <div class="tabs wallet-menu" data-tabs="wallet" data-qr-label="{name} 주소의 QR 코드" data-i18n-attr="data-qr-label=altSiteQrCode">
+            <div class="tablist coin-list" role="tablist" aria-label="암호화폐" aria-orientation="vertical" data-i18n-attr="aria-label=altSiteCoins">
+              <button class="tab coin" type="button" role="tab" id="coin-bitcoin" aria-controls="wallet-bitcoin" aria-selected="true"><span class="coin-ticker">BTC</span><span class="coin-name">Bitcoin</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-ethereum" aria-controls="wallet-ethereum" aria-selected="false" tabindex="-1"><span class="coin-ticker">ETH</span><span class="coin-name">Ethereum USDC USDT</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-solana" aria-controls="wallet-solana" aria-selected="false" tabindex="-1"><span class="coin-ticker">SOL</span><span class="coin-name">Solana USDC USDT</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-polkadot" aria-controls="wallet-polkadot" aria-selected="false" tabindex="-1"><span class="coin-ticker">DOT</span><span class="coin-name">Polkadot</span></button>
+              <button class="tab coin" type="button" role="tab" id="coin-kaspa" aria-controls="wallet-kaspa" aria-selected="false" tabindex="-1"><span class="coin-ticker">KAS</span><span class="coin-name">Kaspa</span></button>
+            </div>
+
+            <!-- The wallets of support.yaml, in its order; a test compares them (core: WebsiteTest). -->
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-bitcoin" aria-labelledby="coin-bitcoin">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Bitcoin</h4>
+                <p class="wallet-network">Bitcoin mainnet</p>
+                <code class="wallet-address" id="address-bitcoin">bc1qd2tm89qnqzudc9z6ylx6vae7gapsfqzdf0flcc</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-bitcoin" data-copied="Bitcoin 주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedBitcoin"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-ethereum" aria-labelledby="coin-ethereum">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Ethereum USDC USDT</h4>
+                <p class="wallet-network">Ethereum mainnet (ERC-20)</p>
+                <code class="wallet-address" id="address-ethereum">0x902cF27b4bc49D3b7F0dcd6D16923F7D1f1Cac13</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-ethereum" data-copied="Ethereum USDC USDT 주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedEthereum"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-solana" aria-labelledby="coin-solana">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Solana USDC USDT</h4>
+                <p class="wallet-network">Solana mainnet</p>
+                <code class="wallet-address" id="address-solana">CwBWtPCXKJgT2DQMcfCRvA7CzRSqkGcmysKeeYbQr4jb</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-solana" data-copied="Solana USDC USDT 주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedSolana"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-polkadot" aria-labelledby="coin-polkadot">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Polkadot</h4>
+                <p class="wallet-network">Polkadot mainnet</p>
+                <code class="wallet-address" id="address-polkadot">16aeK655ggi65xdyuPABaRDESUc8R78KfziBpQpQ9TnLybqP</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-polkadot" data-copied="Polkadot 주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedPolkadot"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+              </div>
+            </article>
+            <article class="tabpanel wallet" role="tabpanel" id="wallet-kaspa" aria-labelledby="coin-kaspa">
+              <div class="wallet-qr" data-qr></div>
+              <div class="wallet-body">
+                <h4 class="wallet-name">Kaspa</h4>
+                <p class="wallet-network">Kaspa mainnet</p>
+                <code class="wallet-address" id="address-kaspa">kaspa:qr50z3dhxf346r0xmkj9p6h8evx8yvxu8y4t5v7h22wnysz7umwv7dlefqefy</code>
+                <button class="button button-secondary copy" type="button" data-copy="#address-kaspa" data-copied="Kaspa 주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedKaspa"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="fingerprint">
+            <h3 data-i18n="ttlSiteCheckAddresses" class="group-title">주소 확인하기</h3>
+            <p data-i18n="txtSiteCheckAddresses" class="muted">모든 Crypten 사본은 실행할 때마다 기부 정보 — 이 주소들, 저희 연락처 주소, 그리고 개발자의 이름 Obi Tirips — 를 그 SHA3-512 지문과 대조하며, 다르면 실행되지 않습니다. 그 지문은 다음과 같습니다:</p>
+            <code class="hash" id="donation-hash">3e75167db835aa31d405f1de6b35aa4a899d8a275b27ff4519d5b368a479d632c493f484d2d6becbfcee770b93ab89fddb9f0a16b198e14593c4e008a946f8a8</code>
+            <button class="button button-ghost copy" type="button" data-copy="#donation-hash" data-copied="지문을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedFingerprint"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyFingerprint">지문 복사</span></button>
+            <p class="muted" data-i18n="txtSiteSignedToo">또한 Crypten 자체의 ML-DSA-87 키로 서명되어 있습니다. 모든 Crypten 사본이 이 키를 지니고 있으며 이 키로 확인합니다. 그 지문은 <a data-i18n-part="check" data-i18n="ttlSiteCheckDownload" href="#download">다운로드 확인</a>에 있는 것과 같습니다:</p>
+            <code class="hash hash-groups" data-key-fingerprint>f94b4e9b 92a88a5b cbe98be9 71c2065e 953d0828 95183af2 031d74df 5cc468b9 7b0058aa 8c0a6e6c 88f2d1f8 0304ba31 dd6d8ac8 f465b310 d34d8f9f 04a35b1a</code>
+            <p data-i18n="txtSiteDonateOnly" class="fingerprint-note"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>이 페이지나 Crypten 앱에 있는 주소로만 기부하세요. 누군가 보내온 주소는 저희 것이 아닙니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="refunds card tone-workspace" data-reveal>
+        <div class="refunds-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+          <div>
+            <h3 data-i18n="ttlSiteRefunds">너무 많이 또는 잘못된 금액을 보냈나요?</h3>
+            <p data-i18n="txtSiteRefundsLead" class="refunds-lead">걱정도, 당황도 하지 마세요. 30일 안에 돌려 달라고 요청하실 수 있습니다.</p>
+          </div>
+        </div>
+        <p data-i18n="txtSiteRefunds">이메일로 알려 주세요 — 여기 <a data-i18n-part="contact" data-i18n="mnuSiteContact" href="#contact">문의</a>에서, 또는 앱의 정보에서 '기부 변경 요청'을 선택해서 — 무엇이 잘못되었는지 말씀해 주세요. 너무 많이 보냈거나, 금액이 틀렸거나, 마음이 바뀌었거나. 돌려 드리겠습니다. 저희는 정직한 사람들이고, 정직한 개발자입니다.</p>
+        <h4 data-i18n="ttlSiteRules">규칙</h4>
+        <ol class="rules">
+          <li data-i18n="txtRefundRule1">기부를 보낸 날로부터 30일 안에 연락해 주세요.</li>
+          <li data-i18n="txtRefundRule2">기부의 트랜잭션 ID를 보내 주세요.</li>
+          <li data-i18n="txtRefundRule3">보낸 지갑 주소를 보내 주세요 — 트랜잭션에 표시된 것과 같은 주소입니다.</li>
+          <li data-i18n="txtRefundRule4">전액 또는 의도하지 않은 부분만, 바로 그 주소로만 돌려 드립니다.</li>
+        </ol>
+        <p data-i18n="txtRefundReason" class="muted">왜 이렇게 엄격할까요: 한 번도 기부하지 않은 사람이 어떤 기부를 자기 것이라고 주장하며 자기에게 보내 달라고 할 수 있기 때문입니다. 트랜잭션 ID와 보낸 주소가 그 기부가 여러분의 것임을 보여 주며, 다른 곳으로는 돌아가지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Questions =========================================================================================== -->
+  <section class="section" id="faq" aria-labelledby="faq-title" data-nav="contact">
+    <div class="container container-narrow">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteQuestions" class="eyebrow tone-key"><svg class="glyph" aria-hidden="true"><use href="#g-info"/></svg>질문</p>
+        <h2 data-i18n="ttlSiteFaq" id="faq-title">좋은 질문, 솔직한 답변</h2>
+      </header>
+      <div class="faq" data-reveal>
+        <details>
+          <summary data-i18n="ttlSiteFaqFree">Crypten은 정말 무료인가요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqFree">네. Crypten은 모두에게 무료이며 앞으로도 무료입니다 — 영원히. 계정도, 구독도, 광고도 없습니다. 기부는 개발을 이어 가게 하지만 결코 필수가 아닙니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqForgot">비밀번호를 잊거나 키 파일을 잃어버리면요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqForgot">그러면 그 키로 암호화한 것은 다시 열 수 없습니다 — 여러분도, 저희도, 누구도. 강력한 암호화란 바로 그런 것이며, Crypten은 실행할 때마다 이를 알려 드립니다. 키 파일 사본을 USB 메모리 같은 안전한 곳에 보관하고, 그 비밀번호를 절대 잊지 마세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqSend">Crypten이 제 파일이나 키를 어딘가로 보내나요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqSend">아니요. Crypten은 여러분의 컴퓨터에서 동작하며 아무것도 어디로도 보내지 않습니다. 클라우드도, 계정도, 원격 측정도 없습니다. 파일, 키, 비밀번호는 여러분 곁에 남습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrash">Crypten이 작업하는 동안 컴퓨터가 멈추면요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqCrash">아무것도 잃지 않습니다. Crypten은 원본 위에서 직접 작업하지 않고 한 단계씩 기록하며 진행하므로, 다음에 실행될 때 중단된 작업을 마치거나 되돌립니다. 남는 것은 작업 전의 상태 또는 작업 후의 상태이며, 절반만 쓰인 파일은 결코 남지 않습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqOther">다른 컴퓨터에서 제 파일을 열 수 있나요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqOther">네. Windows와 Linux의 Crypten은 같은 형식을 읽고 씁니다. 암호화된 파일과 그 키 파일을 가져가서, 그곳의 Crypten에 키 파일을 추가하고 비밀번호로 잠금을 해제하세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqCrypto">Crypten은 어떤 암호 기술을 쓰나요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqCrypto">AES-256-GCM — 암호 버전 CV1, Bouncy Castle을 통해 — 을 1 MiB 단위의 인증된 세그먼트로 사용하며, 파일마다 새 HKDF-SHA-512 하위 키를 씁니다. 키 파일은 Argon2id를 통해 여러분의 비밀번호로 잠기고, 모든 결과는 SHA3-512 해시와 대조됩니다. 더 강력한 알고리즘은 이미 암호화된 것을 건드리지 않고 나중에 새 버전으로 추가할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqUninstall">Crypten을 제거하면 어떻게 되나요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqUninstall">컴퓨터에서는 제거해도 프로그램만 지워집니다. 키 파일과 작업 공간은 저장한 곳에 그대로 남습니다. 제거하기 전이나 다른 기기로 옮길 때는 <em>모두 내보내기</em>(설정 또는 정보)를 사용하세요. 키 파일, 작업 공간, 암호화된 파일을 한 폴더 — USB 드라이브도 됩니다 — 로 복사합니다. 권장하는 대로 암호화된 채로, 또는 그 폴더를 여는 누구나 읽을 수 있다는 분명한 경고 뒤에 암호화하지 않은 채로 복사합니다. 아직 개발 중인 Android 앱은 키와 작업 공간을 자체 저장소에 두며, 제거하면 그 저장소가 지워집니다. 선택한 백업 폴더에 암호화된 사본을 보관하고 그곳에서 복원할 수 있게 됩니다. 키 파일의 사본은 항상 보관하고, 비밀번호는 직접 간직하세요 — Crypten은 비밀번호를 하나도 저장하지 않습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="ttlSiteFaqContact">Crypten의 누군가가 저에게 연락할 일이 있나요?<svg class="glyph" aria-hidden="true"><use href="#g-chevron-right"/></svg></summary>
+          <p data-i18n="txtSiteFaqContact">여러분이 저희에게 메일을 보냈을 때 답장하기 위해서만, 그리고 <a data-i18n-part="email" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a>에서만 연락합니다. Crypten의 누구도 여러분의 비밀번호, 키, 데이터를 요구하지 않습니다. 그런 것을 요구하는 메시지는 저희가 보낸 것이 아닙니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== Contact ============================================================================================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="mnuSiteContact" class="eyebrow tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>문의</p>
+        <h2 data-i18n="ttlSiteContact" id="contact-title">문의하기</h2>
+        <p data-i18n="txtSiteContact" class="section-lead">버그, 아이디어, 다르게 동작해야 할 무언가, 돌려받아야 할 기부: 무엇에 대해 쓰는지 고르면 옆에 그 이메일 템플릿이 나타납니다. 직접 쓰시는 이메일 프로그램의 새 메시지에 복사할 예시입니다.</p>
+      </header>
+      <div class="contact-grid" data-tabs="mail">
+        <div class="contact card tone-brand" data-reveal>
+          <p data-i18n="lblSiteOnlyAddress" class="contact-label">저희의 유일한 주소</p>
+          <p class="contact-address"><a id="contact-address" href="mailto:obi.tirips@gmail.com">obi.tirips@gmail.com</a></p>
+          <div class="contact-actions">
+            <button class="button button-primary copy" type="button" data-copy="#contact-address" data-copied="주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyAddress">주소 복사</span></button>
+          </div>
+          <div class="topic-picker">
+            <p data-i18n="txtSiteTopicsLead" class="topics-lead">무엇에 대해 쓰시나요? 하나를 고르면 그 이메일 템플릿이 보입니다.</p>
+            <!-- Each template is the app's own mail form (core-desktop Contact.Topic; WebsiteTest compares them). -->
+            <div class="topics" role="tablist" aria-label="이메일 템플릿" data-i18n-attr="aria-label=altSiteTemplates">
+              <button class="topic tone-danger" type="button" role="tab" id="topic-bug" aria-controls="template-bug" aria-selected="true" data-i18n="lblContactBug"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>버그 신고<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-encryption" type="button" role="tab" id="topic-feature" aria-controls="template-feature" aria-selected="false" tabindex="-1" data-i18n="lblContactFeature"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>기능 요청<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-key" type="button" role="tab" id="topic-change" aria-controls="template-change" aria-selected="false" tabindex="-1" data-i18n="lblContactChange"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>변경 요청<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+              <button class="topic tone-workspace" type="button" role="tab" id="topic-donation" aria-controls="template-donation" aria-selected="false" tabindex="-1" data-i18n="lblContactDonation"><span class="topic-icon" data-i18n-keep><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>기부 변경 요청<svg class="glyph topic-arrow" aria-hidden="true"><use href="#g-chevron-right"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="templates" data-reveal>
+          <article class="card mail-template tabpanel tone-danger" role="tabpanel" id="template-bug" aria-labelledby="topic-bug" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>이메일 템플릿 — 복사할 예시</p>
+            <h3 data-i18n="lblContactBug">버그 신고</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">이 페이지에서는 아무것도 보내지 않습니다. 주소, 제목, 본문을 직접 쓰시는 이메일 프로그램의 새 이메일에 복사하고, 질문에 답한 뒤 보내세요.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">받는 사람</dt><dd><code id="template-bug-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-to" data-copied="주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">제목</dt><dd><code data-i18n="lblContactSubjectBug" id="template-bug-subject">Crypten: 버그 신고</code><button class="button button-ghost copy" type="button" data-copy="#template-bug-subject" data-copied="제목을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">본문</dt><dd><pre id="template-bug-body"><span data-i18n="txtContactFormBug">무슨 일이 있었나요:
+
+
+어떻게 되리라 예상하셨나요:
+
+
+다시 일어나게 하는 단계:
+1. 
+
+오류 로그(선택): 원하시면 일어난 날의 오류 로그 파일 - 또는 여러 개를 묶은 .zip - 을 정보의 '오류 로그 보기'가 여는 폴더에서 첨부해 주세요. 비밀번호, 키, 파일, 파일 이름, 여러분을 식별하는 어떤 것도 들어 있지 않습니다. 그 밖의 것은 첨부하지 마세요. 저희는 여러분의 키, 비밀번호, 문서가 결코 필요하지 않습니다.</span>
+
+--
+<span data-i18n="txtSiteContactVersion">사용 중인 Crypten 버전과 시스템(Crypten의 정보에 표시됩니다):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-bug-body" data-copied="본문을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">본문 복사</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-encryption" role="tabpanel" id="template-feature" aria-labelledby="topic-feature" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>이메일 템플릿 — 복사할 예시</p>
+            <h3 data-i18n="lblContactFeature">기능 요청</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">이 페이지에서는 아무것도 보내지 않습니다. 주소, 제목, 본문을 직접 쓰시는 이메일 프로그램의 새 이메일에 복사하고, 질문에 답한 뒤 보내세요.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">받는 사람</dt><dd><code id="template-feature-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-to" data-copied="주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">제목</dt><dd><code data-i18n="lblContactSubjectFeature" id="template-feature-subject">Crypten: 기능 요청</code><button class="button button-ghost copy" type="button" data-copy="#template-feature-subject" data-copied="제목을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">본문</dt><dd><pre id="template-feature-body"><span data-i18n="txtContactFormFeature">원하시는 기능:
+
+
+그것으로 무엇을 할 수 있게 되나요:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">사용 중인 Crypten 버전과 시스템(Crypten의 정보에 표시됩니다):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-feature-body" data-copied="본문을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">본문 복사</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-key" role="tabpanel" id="template-change" aria-labelledby="topic-change" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>이메일 템플릿 — 복사할 예시</p>
+            <h3 data-i18n="lblContactChange">변경 요청</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">이 페이지에서는 아무것도 보내지 않습니다. 주소, 제목, 본문을 직접 쓰시는 이메일 프로그램의 새 이메일에 복사하고, 질문에 답한 뒤 보내세요.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">받는 사람</dt><dd><code id="template-change-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-change-to" data-copied="주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">제목</dt><dd><code data-i18n="lblContactSubjectChange" id="template-change-subject">Crypten: 변경 요청</code><button class="button button-ghost copy" type="button" data-copy="#template-change-subject" data-copied="제목을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">본문</dt><dd><pre id="template-change-body"><span data-i18n="txtContactFormChange">무엇이 다르게 동작해야 하나요:
+
+
+지금은 어떻게 동작하며, 왜 그것이 문제인가요:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">사용 중인 Crypten 버전과 시스템(Crypten의 정보에 표시됩니다):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-change-body" data-copied="본문을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">본문 복사</span></button></dd></div>
+            </dl>
+          </article>
+          <article class="card mail-template tabpanel tone-workspace" role="tabpanel" id="template-donation" aria-labelledby="topic-donation" tabindex="0">
+            <p data-i18n="lblSiteTemplateTag" class="template-tag"><svg class="glyph" aria-hidden="true"><use href="#g-mail"/></svg>이메일 템플릿 — 복사할 예시</p>
+            <h3 data-i18n="lblContactDonation">기부 변경 요청</h3>
+            <p data-i18n="txtSiteTemplateNote" class="template-note">이 페이지에서는 아무것도 보내지 않습니다. 주소, 제목, 본문을 직접 쓰시는 이메일 프로그램의 새 이메일에 복사하고, 질문에 답한 뒤 보내세요.</p>
+            <dl class="template">
+              <div class="template-line"><dt data-i18n="lblSiteTo">받는 사람</dt><dd><code id="template-donation-to">obi.tirips@gmail.com</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-to" data-copied="주소를 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedAddress"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line"><dt data-i18n="lblSiteSubject">제목</dt><dd><code data-i18n="lblContactSubjectDonation" id="template-donation-subject">Crypten: 기부 변경 요청</code><button class="button button-ghost copy" type="button" data-copy="#template-donation-subject" data-copied="제목을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedSubject"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopy">복사</span></button></dd></div>
+              <div class="template-line template-message"><dt data-i18n="lblSiteMessage">본문</dt><dd><pre id="template-donation-body"><span data-i18n="txtContactFormDonation">기부의 트랜잭션 ID:
+
+
+보낸 지갑 주소:
+
+
+암호화폐와 보낸 네트워크:
+
+
+보낸 날:
+
+
+무엇이 잘못되었고, 무엇을 원하시나요 - 전액 반환, 또는 의도하지 않은 부분만:</span>
+
+--
+<span data-i18n="txtSiteContactVersion">사용 중인 Crypten 버전과 시스템(Crypten의 정보에 표시됩니다):</span></pre><button class="button button-ghost copy" type="button" data-copy="#template-donation-body" data-copied="본문을 복사했습니다." data-i18n-attr="data-copied=msgSiteCopiedMessage"><svg class="glyph" aria-hidden="true"><use href="#g-copy"/></svg><span data-i18n="btnSiteCopyMessage">본문 복사</span></button></dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <aside class="warning contact-warning tone-danger" aria-labelledby="contact-warning-title" data-reveal>
+        <div class="warning-head">
+          <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-warning"/></svg></span>
+          <h3 data-i18n="ttlSiteBeforeWrite" id="contact-warning-title">쓰기 전에 — 또는 답장하기 전에</h3>
+        </div>
+        <p data-i18n="txtSiteBeforeWrite">저희는 여러분의 비밀번호, 키, 데이터를 결코 요구하지 않습니다. 이 페이지의 주소로만 쓰시고, 메시지에 답장하거나, 그 링크를 열거나, 보내온 것을 내려받기 전에 그것이 정말 누구에게서 왔는지 항상 확인하세요.</p>
+        <p class="muted" data-i18n="txtSiteMistake">실수로 보낸 기부라면 먼저 <a data-i18n-part="rules" data-i18n="lnkSiteRules" href="#donate">규칙</a>을 읽어 주세요. 저희에게 무엇을 보내야 하는지 적혀 있습니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==== Who is Obi Tirips? ================================================================================== -->
+  <section class="section obi" id="obi" aria-labelledby="obi-title">
+    <div class="container">
+      <div class="obi-intro">
+        <div class="obi-copy">
+          <header class="section-head section-head-start" data-reveal>
+            <p data-i18n="lblSiteObiDeveloper" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>Crypten을 만든 개발자</p>
+            <h2 id="obi-title" data-i18n="ttlSiteObi"><span class="obi-name" data-i18n-part="name">Obi Tirips</span>는 누구인가요?</h2>
+          </header>
+          <p data-i18n="txtSiteObiLead" class="obi-lead" data-reveal>한 명의 프로그래머 — 그리고 하나의 약속.</p>
+          <p data-i18n="txtSiteObiIntro" class="obi-text" data-reveal>Obi Tirips는 자유에 필요한 도구를 만드는 숙련된 프로그래머입니다 — 그리고 그것을 모두에게 무료로 나눕니다.</p>
+          <div class="expertise" data-reveal>
+            <p data-i18n="lblSiteSpecialized" class="expertise-label" id="expertise-label">전문 분야</p>
+            <ul class="expertise-list" aria-labelledby="expertise-label">
+              <li data-i18n="lblSiteCryptography" class="tone-key"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg>암호학</li>
+              <li data-i18n="lblSiteDigitalSecurity" class="tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>디지털 보안</li>
+              <li data-i18n="lblSiteDecentralizedSystems" class="tone-brand"><svg class="glyph" aria-hidden="true"><use href="#g-network"/></svg>탈중앙화 시스템</li>
+              <li data-i18n="lblSiteFinancialSystems" class="tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg>금융 시스템</li>
+            </ul>
+          </div>
+          <p data-i18n="txtSiteObiGuardian" class="obi-text muted" data-reveal>Obi는 참된 자유와 살아 있는 모든 것의 수호자입니다 — 그리고 악이 어디를 지배하든 그에 맞섭니다.</p>
+        </div>
+        <div class="card dossier tone-password" data-reveal>
+          <div class="dossier-head">
+            <p data-i18n="lblSiteProfile" class="dossier-label">프로필</p>
+          </div>
+          <div class="emblem portrait">
+            <svg class="emblem-art" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+              <g class="emblem-orbit emblem-orbit-reverse">
+                <circle class="emblem-path" cx="120" cy="120" r="110"/>
+                <circle class="emblem-satellite" cx="120" cy="230" r="5"/>
+              </g>
+            </svg>
+            <img class="portrait-photo" data-i18n-attr="alt=altSiteObiPortrait" src="../img/obi-tirips.webp" width="640" height="640" loading="lazy" decoding="async"
+                 alt="Obi Tirips의 프로필 사진: 흰색과 금색 차림에 후드를 쓴 인물, 후드 뒤로 빛의 후광이 있고 어깨에는 빛의 날개가 있습니다.">
+          </div>
+          <dl class="dossier-facts">
+            <div><dt data-i18n="lblSiteName">이름</dt><dd>Obi Tirips</dd></div>
+            <div><dt data-i18n="lblSiteProfession">직업</dt><dd data-i18n="lblSiteProgrammer">프로그래머</dd></div>
+            <div><dt data-i18n="lblSiteWorksFor">일하는 대상</dt><dd data-i18n="lblSiteFreedom">자유</dd></div>
+            <div><dt data-i18n="lblSiteTools">도구</dt><dd data-i18n="lblSiteKnowledgeTechnology">지식과 기술</dd></div>
+            <div><dt data-i18n="lblSiteStandsAgainst">맞서는 대상</dt><dd data-i18n="lblSiteEvil">모든 형태의 악</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="manifesto">
+        <header class="section-head" data-reveal>
+          <p data-i18n="lblSiteObiWords" class="eyebrow tone-password"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg>Obi 자신의 말로</p>
+          <h3 data-i18n="ttlSitePath" class="obi-subtitle">우리가 선택하는 길</h3>
+        </header>
+        <div class="chapters">
+          <article class="chapter tone-danger" data-reveal>
+            <span class="chapter-number" aria-hidden="true">I</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterSystem">수천 년 된 체제</h4>
+              <p data-i18n="txtSiteChapterSystem">정부는 돌이킬 수 없을 만큼 부패했습니다. 우리가 통치받는 방식은 수천 년 된 체제이며, 더 나은 것으로 바뀌어야 합니다 — 그것이 인류를 더욱 노예로 만들기 전에, 그리고 이 행성과 그 위에 사는 모든 것과 함께 우리를 지구상에서 지워 버리기 전에.</p>
+            </div>
+          </article>
+          <article class="chapter tone-encryption" data-reveal>
+            <span class="chapter-number" aria-hidden="true">II</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterGovernment">정부는 여러분의 친구가 아닙니다</h4>
+              <p data-i18n="txtSiteChapterGovernment">세계 어디에서도 그렇습니다. 정부는 통제를 벗어났고, 자신들을 위해 통치합니다. 그들은 우리 — 국민 — 를 조종하고 갈라놓습니다. 여러분이 힘들게 번 돈을 가져다 자신들에게, 거대 기업에, 엘리트에게, 쓸모없는 사업에 넘깁니다. 남는 것이 있다면, 그것만이 가난한 이들에게 조금씩 흘러내립니다.</p>
+              <p data-i18n="txtSiteChapterGovernmentTurn" class="chapter-turn">그들은 경제의 거대한 부분을 통제합니다. <strong>하지만 암호화폐는 아닙니다.</strong></p>
+            </div>
+          </article>
+          <article class="chapter tone-password" data-reveal>
+            <span class="chapter-number" aria-hidden="true">III</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterSpirit">우리의 정신이 따라잡아야 합니다</h4>
+              <p data-i18n="txtSiteChapterSpiritQuote" class="chapter-quote">모든 기술은 선에도 악에도 쓰일 수 있습니다.</p>
+              <p data-i18n="txtSiteChapterSpirit">인류는 기술적으로는 먼 길을 왔지만, 정신적으로는 조금밖에 나아가지 못했습니다 — 우리의 인격과 정신도 그만큼 자라야 합니다. 인간으로서 우리는 어떤 길을 가고 있는지, 무엇을 선택하고 있는지 스스로에게 물어야 합니다.</p>
+            </div>
+          </article>
+          <article class="chapter tone-workspace" data-reveal>
+            <span class="chapter-number" aria-hidden="true">IV</span>
+            <div class="chapter-body">
+              <h4 data-i18n="ttlSiteChapterFreedom">코드로 지은 자유</h4>
+              <p data-i18n="txtSiteChapterFreedom">저는 인류에게 자유를 가져다주기 위해 할 수 있는 모든 것을 하겠습니다 — 기술을 통해, 익명성을 통해, 독립을 통해. 그것을 요구함으로써가 아니라, 직접 짓고 모두에게 무료로 나눔으로써.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="awaken">
+        <p data-i18n="ttlSiteAwaken" class="awaken-call" data-reveal>눈을 뜨세요.<br><span class="awaken-accent">깨어나세요.</span></p>
+        <ul class="cards cards-4 before-list">
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-unlock"/></svg></span>
+            <p data-i18n="lblSiteBeforeTake" class="before-verb">빼앗기기 전에</p>
+            <p data-i18n="lblSiteYourFreedom" class="before-what">여러분의 자유를</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-heart"/></svg></span>
+            <p data-i18n="lblSiteBeforeControl" class="before-verb">통제당하기 전에</p>
+            <p data-i18n="lblSiteYourLife" class="before-what">여러분의 삶을</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-swap"/></svg></span>
+            <p data-i18n="lblSiteBeforeDecide" class="before-verb">정해지기 전에</p>
+            <p data-i18n="lblSiteBuyAndSell" class="before-what">무엇을 사고팔 수 있는지가</p>
+          </li>
+          <li class="card tone-danger" data-reveal>
+            <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-padlock"/></svg></span>
+            <p data-i18n="lblSiteBeforeControl" class="before-verb">통제당하기 전에</p>
+            <p data-i18n="lblSiteBankAccount" class="before-what">여러분의 은행 계좌를</p>
+          </li>
+        </ul>
+      </div>
+
+      <blockquote class="creed" data-reveal>
+        <p data-i18n="txtSiteCreed" class="creed-line">지식과 기술이 우리의 자유입니다.</p>
+        <p data-i18n="txtSiteCreedCall" class="creed-call">저를 믿으세요. <strong>그들의 체제에 맞서세요.</strong> 받아들이지 마세요. 따르지 마세요.</p>
+      </blockquote>
+
+      <div class="roadmap">
+        <header class="section-head" data-reveal>
+          <p data-i18n="lblSiteComing" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-compass"/></svg>다가올 것</p>
+          <h3 data-i18n="ttlSiteSmallStep" class="obi-subtitle">이 소프트웨어는 작은 한 걸음일 뿐입니다</h3>
+          <p data-i18n="txtSiteSmallStep" class="section-lead">— 곧 다가올 것들의.</p>
+        </header>
+        <ol class="milestones">
+          <li class="milestone tone-encryption" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-monitor"/></svg></span>
+            <p data-i18n="lblSiteHereToday" class="milestone-when">오늘 바로</p>
+            <h4 data-i18n="ttlSiteDesktopApp">데스크톱용 Crypten</h4>
+            <p data-i18n="txtSiteMilestoneDesktop">파일, 폴더, 작업 공간 전체를 Windows와 Linux에서 암호화합니다. 무료, 영원히.</p>
+          </li>
+          <li class="milestone tone-brand" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-phone"/></svg></span>
+            <p data-i18n="lblSiteNextStep" class="milestone-when">다음 단계</p>
+            <h4 data-i18n="ttlSiteAndroidApp">Android용 Crypten</h4>
+            <p data-i18n="txtSiteMilestoneAndroid">같은 보호, 같은 형식을 주머니 속에.</p>
+          </li>
+          <li class="milestone tone-workspace" data-reveal>
+            <span class="milestone-dot" aria-hidden="true"><svg class="glyph"><use href="#g-network"/></svg></span>
+            <p data-i18n="lblSiteSurpriseWhen" class="milestone-when">2027년 중반 · 큰 깜짝 소식</p>
+            <h4>Neuralchain</h4>
+            <p data-i18n="txtSiteMilestoneNeuralchain">양자 내성 암호화폐 금융 시스템. 블록체인의 진화.</p>
+          </li>
+        </ol>
+
+        <article class="neuralchain tone-workspace" aria-labelledby="neuralchain-title" data-reveal>
+          <div class="neuralchain-inner">
+            <div class="neuralchain-head">
+              <div class="neuralchain-copy">
+                <p data-i18n="lblSiteSurprise" class="eyebrow tone-workspace"><svg class="glyph" aria-hidden="true"><use href="#g-network"/></svg>큰 깜짝 소식 · 2027년 중반</p>
+                <h4 class="neuralchain-title" id="neuralchain-title">Neuralchain</h4>
+                <p data-i18n="ttlSiteNeuralchainTagline" class="neuralchain-tagline">새로운 개념. 새로운 아키텍처. 블록체인의 진화.</p>
+                <p data-i18n="txtSiteNeuralchain" class="neuralchain-text">새로운 양자 내성(PQC) 암호화폐 금융 시스템 — 탈중앙화되고, 오픈 소스이며, 무료입니다. 여러분 모두를 위해. 저는 엘리트의 다음 계획이 거대한 금융 위기와 세계적 불안정의 시기라고 믿습니다. Neuralchain은 그것이 오기 전에 준비되어, 누구의 것도 아닌 네트워크 위에서 여러분의 것을 여러분이 지킬 수 있게 할 것입니다.</p>
+              </div>
+              <svg class="neural-net" viewBox="0 0 400 240" aria-hidden="true" focusable="false">
+                <g class="net-links">
+                  <path d="M50 50 L200 30 M50 50 L200 90 M50 50 L200 150 M50 50 L200 210"/>
+                  <path d="M50 120 L200 30 M50 120 L200 90 M50 120 L200 150 M50 120 L200 210"/>
+                  <path d="M50 190 L200 30 M50 190 L200 90 M50 190 L200 150 M50 190 L200 210"/>
+                  <path d="M200 30 L350 50 M200 30 L350 120 M200 30 L350 190"/>
+                  <path d="M200 90 L350 50 M200 90 L350 120 M200 90 L350 190"/>
+                  <path d="M200 150 L350 50 M200 150 L350 120 M200 150 L350 190"/>
+                  <path d="M200 210 L350 50 M200 210 L350 120 M200 210 L350 190"/>
+                </g>
+                <g class="net-pulses">
+                  <path d="M50 120 L200 30 L350 120" pathLength="100"/>
+                  <path d="M50 50 L200 150 L350 50" pathLength="100"/>
+                  <path d="M50 190 L200 90 L350 190" pathLength="100"/>
+                  <path d="M50 120 L200 210 L350 120" pathLength="100"/>
+                </g>
+                <g class="net-nodes">
+                  <circle cx="50" cy="50" r="8"/>
+                  <circle cx="50" cy="120" r="8"/>
+                  <circle cx="50" cy="190" r="8"/>
+                  <circle cx="200" cy="30" r="8"/>
+                  <circle cx="200" cy="90" r="8"/>
+                  <circle cx="200" cy="150" r="8"/>
+                  <circle cx="200" cy="210" r="8"/>
+                  <circle cx="350" cy="50" r="8"/>
+                  <circle cx="350" cy="120" r="8"/>
+                  <circle cx="350" cy="190" r="8"/>
+                </g>
+              </svg>
+            </div>
+            <ul class="cards cards-3 neural-features">
+              <li class="card tone-key">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg></span>
+                <h5 data-i18n="ttlSiteNcSignatures">양자 내성 서명</h5>
+                <p data-i18n="txtSiteNcSignatures">ML-DSA-87, FIPS 204 표준의 가장 강한 수준으로, 오늘날의 컴퓨터뿐 아니라 양자 컴퓨터도 견디도록 만들어졌습니다. 같은 알고리즘이 이미 Crypten에 서명하고 있습니다.</p>
+              </li>
+              <li class="card tone-workspace">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-refresh"/></svg></span>
+                <h5 data-i18n="ttlSiteNcUpgradeable">교체할 수 있는 암호</h5>
+                <p data-i18n="txtSiteNcUpgradeable">네트워크를 위험에 빠뜨리지 않고 알고리즘을 교체할 수 있습니다 — 그래서 컴퓨터가 얼마나 발전하든 안전하게 유지됩니다.</p>
+              </li>
+              <li class="card tone-brand">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-globe"/></svg></span>
+                <h5 data-i18n="ttlSiteNcOpen">탈중앙화, 오픈 소스, 무료</h5>
+                <p data-i18n="txtSiteNcOpen">소유자도, 문지기도, 구해야 할 허락도 없습니다. 모두를 위해.</p>
+              </li>
+              <li class="card tone-password">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-shield-lock"/></svg></span>
+                <h5 data-i18n="ttlSiteNcConsensus">매우 안전한 합의</h5>
+                <p data-i18n="txtSiteNcConsensus">네트워크가 합의하는 방식은 무엇보다 안전하도록 설계되었습니다.</p>
+              </li>
+              <li class="card tone-encryption">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+                <h5 data-i18n="ttlSiteNcHeritage">상속과 승계</h5>
+                <p data-i18n="txtSiteNcHeritage">여러분이 가진 것을 여러분이 선택한 사람들에게 물려줄 수 있습니다.</p>
+              </li>
+              <li class="card tone-decryption">
+                <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-bolt"/></svg></span>
+                <h5 data-i18n="ttlSiteNcTransactions">즉시, 예약, 반복</h5>
+                <p data-i18n="txtSiteNcTransactions">새로운 종류의 거래: 지금 바로, 정한 시간에, 또는 몇 번이고 반복해서.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="obi-sign" data-reveal>
+        <p data-i18n="txtSiteObiPledge" class="pledge">기술, 익명성, 독립을 통한 자유.</p>
+        <p class="signature">— Obi Tirips</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== More apps: the apps' About section, in core MoreApps's words (WebsiteTest) ========================== -->
+  <section class="section" id="more" aria-labelledby="more-title" data-nav="obi">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p data-i18n="ttlMoreApps" class="eyebrow tone-encryption"><svg class="glyph" aria-hidden="true"><use href="#g-layers"/></svg>다른 앱</p>
+        <h2 data-i18n="ttlSiteMoreFromMakers" id="more-title">Crypten 제작진의 다른 작품</h2>
+        <p data-i18n="txtMoreApps" class="section-lead">Crypten 제작진이 같은 방식으로 만든 다른 무료 도구: 오프라인으로, 아무것도 수집하거나 보내지 않습니다.</p>
+      </header>
+      <article class="card tone-encryption more-app" id="more-wallet-organizer" data-reveal>
+        <span class="card-icon"><svg class="glyph" aria-hidden="true"><use href="#g-key"/></svg></span>
+        <h3>Crypten Wallet Organizer</h3>
+        <p data-i18n="ttlMoreAppWalletOrganizer" class="more-tagline">모든 지갑 비밀을 하나의 암호화된 작업 공간에</p>
+        <p data-i18n="txtMoreAppWalletOrganizer">사용하는 네트워크, 지갑 주소, 그 뒤의 개인 키와 시드 문구, 지갑 앱의 비밀번호를 여러분의 기기 위 하나의 암호화된 작업 공간에 보관합니다. Crypten의 엔진 위에 만들어졌으며 절대 온라인에 연결되지 않습니다 — 지갑이 아니라 금고입니다.</p>
+        <a data-i18n="btnSiteVisitWebsite" class="button button-primary more-link" href="https://obi-tirips.github.io/crypten-wallet-organizer/" rel="noopener noreferrer" target="_blank">
+          <svg class="glyph" aria-hidden="true"><use href="#g-open-in-new"/></svg>웹사이트 방문
+        </a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#home">
+        <svg class="glyph brand-mark" aria-hidden="true"><use href="#g-shield-lock"/></svg>
+        <span class="brand-name">Crypten</span>
+      </a>
+      <p data-i18n="txtSiteSlogan">모든 것을 암호화하세요. 아무것도 잃지 마세요.</p>
+      <p data-i18n="txtSiteFreeForEveryone" class="muted">모두에게 무료, 영원히.</p>
+    </div>
+    <nav class="footer-links" aria-label="더 보기" data-i18n-attr="aria-label=altSiteFooterMenu">
+      <ul>
+        <li><a data-i18n="mnuSiteFeatures" href="#features">기능</a></li>
+        <li><a data-i18n="mnuSiteSecurity" href="#security">보안</a></li>
+        <li><a data-i18n="mnuSitePrivacy" href="#privacy">개인정보 보호</a></li>
+        <li><a data-i18n="mnuSitePrivacyPolicy" href="privacy.html">개인정보 처리방침</a></li>
+        <li><a data-i18n="btnSiteDownload" href="#download">다운로드</a></li>
+      </ul>
+      <ul>
+        <li><a data-i18n="mnuSiteFree" href="#free">영원히 무료</a></li>
+        <li><a data-i18n="mnuSiteDonate" href="#donate">후원</a></li>
+        <li><a data-i18n="mnuSiteQuestions" href="#faq">질문</a></li>
+        <li><a data-i18n="mnuSiteContact" href="#contact">문의</a></li>
+        <li><a data-i18n="mnuSiteObi" href="#obi">Obi Tirips는 누구인가요?</a></li>
+        <li><a data-i18n="ttlMoreApps" href="#more">다른 앱</a></li>
+      </ul>
+    </nav>
+    <p class="footer-note tone-workspace">
+      <svg class="glyph" aria-hidden="true"><use href="#g-shield-check"/></svg>
+      <span data-i18n="txtSiteNoCookies">이 웹사이트는 쿠키를 설정하지 않고, 추적기를 실행하지 않으며, 다른 곳에서 아무것도 불러오지 않습니다. 보이는 모든 것은 이 사이트의 몇 안 되는 자체 파일에서 옵니다.</span>
+    </p>
+  </div>
+  <div class="container footer-bottom">
+    <p data-i18n="txtSiteCopyright">© 2026 Crypten · 버전 <span data-i18n-part="version" data-version>0.0.1</span></p>
+    <a data-i18n="lnkSiteBackToTop" class="to-top" href="#home">맨 위로<svg class="glyph" aria-hidden="true"><use href="#g-arrow-up"/></svg></a>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" data-say-copied="복사했습니다." data-say-copied-label="복사됨" data-say-refused="브라우저가 페이지의 복사를 허용하지 않았습니다. 텍스트를 선택해 직접 복사하세요." data-say-example="예시 링크입니다: Crypten의 첫 공개 릴리스는 아직 나오지 않았습니다." data-i18n-attr="data-say-copied=msgSiteCopied;data-say-copied-label=lblSiteCopied;data-say-refused=errSiteCopyRefused;data-say-example=msgSiteExampleLink" data-toast></div>
+</body>
+</html>
