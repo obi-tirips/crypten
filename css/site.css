@@ -197,12 +197,15 @@ var {
     font-size: 0.88em;
 }
 
+/* Read from its own first letter, whatever the page's direction: on an Arabic, Lebanese or Urdu page a command that ends
+   in <file> showed its last sign at its other end. */
 code {
     padding: 0.12em 0.42em;
     border-radius: 6px;
     background: var(--code-bg);
     border: 1px solid var(--glass-line);
     color: var(--text);
+    unicode-bidi: plaintext;
 }
 
 strong {
@@ -2223,6 +2226,55 @@ html:not(.js) .wallet-qr {
     color: var(--text-muted);
 }
 
+/* ==== Learn about security ======================================================================================== */
+/* The apps' articles, folded as the questions are: each with its icon in its tone before the title, the commands of the
+   tools on lines of their own, and the official pages under it. */
+
+.learn summary {
+    justify-content: flex-start;
+}
+
+.learn summary .glyph:first-child,
+.learn details[open] summary .glyph:first-child {
+    flex: none;
+    color: var(--tone-text);
+    transform: none;
+}
+
+.learn summary .glyph:last-child {
+    flex: none;
+    margin-inline-start: auto;
+}
+
+.learn-tools {
+    display: grid;
+    gap: 12px;
+    padding: 0 22px 20px;
+    list-style: none;
+    color: var(--text-dim);
+    font-size: 0.92rem;
+}
+
+.learn-tools code {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.learn-sources {
+    padding: 0 22px 20px;
+}
+
+.learn-sources ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin-top: 6px;
+    list-style: none;
+}
+
 /* ==== Contact ==================================================================================================== */
 
 .contact-grid {
@@ -2272,6 +2324,11 @@ html:not(.js) .wallet-qr {
     gap: 10px;
     margin-top: 8px;
     list-style: none;
+}
+
+/* Five topics in two columns: the last one takes its row alone. */
+.topic:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
 }
 
 .topics-lead {
