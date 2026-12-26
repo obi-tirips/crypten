@@ -351,6 +351,8 @@ button {
 
 .section-head {
     display: grid;
+    /* As wide as the page, never as its longest word. */
+    grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     gap: 18px;
     max-width: 780px;
@@ -404,9 +406,12 @@ button {
 }
 
 .nav {
+    --nav-gap: 24px;
+    --nav-link-gap: 4px;
+    --nav-link-padding: 14px;
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: var(--nav-gap);
     height: 100%;
 }
 
@@ -433,19 +438,19 @@ button {
     display: flex;
     flex: 1;
     align-items: center;
-    gap: 24px;
+    gap: var(--nav-gap);
 }
 
 .nav-links {
     display: flex;
-    gap: 4px;
+    gap: var(--nav-link-gap);
     margin-inline: auto;
     list-style: none;
 }
 
 .nav-links a {
     display: block;
-    padding: 8px 14px;
+    padding: 8px var(--nav-link-padding);
     border-radius: 10px;
     color: var(--text-muted);
     font-size: 0.95rem;
@@ -455,19 +460,23 @@ button {
     transition: color 0.2s, background-color 0.2s, box-shadow 0.2s;
 }
 
-/* Six entries and the actions only just fit between the phone menu and a wide window: closer together there. */
-@media (min-width: 1024px) and (max-width: 1199px) {
-    .nav,
-    .nav-menu {
-        gap: 16px;
+/* The bar stands open only where the page has its full width, 1200 pixels, beside a scroll bar too (narrower, it folds
+   behind the menu button: "Narrower windows", and the same width in site.js). It gets no wider in a wider window, so
+   long entries stand closer together, French's and Russian's closest: the last button was cut off. */
+@media (min-width: 1220px) {
+    :root:is(:lang(bn), :lang(de), :lang(el), :lang(es), :lang(fi), :lang(fr), :lang(hu), :lang(nl), :lang(pl),
+        :lang(pt-PT), :lang(ro), :lang(ru)) .nav {
+        --nav-gap: 16px;
+        --nav-link-gap: 0;
+        --nav-link-padding: 10px;
     }
 
-    .nav-links {
-        gap: 0;
+    :root:is(:lang(fr), :lang(ru)) .nav {
+        --nav-link-padding: 8px;
     }
 
-    .nav-links a {
-        padding-inline: 10px;
+    :root:is(:lang(fr), :lang(ru)) .nav-links a {
+        font-size: 0.88rem;
     }
 }
 
@@ -482,10 +491,17 @@ button {
     box-shadow: inset 0 0 0 1px var(--tone-line);
 }
 
+/* They never give way, however little room there is: made smaller, the button's edges cut its word short. */
 .nav-actions {
     display: flex;
+    flex: none;
     align-items: center;
     gap: 10px;
+}
+
+/* The bar gives its links less room before it breaks its button's word. */
+.nav-actions .button {
+    white-space: nowrap;
 }
 
 .icon-button {
@@ -514,7 +530,7 @@ button {
 
 .nav-toggle {
     display: none;
-    margin-left: auto;
+    margin-inline-start: auto;
 }
 
 .nav-toggle .icon-shut,
@@ -542,14 +558,15 @@ html:not(.js) .theme-toggle {
     justify-content: center;
     gap: 10px;
     min-height: 44px;
-    padding: 0 20px;
+    /* Words that have no room on one line take a second one: kept to one, the button's own edges cut them short. */
+    padding: 8px 20px;
     overflow: hidden;
     isolation: isolate;
     border: 1px solid transparent;
     border-radius: 12px;
     font: 650 0.95rem/1.2 var(--font-sans);
+    text-align: center;
     text-decoration: none;
-    white-space: nowrap;
     cursor: pointer;
     -webkit-user-select: none;
     user-select: none;
@@ -606,7 +623,7 @@ html:not(.js) .theme-toggle {
 
 .button-large {
     min-height: 54px;
-    padding: 0 26px;
+    padding: 8px 26px;
     border-radius: 14px;
     font-size: 1.02rem;
 }
@@ -1123,10 +1140,11 @@ html:not(.js) .theme-toggle {
     margin-bottom: clamp(28px, 4vw, 44px);
 }
 
+/* Five of one width, but none narrower than its longest word, which ran over the next step's. */
 .pipeline-steps {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(min-content, 1fr));
     gap: 14px;
     list-style: none;
 }
@@ -1220,6 +1238,7 @@ html:not(.js) .theme-toggle {
 
 .step-number {
     display: inline-grid;
+    flex: none; /* round beside a long word too */
     place-items: center;
     width: 22px;
     height: 22px;
@@ -1234,6 +1253,25 @@ html:not(.js) .theme-toggle {
     max-width: 220px;
     color: var(--text-muted);
     font-size: 0.92rem;
+}
+
+/* On a tablet held upright the longest words of three languages have no room for all five beside each other. */
+@media (min-width: 761px) and (max-width: 900px) {
+    :root:is(:lang(de), :lang(el), :lang(ru)) .pipeline-steps {
+        gap: 8px;
+    }
+
+    :root:is(:lang(de), :lang(el), :lang(ru)) .step {
+        padding: 0;
+    }
+
+    :root:is(:lang(de), :lang(el), :lang(ru)) .step h3 {
+        font-size: 0.95rem;
+    }
+
+    :root:is(:lang(de), :lang(el), :lang(ru)) .step p {
+        font-size: 0.88rem;
+    }
 }
 
 .spec {
@@ -1274,15 +1312,21 @@ html:not(.js) .theme-toggle {
 }
 
 .spec-list {
+    --label: 110px;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 40px;
     margin: 0;
 }
 
+/* The languages whose labels hold a longer word than fits: wider in every row, so the values stay in line. */
+:root:is(:lang(de), :lang(el), :lang(fi), :lang(nl), :lang(sv)) .spec-list {
+    --label: 148px;
+}
+
 .spec-list div {
     display: grid;
-    grid-template-columns: 110px minmax(0, 1fr);
+    grid-template-columns: minmax(min-content, var(--label)) minmax(0, 1fr);
     gap: 16px;
     padding: 12px 0;
     border-top: 1px dashed var(--glass-line);
@@ -1515,6 +1559,7 @@ html:not(.js) .theme-toggle {
 
 .download {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 22px;
     padding: clamp(20px, 3vw, 36px);
     border-radius: 28px;
@@ -1549,6 +1594,7 @@ html:not(.js) .theme-toggle {
 
 .tabs {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
 }
 
@@ -1676,6 +1722,21 @@ html:not(.js) .tablist {
     width: 18px;
     height: 18px;
     color: var(--tone-text);
+}
+
+/* With a link among its words it is one running sentence beside its icon: as items of a row its pieces stood side by
+   side, each in a column of its own, wider than a phone's card. */
+.runner .runner-needs:has(a) {
+    display: block;
+    position: relative;
+    padding-inline-start: 26px;
+}
+
+.runner-needs:has(a) > .glyph {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    margin-block: auto;
 }
 
 .runner .runner-file {
@@ -2520,7 +2581,8 @@ html:not(.js) .topic-picker {
 
 .footer-links {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Two equal columns, but none narrower than its longest word, which ran into the other one. */
+    grid-template-columns: repeat(2, minmax(min-content, 1fr));
     gap: 16px;
 }
 
@@ -3292,7 +3354,7 @@ html:not(.js) .topic-picker {
     }
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 1219px) {
     .js .nav-toggle {
         display: inline-grid;
     }
@@ -3302,6 +3364,8 @@ html:not(.js) .topic-picker {
         top: calc(var(--topbar-height) - 4px);
         left: 12px;
         right: 12px;
+        /* Never higher than the window, a phone's held sideways: the entries scroll, the buttons under them stay. */
+        max-height: calc(100dvh - var(--topbar-height) - 8px);
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
@@ -3309,7 +3373,8 @@ html:not(.js) .topic-picker {
         border-radius: 20px;
         border: 1px solid var(--glass-line-strong);
         /* Opaque: the top bar's blur cannot reach through to the page, so glass would let the text show through. */
-        background: color-mix(in srgb, var(--bg) 94%, var(--brand));
+        --menu: color-mix(in srgb, var(--bg) 94%, var(--brand));
+        background: var(--menu);
         box-shadow: 0 30px 80px -20px var(--glass-shadow);
         opacity: 0;
         visibility: hidden;
@@ -3326,12 +3391,24 @@ html:not(.js) .topic-picker {
 
     .js .nav-links {
         flex-direction: column;
+        min-height: 0;
         margin: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        /* A line where more entries lie past the edge, for a phone shows no scroll bar: the first two layers move with
+           the entries and cover the lines at the list's two ends. */
+        background:
+            linear-gradient(var(--menu), var(--menu)) top / 100% 3px no-repeat local,
+            linear-gradient(var(--menu), var(--menu)) bottom / 100% 3px no-repeat local,
+            linear-gradient(var(--tone-line), var(--tone-line)) top / 100% 2px no-repeat,
+            linear-gradient(var(--tone-line), var(--tone-line)) bottom / 100% 2px no-repeat;
     }
 
     .js .nav-links a {
         padding: 12px 14px;
         font-size: 1.05rem;
+        /* Inside the entry: the edges of the list, which scrolls, would cut it off. */
+        outline-offset: -2px;
     }
 
     .js .nav-actions {
@@ -3360,7 +3437,9 @@ html:not(.js) .topic-picker {
         text-align: center;
     }
 
+    /* As wide as the page, never as its longest word or button: a column left to its content widened a phone's page. */
     .hero-copy {
+        grid-template-columns: minmax(0, 1fr);
         justify-items: center;
     }
 
@@ -3443,6 +3522,22 @@ html:not(.js) .topic-picker {
         font-size: 1rem;
     }
 
+    /* As large as the title's longest word fits, in the languages whose word is wider than a phone: Greek's on the home
+       page, Dutch's, German's, Russian's and Norwegian's over the agreement. */
+    :root:lang(el) .hero-title {
+        font-size: min(10.8vw, 1.5rem + 5.2vw);
+    }
+
+    :root:is(:lang(de), :lang(nb), :lang(nl), :lang(ru)) .section-head h1 {
+        font-size: min(7.6vw, 2em);
+    }
+
+    /* Where a phone's own font is wider still, a word breaks rather than leave the window. */
+    .hero-title,
+    .section-head :is(h1, h2) {
+        overflow-wrap: anywhere;
+    }
+
     .cards-2,
     .cards-4,
     .runners,
@@ -3488,6 +3583,11 @@ html:not(.js) .topic-picker {
         justify-self: stretch;
     }
 
+    /* The three share the width, their names in the middle: "Windows" ran over its tab's edge. */
+    .os-list .tab {
+        padding-inline: 2px;
+    }
+
     .spec-list div,
     .commands li {
         grid-template-columns: minmax(0, 1fr);
@@ -3502,6 +3602,22 @@ html:not(.js) .topic-picker {
     .warning-head,
     .refunds-head {
         align-items: flex-start;
+    }
+}
+
+/* Four runners to a row have no room yet for the longest word of the first one's button in these languages. */
+@media (min-width: 1101px) and (max-width: 1199px) {
+    :root:is(:lang(de), :lang(nb), :lang(sv)) .runners:not(.runners-single) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* The smallest phones: a runner's download button has room for "installasjonsprogrammet" beside its icon. */
+@media (max-width: 350px) {
+    .runner .button-block {
+        gap: 8px;
+        padding-inline: 4px;
+        font-size: 0.875rem;
     }
 }
 
@@ -3606,6 +3722,33 @@ html:not(.js) .topic-picker {
     box-shadow: inset 0 0 0 1px var(--glass-line-strong);
 }
 
+/* Inside a phone's menu the list lies over the sections, above the row its button stands in: hung from the button, at
+   the menu's start, most of it lay past the window's edge and its end below it. Solid, for the sections lie under. */
+@media (max-width: 1219px) {
+    .topbar .language-menu {
+        position: static;
+    }
+
+    .topbar .language-list {
+        inset-inline: 14px;
+        width: auto;
+        max-width: none;
+    }
+
+    .js .topbar .language-list {
+        top: 14px;
+        bottom: 66px;
+        max-height: none;
+        background: color-mix(in srgb, var(--bg) 94%, var(--brand));
+    }
+}
+
+@media (max-width: 640px) {
+    .language-list a {
+        white-space: normal;
+    }
+}
+
 /* The privacy page's top line: the brand, and the language menu at the other end. */
 .page-top {
     display: flex;
@@ -3619,6 +3762,38 @@ html:not(.js) .topic-picker {
    points under it. */
 .agreement-translated {
     margin-block: 0 14px;
+}
+
+/* ==== Where a line may end (docs/LANGUAGES.md): Korean between its words, Japanese between its phrases ============ */
+/* A browser ends a Korean or a Japanese line after any letter, inside a word too. One that does not know Japanese's
+   phrases goes on doing so there. */
+:root:lang(ko) {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+:root:lang(ja) {
+    word-break: auto-phrase;
+    line-break: strict;
+}
+
+/* A phrase longer than one of these narrow boxes is broken rather than leave it. Only in them: elsewhere it would tear
+   short words apart. */
+:root:lang(ja) :is(.step, .warning, .notice, .soon) {
+    overflow-wrap: anywhere;
+}
+
+/* Beside the email template two columns of contact topics are too narrow for a phrase kept whole. */
+@media (min-width: 961px) {
+    :root:lang(ja) .topics {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (min-width: 961px) and (max-width: 1023px) {
+    :root:lang(ko) .topics {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 /* ==== Joined scripts (docs/LANGUAGES.md): Arabic, Lebanese and Urdu ============================================== */

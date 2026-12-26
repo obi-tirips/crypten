@@ -10,15 +10,15 @@ This repository holds Crypten's website, served by GitHub Pages, and its downloa
 
 ## Download
 
-Version 0.0.4 is for Windows and Linux.
+Version 0.0.5 is for Windows and Linux.
 
 | File | What it is | Needs |
 |---|---|---|
-| `crypten_v0.0.4_embeddedJRE27.exe` | Installer: Crypten with its own Java, into Program Files, uninstalled from Windows' settings | nothing |
-| `crypten_v0.0.4_embeddedJRE27.zip` | Portable: unzip anywhere and run `Crypten.exe`; nothing is installed | nothing |
-| `crypten_v0.0.4.exe` | Launcher: a small download that runs on the Java on your computer | Java 25 or newer |
-| `crypten_v0.0.4.jar` | Crypten in one jar, with JavaFX for Windows: `java -jar crypten_v0.0.4.jar` | Java 25 or newer |
-| `crypten_v0.0.4_linux.jar` | Linux (x64): Crypten in one jar, with JavaFX for Linux: `java -jar crypten_v0.0.4_linux.jar` | Java 25 or newer |
+| `crypten_v0.0.5_embeddedJRE27.exe` | Installer: Crypten with its own Java, into Program Files, uninstalled from Windows' settings | nothing |
+| `crypten_v0.0.5_embeddedJRE27.zip` | Portable: unzip anywhere and run `Crypten.exe`; nothing is installed | nothing |
+| `crypten_v0.0.5.exe` | Launcher: a small download that runs on the Java on your computer | Java 25 or newer |
+| `crypten_v0.0.5.jar` | Crypten in one jar, with JavaFX for Windows: `java -jar crypten_v0.0.5.jar` | Java 25 or newer |
+| `crypten_v0.0.5_linux.jar` | Linux (x64): Crypten in one jar, with JavaFX for Linux: `java -jar crypten_v0.0.5_linux.jar` | Java 25 or newer |
 
 Before your first start: nothing can be recovered without **both** the key file and its password. Keep a copy of your
 key file somewhere safe and never forget its password.
